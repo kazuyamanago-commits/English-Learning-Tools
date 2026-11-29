@@ -236,6 +236,18 @@
     }
     return 'progress';
   }
+  // カードで仕分け（2026-11-30 先生）：カードを裏返して、生徒が自分で「覚えている」と決めた語
+  // テストで確かめていないので、抜き打ちを早めにする（練習 SELF_QUIZ_AFTER 回のあと）。まちがえたら練習にもどる
+  const SELF_QUIZ_AFTER = 3;
+  function selfSort(state, noteId, now) {
+    state.sorted = state.sorted || {};
+    state.sorted[noteId] = { at: (state.sessions || 0) - (QUIZ_AFTER - SELF_QUIZ_AFTER), day: dayKey(now), self: true };
+  }
+  // 取り消し（押しまちがい）：カードで仕分けた語だけ戻せる（テストで仕分けた語は戻さない）
+  function unselfSort(state, noteId) {
+    if (state.sorted && state.sorted[noteId] && state.sorted[noteId].self) { delete state.sorted[noteId]; return true; }
+    return false;
+  }
   // 抜き打ち：練習 10回たった仕分けずみの語（書く問題で1回）
   function quizDue(deck, state, now, lessons) {
     if (!state.sorted) return null;
@@ -394,7 +406,7 @@
   const api = {
     MIN, HOUR, DAY, TYPES, TYPE_LABEL, LEECH_AGAINS, fsrs, dayKey, dayStart, buildCards,
     newState, defaultSettings, gradeTyped, gradeChoice, gradeRetry, sayable, letterHint, fallSeconds, normalize, checkTyped, review, answer,
-    WEAK_CLEAR, QUIZ_AFTER, isSorted, sortCandidates, pickSort, sortAnswer, quizDue, quizAnswer,
+    WEAK_CLEAR, QUIZ_AFTER, SELF_QUIZ_AFTER, isSorted, sortCandidates, pickSort, sortAnswer, selfSort, unselfSort, quizDue, quizAnswer,
     pickNext, graduated, counts, waitingElsewhere, noteStatus, stats, exportState, importState,
   };
   if (typeof module !== 'undefined' && module.exports) module.exports = api;

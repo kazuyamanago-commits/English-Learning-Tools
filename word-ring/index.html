@@ -192,6 +192,49 @@ mark { background: var(--tint); color: inherit; font-weight: 700; padding: 0 .1e
 .actions .give { border: 0; background: none; text-decoration: underline; font-size: 14px; color: var(--muted); }
 .retry-msg { font-weight: 700; color: var(--warn); }
 
+/* ---------- カードで仕分け（2026-11-30） ---------- */
+.tile.flip { grid-column: 1 / -1; min-height: 0; padding: 14px 18px 14px 74px; background: var(--paper); border-left: 8px solid var(--warn); }
+.tile.flip .flip-ic { position: absolute; left: 16px; top: 50%; translate: 0 -50%; width: 48px; height: 40px; }
+.tile.flip .flip-ic i { position: absolute; width: 30px; height: 38px; border-radius: 6px; display: grid; place-items: center; font: 700 12px var(--ja); font-style: normal; box-shadow: 0 2px 4px #1e2a4433; }
+.tile.flip .flip-ic i:nth-child(1) { left: 0; rotate: -10deg; background: var(--warn); color: #fff; font: 700 18px var(--en); }
+.tile.flip .flip-ic i:nth-child(2) { left: 16px; rotate: 8deg; background: #fff; color: #1E2A44; font-size: 10px; }
+.flip-top { display: flex; justify-content: space-between; align-items: center; gap: 12px; margin-top: 12px; }
+.flip-top h2 { margin: 0; font-size: 20px; }
+.flip-top h2 small { font-size: 13px; color: var(--muted); font-weight: 400; }
+.flip-top button { background: var(--paper); border: 1px solid var(--line); border-radius: 999px; padding: 8px 16px; min-height: 44px; }
+.flip-help { font-size: 14px; color: var(--muted); margin: 8px 0; line-height: 1.6; }
+.flip-count { display: flex; flex-wrap: wrap; gap: 6px 16px; font-size: 14px; margin: 6px 0 12px; }
+.flip-count b { font-size: 18px; }
+.flip-grid { list-style: none; padding: 0; margin: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); gap: 12px; perspective: 1200px; }
+.fc { position: relative; min-height: 168px; }
+.fc .face { position: absolute; inset: 0; border-radius: 14px; background: var(--paper); box-shadow: 0 3px 0 #1e2a4426, 0 8px 16px -10px #1e2a4466; padding: 12px; display: flex; flex-direction: column; backface-visibility: hidden; transition: rotate .35s ease-out; }
+.fc .front { border: 0; width: 100%; text-align: center; justify-content: center; align-items: center; gap: 6px; cursor: pointer;
+  background-image: linear-gradient(var(--grid) 1px, transparent 1px); background-size: 100% 26px; background-position: 0 14px; background-color: var(--paper); }
+.fc .front .w { font: 500 clamp(18px, 4.6vw, 22px)/1.25 var(--en); overflow-wrap: anywhere; }
+.fc .front .pos { font-size: 12px; }
+.fc .front .tap { font-size: 12px; color: var(--muted); }
+.fc .back { rotate: y 180deg; gap: 6px; justify-content: space-between; }
+.fc.open .front { rotate: y -180deg; }
+.fc.open .back { rotate: y 0deg; }
+.fc .back .bw { display: flex; align-items: center; justify-content: space-between; gap: 4px; font: 500 15px var(--en); }
+.fc .back .bw .say.icon { padding: 4px; min-width: 36px; min-height: 36px; }
+.fc .back .m { font-size: 17px; line-height: 1.35; margin: 0; overflow-wrap: anywhere; }
+.fc .back .turn { background: none; border: 0; color: var(--muted); font-size: 12px; text-decoration: underline; padding: 2px; align-self: flex-start; min-height: 28px; }
+.fc .two { display: grid; grid-template-columns: 1fr 1fr; gap: 6px; }
+.fc .two button { border: 0; border-radius: 10px; padding: 8px 2px; min-height: 44px; font-size: 12.5px; word-break: keep-all; font-weight: 700; line-height: 1.2; }
+.fc .two .known { background: var(--pitch); color: var(--on-pitch); }
+.fc .two .learn { background: color-mix(in srgb, var(--warn) 18%, var(--paper)); color: var(--warn); border: 2px solid var(--warn); }
+.fc.learn .front { outline: 3px solid var(--warn); outline-offset: -3px; }
+.fc.learn .front::after { content: "覚えていない"; position: absolute; top: 8px; right: 8px; background: var(--warn); color: #fff; font-size: 11px; padding: 2px 8px; border-radius: 999px; }
+.fc.gone { transition: opacity .3s, scale .3s; opacity: 0; scale: .85; }
+@media (prefers-reduced-motion: reduce) { .fc .face, .fc.gone { transition: none; } }
+.flip-undo[hidden], .flip-empty[hidden], #flip-go[hidden] { display: none; }
+.flip-empty { background: var(--paper); border-radius: 14px; padding: 18px; text-align: center; }
+.flip-bar { position: sticky; bottom: calc(4.5rem + env(safe-area-inset-bottom, 0px)); z-index: 4; padding: 12px 0 8px; background: linear-gradient(transparent, var(--bg) 30%); display: grid; gap: 8px; }
+.flip-undo { display: flex; justify-content: space-between; align-items: center; gap: 8px; background: var(--ink); color: var(--bg); border-radius: 12px; padding: 8px 8px 8px 14px; font-size: 14px; }
+.flip-undo button { background: none; border: 1px solid currentColor; color: inherit; border-radius: 999px; padding: 6px 14px; min-height: 40px; font-weight: 700; }
+@media (max-width: 560px) { .flip-grid { grid-template-columns: repeat(2, 1fr); gap: 10px; } }
+
 /* 裏（答え）：カードがめくれる */
 .card.back { @media (prefers-reduced-motion: no-preference) { animation: flip .32s ease-out; } }
 @keyframes flip { from { rotate: y 90deg; } to { rotate: y 0deg; } }
@@ -296,6 +339,7 @@ fieldset label { display: inline-flex; align-items: center; gap: .4rem; margin-i
 .days7 .col.today { color: var(--ink); font-weight: 700; }
 #records .stats { margin-top: 14px; }
 .set-box { padding: 16px 18px; }
+#paste-text { width: 100%; box-sizing: border-box; font-family: ui-monospace, monospace; font-size: 12px; margin: 6px 0; }
 .seg { border: 0; padding: 0; margin: 0 0 8px; background: none; display: flex; flex-wrap: wrap; gap: 0; }
 .seg legend { font-size: 14px; font-weight: 400; padding: 0; margin-bottom: 8px; }
 .seg label { display: flex; margin: 0; flex: 1 1 0; min-inline-size: 0; }
@@ -410,6 +454,10 @@ kbd { font-family: var(--font-en); font-size: .75em; border: 1px solid currentCo
         <span class="badge">GAME</span>
         <b>スタジアムで試合</b><small>10語で1試合・時間との勝負</small>
       </button>
+      <button class="tile flip" type="button" data-how="flip">
+        <span class="flip-ic" aria-hidden="true"><i>?</i><i>意味</i></span>
+        <b>カードで仕分け</b><small>一覧のカードを裏返して意味を確認。覚えている語は外して、覚えていない語だけ練習</small>
+      </button>
       <button class="tile sort" type="button" data-how="sort">
         <span class="sort-ic" aria-hidden="true"><svg class="ic"><use href="#i-check"/></svg></span>
         <b>入門テスト（仕分け）</b><small>ランダムに出題。もうできている語を見つけて、練習から外す</small>
@@ -434,6 +482,21 @@ kbd { font-family: var(--font-en); font-size: .75em; border: 1px solid currentCo
       <button type="button" id="quit">やめる</button>
     </div>
     <div class="perspective" id="card-slot"></div>
+  </section>
+
+  <section class="screen" id="flip" aria-labelledby="flip-h" hidden>
+    <div class="flip-top">
+      <h2 id="flip-h">カードで仕分け <small id="flip-sub"></small></h2>
+      <button type="button" id="flip-quit">ホームへ</button>
+    </div>
+    <p class="flip-help">カードをタップすると裏返って意味が出ます。<b>覚えている</b>語は一覧から外れます（ふだんの練習に出ません。あとで抜き打ちがあり、まちがえたら「覚えていない」にもどります）。<b>覚えていない</b>語は残して練習します。</p>
+    <p class="flip-count" role="status" aria-live="polite"><span>のこり <b class="en" id="flip-left">0</b>枚</span><span>覚えていない <b class="en" id="flip-learn">0</b></span><span>外した <b class="en" id="flip-out">0</b></span></p>
+    <ul class="flip-grid" id="flip-grid" aria-label="カードの一覧"></ul>
+    <p class="flip-empty" id="flip-empty" hidden></p>
+    <div class="flip-bar">
+      <div class="flip-undo" id="flip-undo" role="status" hidden></div>
+      <button class="go" type="button" id="flip-go"><svg class="ic" aria-hidden="true"><use href="#i-play"/></svg><span id="flip-go-label">覚えていない語を練習する</span></button>
+    </div>
   </section>
 
   <section class="screen" id="words" aria-labelledby="words-h" hidden>
@@ -562,6 +625,19 @@ kbd { font-family: var(--font-en); font-size: .75em; border: 1px solid currentCo
         <button type="button" id="reset" class="danger">記録を消す</button>
       </div>
       <p class="note">書き出したファイルを新しい端末で読みこむと、覚えた語・★・VP がそのまま移ります。</p>
+      <div class="row">
+        <button type="button" id="copy-rec">記録をコピー</button>
+        <button type="button" id="paste-open">コピーから戻す</button>
+      </div>
+      <p class="note">iPhone・iPad の Safari は、しばらく開かないと記録を消すことがあります。ときどき「記録をコピー」して、メモアプリに貼っておくと安心です（LINE などは長いと途中で切れることがあります）。</p>
+      <p class="note" id="persist-msg" role="status"></p>
+      <p class="note" id="home-add">iPhone・iPad は、Safari の共有ボタン →「ホーム画面に追加」から開くと、記録が消えにくくなります。ただしホーム画面から開くと Safari とは別の記録になるので、先に Safari で「記録をコピー」→ ホーム画面から開いて「コピーから戻す」で引っこします。</p>
+      <div class="row"><button type="button" id="undo-restore" hidden>取り消す（戻す前の記録に）</button></div>
+      <div id="paste-box" hidden>
+        <label for="paste-text">記録の文字（コピーするとき・戻すときに使います）</label>
+        <textarea id="paste-text" rows="4" spellcheck="false" autocomplete="off"></textarea>
+        <div class="row"><button type="button" id="paste-apply" class="primary">この記録に戻す</button></div>
+      </div>
       <p class="note" id="io-msg" role="status"></p>
     </section>
     <p class="note about" id="about">Word Ring（教科書 Lesson 6・7）。例文・意味はすべて自作です。<br>
@@ -586,6 +662,17 @@ kbd { font-family: var(--font-en); font-size: .75em; border: 1px solid currentCo
   <form method="dialog" class="row">
     <button value="again" id="end-again">もう1回</button>
     <button value="home" class="primary" autofocus>ホームへ</button>
+  </form>
+</dialog>
+
+<dialog id="restore-dialog" aria-labelledby="restore-h" closedby="any">
+  <h2 id="restore-h">この記録に戻しますか？</h2>
+  <p id="restore-now"></p>
+  <p id="restore-new"></p>
+  <p>今の記録は、貼った記録に置きかわります（練習する前なら「取り消す」で元にもどせます）。</p>
+  <form method="dialog" class="row">
+    <button value="cancel" autofocus>やめる</button>
+    <button value="restore">戻す</button>
   </form>
 </dialog>
 

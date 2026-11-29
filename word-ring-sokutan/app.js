@@ -183,7 +183,7 @@
     $('#match-mode').hidden = !match;
     $('#start').classList.toggle('match', match);
     $('#start use').setAttribute('href', match ? '#i-ball' : '#i-play');
-    $('#go-label').textContent = match ? '試合開始' : prefs.how === 'sort' ? '入門テスト開始' : '始める';
+    $('#go-label').textContent = match ? '試合開始' : prefs.how === 'sort' ? '入門テスト開始' : prefs.how === 'flip' ? 'カードを並べる' : '始める';
   }
   for (const b of document.querySelectorAll('[data-scope]')) b.addEventListener('click', () => { prefs.scope = b.dataset.scope; savePrefs(); sfx('flip'); renderHome(); });
   for (const b of document.querySelectorAll('[data-how]')) b.addEventListener('click', () => { prefs.how = b.dataset.how; savePrefs(); sfx(prefs.how === 'stadium' ? 'whistle' : 'flip'); renderChoice0(); });
@@ -198,6 +198,7 @@
   function go() {
     savePrefs();
     if (prefs.how === 'stadium') { location.href = `stadium.html?mode=${prefs.mode}&scope=${prefs.scope}&lessons=${selLessons().join(',')}`; return; }
+    if (prefs.how === 'flip') { startFlip(); return; }
     if (prefs.how === 'sort') {
       // 入門（仕分け）：語も問題の種類もランダム。できている語を見つけて、ふだんの練習から外す（仕様 14章）
       const ids = prefs.scope === 'star' ? starIds() : selNotes().map((n) => n.id);
@@ -210,6 +211,101 @@
     startSession(s);
   }
   $('#start').addEventListener('click', go);
+
+  // ---------- カードで仕分け（2026-11-30 先生） ----------
+  // 選んだレッスンの語をカードで並べる → 裏返して意味 →「覚えている」は外す（仕分けずみ・抜き打ちは早め）／「覚えていない」は残して練習
+  let flip = null;   // { ids: 並べる語（はじめの順）, learn: Set(覚えていない), out: この回に外した数, last: 最後に外した語 }
+  const flipPool = () => (prefs.scope === 'star' ? starIds() : selNotes().map((n) => n.id)).filter((id) => !C.isSorted(state, id));
+  const flipShown = () => flip.ids.filter((id) => !C.isSorted(state, id));
+  function saveFlipLearn() { prefs.flipLearn = [...flip.learn]; savePrefs(); }
+  function startFlip() {
+    const ids = flipPool();
+    if (!ids.length) { renderHome('仕分けできる語がもうありません（ぜんぶ「覚えている」で外しました）'); return; }
+    const kept = new Set(prefs.flipLearn || []);
+    flip = { ids, learn: new Set(ids.filter((id) => kept.has(id))), out: 0, last: null };
+    show('flip');
+    $('#flip-sub').textContent = prefs.scope === 'star' ? '★の語' : W.label(selLessons());
+    renderFlip();
+    const f = $('#flip-grid .front'); if (f) f.focus({ preventScroll: true });
+  }
+  function turn(li, open) {
+    li.classList.toggle('open', open);
+    const front = li.querySelector('.front'), back = li.querySelector('.back');
+    front.inert = open; back.inert = !open;
+    back.setAttribute('aria-hidden', String(!open));
+    if (open) {
+      sfx('flip');
+      speak(wordSay(notesById[li.dataset.id]));
+      setTimeout(() => { const k = back.querySelector('.known'); if (k && li.isConnected) k.focus({ preventScroll: true }); }, 50);
+    } else front.focus({ preventScroll: true });
+  }
+  function flipCard(note) {
+    const li = h('li', { class: 'fc' + (flip.learn.has(note.id) ? ' learn' : ''), 'data-id': note.id });
+    const front = h('button', { type: 'button', class: 'face front', 'aria-label': `${note.word}${flip.learn.has(note.id) ? '（覚えていない）' : ''}　タップで意味`, onclick: () => turn(li, true) },
+      h('span', { class: 'w', lang: 'en' }, note.word),
+      note.pos ? h('span', { class: 'pos' }, note.pos) : null,
+      h('span', { class: 'tap', 'aria-hidden': 'true' }, 'タップで意味'));
+    const back = h('div', { class: 'face back', 'aria-hidden': 'true' },
+      h('div', { class: 'bw' }, h('span', { lang: 'en' }, note.word), sayIcon(wordSay(note), `${note.word} を聞く`)),
+      h('p', { class: 'm' }, note.meaning),
+      h('button', { type: 'button', class: 'turn', onclick: () => turn(li, false) }, '表にもどす'),
+      h('div', { class: 'two' },
+        h('button', { type: 'button', class: 'known', onclick: () => flipKnown(note, li) }, '覚えている'),
+        h('button', { type: 'button', class: 'learn', onclick: () => flipLearn(note, li) }, '覚えていない')));
+    back.inert = true;
+    li.append(front, back);
+    return li;
+  }
+  function renderFlip() {
+    $('#flip-grid').replaceChildren(...flipShown().map((id) => flipCard(notesById[id])));
+    flipCounts();
+  }
+  function flipCounts() {
+    const shown = flipShown(), learn = shown.filter((id) => flip.learn.has(id)).length;
+    $('#flip-left').textContent = shown.length; $('#flip-learn').textContent = learn; $('#flip-out').textContent = flip.out;
+    $('#flip-empty').hidden = shown.length > 0;
+    if (!shown.length) $('#flip-empty').textContent = 'ぜんぶ外しました！ このレッスンの語は、ふだんの練習には出ません（ときどき抜き打ちで確かめます。まちがえたら「覚えていない」にもどります）。';
+    $('#flip-go').hidden = !shown.length;
+    $('#flip-go-label').textContent = learn ? `覚えていない ${learn}語を練習する` : `のこり ${shown.length}語を練習する`;
+  }
+  function flipKnown(note, li) {
+    C.selfSort(state, note.id, now()); save();
+    flip.out++; flip.learn.delete(note.id); saveFlipLearn(); flip.last = note.id;
+    sfx('correct');
+    const next = li.nextElementSibling || li.previousElementSibling;
+    li.classList.add('gone');
+    const done = () => { li.remove(); flipCounts(); if (next && next.isConnected) next.querySelector('.front').focus({ preventScroll: true }); };
+    if (matchMedia('(prefers-reduced-motion: reduce)').matches) done(); else setTimeout(done, 300);
+    const u = $('#flip-undo');
+    u.hidden = false;
+    u.replaceChildren(h('span', {}, `「${note.word}」を外しました`), h('button', { type: 'button', onclick: flipUndo }, '元に戻す'));
+    flipCounts();
+  }
+  function flipUndo() {
+    const id = flip && flip.last;
+    if (!id || !C.unselfSort(state, id)) return;
+    save(); flip.out--; flip.last = null;
+    $('#flip-undo').hidden = true;
+    sfx('click');
+    renderFlip();
+    const li = $(`#flip-grid .fc[data-id="${id}"]`); if (li) li.querySelector('.front').focus();
+  }
+  function flipLearn(note, li) {
+    flip.learn.add(note.id); saveFlipLearn();
+    li.classList.add('learn');
+    li.querySelector('.front').setAttribute('aria-label', `${note.word}（覚えていない）　タップで意味`);
+    sfx('click');
+    turn(li, false);
+    flipCounts();
+  }
+  $('#flip-quit').addEventListener('click', () => { flip = null; show('home'); });
+  $('#flip-go').addEventListener('click', () => {
+    const shown = flipShown(), learn = shown.filter((id) => flip.learn.has(id));
+    const ids = learn.length ? learn : shown;
+    if (!ids.length) return;
+    flip = null;
+    startSession({ mode: 'focus', noteIds: ids, label: 'カードで残した語' });
+  });
 
   // ---------- 練習 ----------
   let session = null;
@@ -467,7 +563,12 @@
       }
     } else {
       cs = C.answer(state, cur.card, g, t, ms);
-      if (cur.queue === 'quiz') C.quizAnswer(state, cur.card.noteId, g > 1);
+      if (cur.queue === 'quiz') {
+        // カードで「覚えている」にした語が抜き打ちでまちがえたら、カード一覧でも「覚えていない」にもどす（11/30 先生）
+        const wasSelf = !!(state.sorted && state.sorted[cur.card.noteId] && state.sorted[cur.card.noteId].self);
+        C.quizAnswer(state, cur.card.noteId, g > 1);
+        if (wasSelf && g === 1) { prefs.flipLearn = [...new Set((prefs.flipLearn || []).concat(cur.card.noteId))]; savePrefs(); cur.backToLearn = true; }
+      }
     }
     // P：最初の挑戦で正解したときだけ（ヒントつきのもう一度・覚えていない は 0。同じカードは1日1回）
     const gotP = V.awardP(ledger, cur.card.id, t, { correct: g > 1, retry: cur.stage > 0 });
@@ -501,7 +602,7 @@
         h('span', { class: 'due' }, sortRes === 'sorted' ? '仕分けずみ！ ふだんの練習には出ません'
           : sortRes === 'progress' ? 'あと1種類（書く問題をふくむ）で仕分け'
             : sortRes === 'out' ? '練習に入れました（意味を選ぶ から）'
-              : cur.queue === 'quiz' ? (g > 1 ? '抜き打ち合格！ また10回あとに' : '練習にもどします')
+              : cur.queue === 'quiz' ? (g > 1 ? '抜き打ち合格！ また10回あとに' : cur.backToLearn ? '「覚えていない」にもどして練習します' : '練習にもどします')
                 : g === 1 ? 'すぐにもう一度出ます' : `次は ${dueText(cs)}`)),
       h('div', { class: 'head' }, h('span', { class: 'w' }, note.word), h('span', { class: 'pos' }, note.pos), h('span', { class: 'meaning' }, note.meaning),
         sayIcon(wordSay(note), '発音を聞く')),
@@ -672,10 +773,108 @@
     ledger.nick = form.elements.nick.value.trim().slice(0, 16); form.elements.nick.value = ledger.nick;
     save(); saved('名前を保存しました');
   });
+  // 記録の文字（ファイルでもコピーでも同じ中身）：VP（P の記録・ニックネーム）もいっしょに
+  // book＝どの本（教科書版・速単版）の記録か（別の本に戻さないため・レビュー 中2）
+  const recordText = () => JSON.stringify(Object.assign(JSON.parse(C.exportState(state)), { vpLedger: ledger, book: KEY }));
+  // 記録の文字を読む（戻す前の確かめ）。まちがいは生徒にわかる日本語で（レビュー 中3・低）
+  function readRecord(text) {
+    let o;
+    try { o = JSON.parse(text); } catch (e) {
+      throw new Error(text.trim().startsWith('{') ? '記録の文字が途中で切れているようです。メモアプリに全部貼ってから、もう一度コピーしてください' : 'Word Ring の記録の文字ではないようです');
+    }
+    if (o && o.book && o.book !== KEY) throw new Error('別の本（もう一つの Word Ring）の記録です。その本のページで戻してください');
+    let s;
+    try { s = C.importState(text); } catch (e) { throw new Error('Word Ring の記録の文字ではないようです'); }
+    delete s.vpLedger; delete s.book;
+    const lg = o.vpLedger && o.vpLedger.version === 1 && o.vpLedger.days ? o.vpLedger : null;
+    return { state: s, ledger: lg };
+  }
+  // 記録のあらまし（戻す前に、今の記録と並べて見せる）
+  function summary(s) {
+    const last = s.log.length ? s.log[s.log.length - 1].t : null;
+    const d = last ? new Date(last) : null;
+    return `練習したカード ${Object.keys(s.cards).length}枚・答えた数 ${s.log.length}回・最後に練習した日 ${d ? `${d.getMonth() + 1}/${d.getDate()}` : 'なし'}`;
+  }
+  const BACKUP_KEY = KEY + '-before-restore'; // 戻す直前の記録を1つだけ取っておく（レビュー 高1）
+  // 記録の文字から戻す（ファイルの読みこみ・コピーから戻すの両方）
+  function applyRecord(rec) {
+    try { localStorage.setItem(BACKUP_KEY, recordText()); } catch (e) { /* 取っておけない端末 */ }
+    state = rec.state;
+    if (rec.ledger) ledger = rec.ledger;
+    save();
+    renderSettings();
+    restoredLogLen = state.log.length; // このあと練習したら、取り消しはできない（再レビュー 中1）
+    $('#undo-restore').hidden = false;
+  }
+  let restoredLogLen = -1;
+  // 戻す・取り消すの前に、いつも同じ確認の画面（今の記録と、置きかわる記録を並べる）
+  function askRestore(rec, label, undo) {
+    pendingRestore = Object.assign({}, rec, { undo: !!undo });
+    $('#restore-now').textContent = '今の記録：' + summary(state);
+    $('#restore-new').textContent = label + summary(rec.state);
+    $('#restore-dialog').showModal();
+  }
+  // 記録を消さないで、とブラウザにお願いする（効くかは端末しだい・先生の決定 W-1）
+  function askPersist() {
+    const msg = $('#persist-msg');
+    if (!(navigator.storage && navigator.storage.persist)) { msg.textContent = ''; return; }
+    navigator.storage.persisted()
+      .then((p) => p || navigator.storage.persist())
+      .then((ok) => { msg.textContent = ok ? 'この端末では「記録を残してください」のお願いが通っています。' : 'この端末では、ブラウザが記録を消すことがあります。ときどき「記録をコピー」しておきましょう。'; })
+      .catch(() => { msg.textContent = ''; });
+  }
+  askPersist();
+  // 記録をコピー（iPhone の Safari は、しばらく開かないと記録を消すことがある＝2026-11 の対策）
+  $('#copy-rec').addEventListener('click', async () => {
+    const text = recordText();
+    try {
+      await navigator.clipboard.writeText(text);
+      $('#io-msg').textContent = 'コピーしました。メモアプリなどに貼りつけておきましょう。';
+    } catch (e) {
+      // コピーできない端末：貼りつけ欄に出して、全部選んだ状態にする（長押しでコピー）
+      $('#paste-box').hidden = false;
+      const ta = $('#paste-text'); ta.value = text; ta.focus(); ta.select();
+      $('#io-msg').textContent = '自動でコピーできませんでした。下の欄の文字を全部コピーしてください。';
+    }
+  });
+  $('#paste-open').addEventListener('click', () => { $('#paste-box').hidden = false; $('#paste-text').value = ''; $('#paste-text').focus(); });
+  $('#paste-apply').addEventListener('click', () => {
+    const text = $('#paste-text').value.trim();
+    if (!text) { $('#io-msg').textContent = 'コピーしておいた記録を貼りつけてから押します。'; return; }
+    let rec;
+    try { rec = readRecord(text); } catch (err) { $('#io-msg').textContent = '戻せませんでした：' + err.message + '。'; return; }
+    // 確認なしで上書きしない：今の記録と貼った記録を並べて「戻す／やめる」（レビュー 高1）
+    askRestore(rec, '貼った記録：');
+  });
+  let pendingRestore = null;
+  $('#restore-dialog').addEventListener('close', () => {
+    const d = $('#restore-dialog');
+    if (d.returnValue === 'restore' && pendingRestore && pendingRestore.undo) {
+      state = pendingRestore.state; if (pendingRestore.ledger) ledger = pendingRestore.ledger;
+      save(); renderSettings();
+      try { localStorage.removeItem(BACKUP_KEY); } catch (e) { /* */ }
+      $('#undo-restore').hidden = true; restoredLogLen = -1;
+      $('#io-msg').textContent = '取り消しました（戻す前の記録になりました）。';
+    } else if (d.returnValue === 'restore' && pendingRestore) {
+      applyRecord(pendingRestore);
+      $('#paste-box').hidden = true; $('#paste-text').value = '';
+      $('#io-msg').textContent = '戻しました。まちがえたときは、練習する前に「取り消す」を押します。';
+    }
+    pendingRestore = null; d.returnValue = '';
+  });
+  $('#undo-restore').addEventListener('click', () => {
+    let t = null;
+    try { t = localStorage.getItem(BACKUP_KEY); } catch (e) { /* */ }
+    // 戻したあとに練習していたら取り消さない（その練習が消えるため・再レビュー 中1）
+    if (!t || state.log.length !== restoredLogLen) {
+      $('#undo-restore').hidden = true;
+      $('#io-msg').textContent = t ? '戻したあとに練習したので、取り消せません（今の記録のままです）。' : '取り消しに使う記録がありません。';
+      return;
+    }
+    try { askRestore(readRecord(t), '取り消したあとの記録：', true); } catch (e) { $('#io-msg').textContent = '取り消しに使う記録が読めませんでした。'; }
+  });
   $('#export').addEventListener('click', () => {
-    // VP（P の記録・ニックネーム）もいっしょに書き出す
-    const data = Object.assign(JSON.parse(C.exportState(state)), { vpLedger: ledger });
-    const blob = new Blob([JSON.stringify(data)], { type: 'application/json' });
+    const blob = new Blob([recordText()], { type: 'application/json' });
     const a = h('a', { href: URL.createObjectURL(blob), download: `単語れんしゅう記録_${C.dayKey(now())}.json` });
     document.body.append(a); a.click(); a.remove();
     setTimeout(() => URL.revokeObjectURL(a.href), 1000);
@@ -686,14 +885,7 @@
     const f = e.target.files[0];
     if (!f) return;
     try {
-      const text = await f.text();
-      state = C.importState(text);
-      const lg = JSON.parse(text).vpLedger;
-      delete state.vpLedger;
-      if (lg && lg.version === 1 && lg.days) ledger = lg;
-      save();
-      $('#io-msg').textContent = '読みこみました。';
-      renderSettings();
+      askRestore(readRecord(await f.text()), '読みこむ記録：'); // ファイルも同じ確認の画面を通す（再レビュー 低）
     } catch (err) {
       $('#io-msg').textContent = '読みこめませんでした：' + err.message + '。書き出したファイルを選んでください。';
     }
@@ -704,6 +896,8 @@
   dlg.addEventListener('close', () => {
     if (dlg.returnValue === 'reset') {
       state = C.newState(); ledger = V.newLedger(); save();
+      try { localStorage.removeItem(BACKUP_KEY); } catch (e) { /* 「元にもどせません」と合わせる */ }
+      $('#undo-restore').hidden = true; restoredLogLen = -1;
       $('#io-msg').textContent = '記録を消しました。';
       renderSettings();
     }
