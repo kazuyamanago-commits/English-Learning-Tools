@@ -60,7 +60,7 @@
 
   // ---------- 音 ----------
   // 効果音（自作の wav）
-  const sfx = (name) => { if (state && state.settings.sfx === false) return; try { const a = new Audio(`${A}sfx/${name}.wav`); a.volume = 0.5; a.play().catch(() => {}); } catch (e) { /* */ } };
+  const sfx = (name) => { if (state && state.settings.sfx === false) return; try { const a = new Audio(`${A}sfx/${name}.wav`); a.volume = name === 'whistle' ? 0.5 * 0.6 : 0.5; a.play().catch(() => {}); } catch (e) { /* */ } };
   // 読み上げ：語・例文は録音（assets/audio/ID_word.mp3・ID_ex.mp3）。なければブラウザの読み上げ
   let voice = null;
   function pickVoice() {

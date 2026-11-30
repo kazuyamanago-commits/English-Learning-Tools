@@ -373,6 +373,26 @@
     return 'learning';
   }
 
+  // スタジアムの1試合の語をえらぶ（2026-11-30 先生）：えらんだレッスン全部から、この端末の記録で3つに分けて割合で出す
+  // 苦手（まちがえた語）4割・練習中とまだ 4割・覚えた 2割。足りない組の分はほかの組からうめる。順番はまぜる
+  // （クラス全体のまちがいは記録を先生に送らない決まりなので使わない。端末の記録だけ）
+  const MATCH_MIX = { hard: 0.4, mid: 0.4, easy: 0.2 };
+  function matchGroup(deck, state, noteId) {
+    const s = noteStatus(deck, state, noteId);
+    return s === 'leech' ? 'hard' : s === 'known' ? 'easy' : 'mid';
+  }
+  function pickMatch(deck, state, notes, n, rnd) {
+    const r = rnd || Math.random;
+    const shuffle = (a) => { a = a.slice(); for (let k = a.length - 1; k > 0; k--) { const j = Math.floor(r() * (k + 1)); [a[k], a[j]] = [a[j], a[k]]; } return a; };
+    const g = { hard: [], mid: [], easy: [] };
+    for (const x of shuffle(notes)) g[matchGroup(deck, state, x.id)].push(x);
+    const total = Math.min(n, notes.length), out = [];
+    for (const k of ['hard', 'mid', 'easy']) out.push(...g[k].splice(0, Math.round(total * MATCH_MIX[k])));
+    const rest = shuffle([...g.hard, ...g.mid, ...g.easy]);   // 足りない分（苦手が少ないときなど）
+    while (out.length < total && rest.length) out.push(rest.shift());
+    return shuffle(out.slice(0, total));
+  }
+
   function stats(deck, state, now) {
     const status = { new: 0, learning: 0, known: 0, leech: 0 };
     deck.notes.forEach((n) => { status[noteStatus(deck, state, n.id)]++; });
@@ -407,7 +427,7 @@
     MIN, HOUR, DAY, TYPES, TYPE_LABEL, LEECH_AGAINS, fsrs, dayKey, dayStart, buildCards,
     newState, defaultSettings, gradeTyped, gradeChoice, gradeRetry, sayable, letterHint, fallSeconds, normalize, checkTyped, review, answer,
     WEAK_CLEAR, QUIZ_AFTER, SELF_QUIZ_AFTER, isSorted, sortCandidates, pickSort, sortAnswer, selfSort, unselfSort, quizDue, quizAnswer,
-    pickNext, graduated, counts, waitingElsewhere, noteStatus, stats, exportState, importState,
+    pickNext, graduated, counts, waitingElsewhere, noteStatus, stats, exportState, importState, MATCH_MIX, matchGroup, pickMatch,
   };
   if (typeof module !== 'undefined' && module.exports) module.exports = api;
   else root.VocabCore = api;

@@ -231,7 +231,9 @@
 <script>
   const A = "assets/";
   const $ = id => document.getElementById(id);
-  const sfx = n => { const a = new Audio(`${A}sfx/${n}.wav`); a.volume = .6; a.play().catch(() => {}); };
+  // 笛（試合開始など）は大きく聞こえるので 0.6倍（2026-11-30 先生「ゲーム開始の音がうるさい」）
+  const SFX_VOL = { whistle: .6 * .6 };
+  const sfx = n => { const a = new Audio(`${A}sfx/${n}.wav`); a.volume = SFX_VOL[n] ?? .6; a.play().catch(() => {}); };
   const esc = s => s.replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
   const shuffle = a => { a = a.slice(); for (let k = a.length - 1; k > 0; k--) { const j = Math.floor(Math.random() * (k + 1)); [a[k], a[j]] = [a[j], a[k]]; } return a; };
   const P = new URLSearchParams(location.search);
@@ -340,7 +342,7 @@
     if (!notes.length && P.has("selftest")) notes = words;
     $("ko-modes").hidden = !askMode; $("ko-mode").hidden = askMode; $("ko-mode-name").textContent = MODE_NAME[MODE];
     $("ko-empty").hidden = notes.length > 0; $("start").disabled = !notes.length;
-    match = shuffle(notes).slice(0, N); matchP = 0; q = 0; me = 0; op = 0; streak = 0; missed = []; busy = true;
+    match = VocabCore.pickMatch(DECK, VPStore.loadState(), notes, N); matchP = 0; q = 0; me = 0; op = 0; streak = 0; missed = []; busy = true;
     $("s-me").textContent = 0; $("s-op").textContent = 0; $("streak").textContent = 0; $("qall").textContent = match.length; $("ko-n").textContent = match.length;
     $("kickoff").showModal();
   }
