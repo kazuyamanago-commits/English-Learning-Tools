@@ -5,158 +5,85 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>速読タイマー</title>
     <style>
+        /* 2026-12-05 シリーズデザイン（案B「緑が主役」）に合わせて見た目だけ変更。正本 .company/dev/projects/series-design.md */
+        :root {
+            --bg: #F2FBF5; --ink: #1C1917; --ink-soft: #57534E; --line: #1C1917; --card: #FFFFFF;
+            --main: #15803D; --on-main: #FFFFFF; --main-hi: #166534; --glow: #86EFAC;
+            --sub: #1D4ED8; --sub-deep: #1E40AF; --deco: #60A5FA;
+            --tile1: #BBF7D0; --tile2: #BFDBFE; --tile3: #A7F3D0; --tile4: #99F6E4;
+            --soft: #F0FDF4; --red: #DC2626;
+            --shadow: 4px 4px 0 var(--line); --shadow-sm: 2px 2px 0 var(--line);
+            --font: "Hiragino Sans", "Hiragino Kaku Gothic ProN", "Yu Gothic UI", "Meiryo", system-ui, sans-serif;
+        }
         * { box-sizing: border-box; margin: 0; padding: 0; }
-        body {
-            font-family: 'Helvetica Neue', Arial, 'Hiragino Kaku Gothic ProN', sans-serif;
-            background: #f0f4f8;
-            color: #333;
-            min-height: 100vh;
-            display: flex;
-            flex-direction: column;
-            align-items: center;
-            padding: 24px 16px;
-        }
-        h1 {
-            font-size: 1.5rem;
-            color: #2d6a4f;
-            margin-bottom: 8px;
-            text-align: center;
-            font-weight: bold;
-        }
-        .subtitle {
-            font-size: 0.85rem;
-            color: #888;
-            margin-bottom: 24px;
-            text-align: center;
-        }
-        .card {
-            background: white;
-            border-radius: 12px;
-            box-shadow: 0 2px 8px rgba(0,0,0,0.08);
-            padding: 24px;
-            width: 100%;
-            max-width: 480px;
-            margin-bottom: 16px;
-        }
-        .card h2 {
-            font-size: 1rem;
-            color: #444;
-            margin-bottom: 16px;
-            padding-bottom: 8px;
-            border-bottom: 2px solid #e8f5e9;
-        }
+        body { font-family: var(--font); background: var(--bg); color: var(--ink); min-height: 100vh; display: flex; flex-direction: column; align-items: center; padding: 20px 16px 28px; line-height: 1.5; }
+        :focus-visible { outline: 3px solid var(--sub); outline-offset: 3px; }
+        .hero { width: 100%; max-width: 480px; background: var(--main); color: var(--on-main); border: 3px solid var(--line); border-radius: 18px; box-shadow: var(--shadow); padding: 18px 20px 16px; margin-bottom: 20px; position: relative; overflow: hidden; }
+        .hero::after { content: ""; position: absolute; right: -26px; top: -26px; width: 110px; height: 110px; border-radius: 50%; background: var(--deco); }
+        h1 { font-size: 1.8rem; font-weight: 900; line-height: 1.2; position: relative; z-index: 1; }
+        .subtitle { font-size: .88rem; font-weight: 700; margin-top: 4px; position: relative; z-index: 1; }
+        .card { background: var(--card); border: 3px solid var(--line); border-radius: 16px; box-shadow: var(--shadow); padding: 18px; width: 100%; max-width: 480px; margin-bottom: 18px; }
+        .card h2 { display: inline-block; font-size: .95rem; font-weight: 900; background: var(--ink); color: #fff; padding: 3px 12px; border-radius: 8px; margin-bottom: 14px; }
 
         /* 語数選択 */
-        select {
-            width: 100%;
-            padding: 10px 14px;
-            font-size: 1rem;
-            border: 2px solid #ccc;
-            border-radius: 8px;
-            background: white;
-            cursor: pointer;
-            appearance: auto;
-        }
-        select:focus { outline: none; border-color: #2d6a4f; }
+        select { width: 100%; min-height: 48px; padding: 10px 14px; font-size: 1rem; font-family: inherit; font-weight: 700; color: var(--ink); border: 2px solid var(--line); border-radius: 10px; background: var(--soft); cursor: pointer; appearance: auto; }
+        select:focus { outline: 3px solid var(--sub); outline-offset: 1px; }
         #custom-input { display: none; margin-top: 10px; }
-        #custom-input input {
-            width: 100%;
-            padding: 10px 14px;
-            font-size: 1rem;
-            border: 2px solid #ccc;
-            border-radius: 8px;
-        }
-        #custom-input input:focus { outline: none; border-color: #2d6a4f; }
+        #custom-input input { width: 100%; min-height: 48px; padding: 10px 14px; font-size: 1rem; font-family: inherit; border: 2px solid var(--line); border-radius: 10px; }
+        #custom-input input:focus { outline: 3px solid var(--sub); outline-offset: 1px; }
 
         /* タイマー */
-        .timer-display {
-            text-align: center;
-            font-size: 4.5rem;
-            font-weight: bold;
-            font-variant-numeric: tabular-nums;
-            color: #2d6a4f;
-            letter-spacing: 2px;
-            margin: 12px 0 20px;
-        }
-        .timer-display.running { color: #e63946; }
+        .timer-display { text-align: center; font-size: 4.6rem; line-height: 1.1; font-weight: 900; font-variant-numeric: tabular-nums; color: #fff; background: var(--ink); border-radius: 14px; padding: 14px 0; margin: 0 0 16px; letter-spacing: 1px; }
+        .timer-display.running { color: var(--glow); }
 
-        .btn {
-            display: block;
-            width: 100%;
-            padding: 14px;
-            font-size: 1.1rem;
-            font-weight: bold;
-            border: none;
-            border-radius: 8px;
-            cursor: pointer;
-            transition: background 0.15s;
-        }
-        .btn:disabled { background: #d0d0d0; color: #999; cursor: not-allowed; }
-        .btn-start { background: #2d6a4f; color: white; }
-        .btn-start:not(:disabled):hover { background: #245a41; }
-        .btn-stop { background: #e63946; color: white; display: none; margin-top: 0; }
-        .btn-stop:hover { background: #c1121f; }
-        .btn-reset { background: #eee; color: #555; font-size: 0.95rem; margin-top: 12px; display: none; }
-        .btn-reset:hover { background: #ddd; }
+        .btn { display: flex; align-items: center; justify-content: center; width: 100%; min-height: 56px; padding: 14px; font-size: 1.1rem; font-weight: 900; font-family: inherit; border: 3px solid var(--line); border-radius: 12px; cursor: pointer; box-shadow: var(--shadow-sm); transition: transform .1s ease-out, box-shadow .1s ease-out; }
+        .btn:active:not(:disabled) { transform: translate(2px,2px); box-shadow: none; }
+        .btn:disabled { background: #E7E5E4; color: var(--ink-soft); border-style: dashed; box-shadow: none; cursor: not-allowed; }
+        .btn-start { background: var(--main); color: var(--on-main); }
+        .btn-start:not(:disabled):hover { background: var(--main-hi); }
+        .btn-stop { background: var(--sub); color: #fff; display: none; margin-top: 0; min-height: 72px; font-size: 1.25rem; }
+        .btn-stop:hover { background: var(--sub-deep); }
+        .btn-reset { background: var(--card); color: var(--ink); font-size: .95rem; margin-top: 12px; display: none; }
 
         /* WPM結果 */
-        #wpm-result {
-            display: none;
-            text-align: center;
-            margin-top: 20px;
-            padding: 16px;
-            background: #e8f5e9;
-            border-radius: 10px;
-        }
-        .wpm-number { font-size: 3rem; font-weight: bold; color: #2d6a4f; }
-        .wpm-unit { font-size: 1rem; color: #2d6a4f; font-weight: bold; }
-        .wpm-detail { font-size: 0.85rem; color: #666; margin-top: 8px; }
+        #wpm-result { display: none; text-align: center; margin-top: 18px; padding: 14px; background: var(--tile1); border: 3px solid var(--line); border-radius: 14px; }
+        .wpm-number { font-size: 3.4rem; font-weight: 900; color: var(--ink); font-variant-numeric: tabular-nums; }
+        .wpm-unit { font-size: 1.05rem; color: var(--ink); font-weight: 900; }
+        .wpm-detail { font-size: .88rem; color: var(--ink-soft); font-weight: 700; margin-top: 4px; }
 
         /* Weblio */
         .weblio-row { display: flex; gap: 8px; }
-        .weblio-row input {
-            flex: 1;
-            padding: 10px 14px;
-            font-size: 1rem;
-            border: 2px solid #ccc;
-            border-radius: 8px;
-        }
-        .weblio-row input:focus { outline: none; border-color: #e07b00; }
-        .btn-weblio {
-            background: #e07b00;
-            color: white;
-            border: none;
-            border-radius: 8px;
-            padding: 10px 18px;
-            font-size: 1rem;
-            font-weight: bold;
-            cursor: pointer;
-            white-space: nowrap;
-            transition: background 0.15s;
-        }
-        .btn-weblio:hover { background: #c96d00; }
-        .weblio-hint { font-size: 0.8rem; color: #999; margin-top: 6px; }
+        .weblio-row input { flex: 1; min-width: 0; min-height: 48px; padding: 10px 14px; font-size: 1rem; font-family: inherit; border: 2px solid var(--line); border-radius: 10px; }
+        .weblio-row input:focus { outline: 3px solid var(--sub); outline-offset: 1px; }
+        .btn-weblio { background: var(--sub); color: #fff; border: 3px solid var(--line); border-radius: 10px; padding: 10px 16px; min-height: 48px; font-size: 1rem; font-weight: 900; font-family: inherit; cursor: pointer; white-space: nowrap; box-shadow: var(--shadow-sm); }
+        .btn-weblio:hover { background: var(--sub-deep); }
+        .btn-weblio:active { transform: translate(2px,2px); box-shadow: none; }
+        .weblio-hint { font-size: .82rem; color: var(--ink-soft); font-weight: 600; margin-top: 6px; }
 
         /* WPM履歴 */
-        .hist-empty { text-align: center; padding: 32px 16px; color: #bbb; font-size: 0.9rem; }
-        .hist-row { display: flex; align-items: center; gap: 10px; padding: 9px 0; border-bottom: 1px solid #f1f5f9; font-size: 0.83rem; }
+        .hist-empty { text-align: center; padding: 28px 16px; color: var(--ink-soft); font-size: .92rem; font-weight: 700; border: 2px dashed var(--ink-soft); border-radius: 12px; }
+        .hist-row { display: flex; align-items: center; gap: 10px; padding: 9px 0; border-bottom: 2px solid #E7E5E4; font-size: .85rem; }
         .hist-row:last-child { border-bottom: none; }
-        .hist-date { color: #999; min-width: 128px; flex-shrink: 0; }
-        .hist-bar-wrap { flex: 1; background: #f1f5f9; border-radius: 4px; height: 13px; overflow: hidden; }
-        .hist-bar { height: 100%; background: linear-gradient(90deg, #2d6a4f, #52b788); border-radius: 4px; transition: width 0.4s; }
-        .hist-wpm { font-weight: bold; color: #2d6a4f; min-width: 64px; text-align: right; }
-        .hist-words { color: #bbb; min-width: 40px; text-align: right; font-size: 0.78rem; }
-        .hist-best { display: inline-block; background: #e8f5e9; color: #2d6a4f; border-radius: 4px; font-size: 0.72rem; font-weight: bold; padding: 1px 5px; margin-left: 4px; vertical-align: middle; }
-        .btn-clear { display: block; margin: 14px auto 0; background: none; border: none; color: #ccc; font-size: 0.78rem; cursor: pointer; text-decoration: underline; }
-        .btn-clear:hover { color: #e63946; }
+        .hist-date { color: var(--ink-soft); font-weight: 600; min-width: 128px; flex-shrink: 0; }
+        .hist-bar-wrap { flex: 1; background: var(--card); border: 2px solid var(--line); border-radius: 6px; height: 14px; overflow: hidden; }
+        .hist-bar { height: 100%; background: var(--main); transition: width 0.4s; }
+        .hist-wpm { font-weight: 900; color: var(--ink); min-width: 64px; text-align: right; }
+        .hist-words { color: var(--ink-soft); min-width: 40px; text-align: right; font-size: .8rem; }
+        .hist-best { display: inline-block; background: var(--glow); color: var(--ink); border: 1.5px solid var(--line); border-radius: 999px; font-size: .7rem; font-weight: 900; padding: 0 6px; margin-left: 4px; vertical-align: middle; }
+        .btn-clear { display: block; margin: 14px auto 0; min-height: 44px; padding: 6px 14px; background: none; border: 2px solid var(--ink-soft); border-radius: 10px; color: var(--ink-soft); font-size: .82rem; font-weight: 700; font-family: inherit; cursor: pointer; }
+        .btn-clear:hover { color: var(--red); border-color: var(--red); }
 
-        footer { margin-top: 8px; font-size: 0.8rem; color: #bbb; text-align: center; }
+        footer { margin-top: 4px; font-size: .8rem; color: var(--ink-soft); font-weight: 600; text-align: center; }
+        @media (max-width: 400px) { .hist-date { min-width: 0; font-size: .75rem; } }
+        @media (prefers-reduced-motion: reduce) { *, *::before, *::after { transition: none !important; } }
     </style>
 </head>
 <body>
 
+<header class="hero">
 <h1>速読タイマー</h1>
 <p class="subtitle">Speed Reading Timer — 英コミュⅠ</p>
+</header>
 
 <!-- ① 語数 -->
 <div class="card">

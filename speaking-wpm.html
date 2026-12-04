@@ -4,171 +4,231 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Speaking WPM Meter</title>
+<!--
+  2026-12-05 見た目を作り直し（ui-ux-pro-max スキル＋シリーズデザイン案B）。計測・保存のしくみは前の版と同じ
+  （記録の保存先も前と同じ）。
+  スタイル：Vibrant & Block-based（語学・教育アプリ向けの第2推奨）を教室向けに弱めた形。
+  配色：シリーズ共通の案B「緑が主役」（緑＋青。文字のコントラストは 4.5:1 以上）。
+  外部フォントは読み込まない（学校のネットワーク・日本語表示のため）。絵文字アイコンは SVG に置きかえ。
+-->
 <style>
+:root {
+  /* ── シリーズ共通の色：案B「緑が主役」（2026-12-05 先生が決定・正本 dev/projects/series-design.md） ── */
+  --bg: #F2FBF5;          /* 画面の地 */
+  --ink: #1C1917;         /* 文字・枠 */
+  --ink-soft: #57534E;    /* 補助の文字 */
+  --line: #1C1917;
+  --card: #FFFFFF;
+  --main: #15803D;        /* いちばん目立つ面（見出し・タップボタン・マイク） */
+  --on-main: #FFFFFF;     /* その上の文字 */
+  --main-hi: #166534;     /* タップした瞬間 */
+  --glow: #86EFAC;        /* 黒い時計の上の数字（計測中） */
+  --sub: #1D4ED8;         /* ボタン（スタート・保存） */
+  --sub-deep: #1E40AF;
+  --deco: #60A5FA;        /* 見出しの丸 */
+  --tile1: #BBF7D0; --tile2: #BFDBFE; --tile3: #A7F3D0; --tile4: #99F6E4;  /* ホームの4枚 */
+  --soft: #F0FDF4;        /* 数字入力の地 */
+  --note: #ECFCCB;        /* 注意の箱 */
+  --info: #DBEAFE;        /* 案内の箱 */
+  --done: #FFFFFF;        /* 時計の数字（計測完了） */
+  --green: #15803D;
+  --green-bg: #DCFCE7;
+  --red: #DC2626;
+  --radius: 14px;
+  --shadow: 4px 4px 0 var(--line);
+  --shadow-sm: 2px 2px 0 var(--line);
+  --font: "Hiragino Sans", "Hiragino Kaku Gothic ProN", "Yu Gothic UI", "Meiryo", system-ui, sans-serif;
+}
 * { box-sizing: border-box; margin: 0; padding: 0; }
-body { font-family: system-ui, -apple-system, sans-serif; background: #f8fafc; color: #1e293b; min-height: 100vh; }
+body { font-family: var(--font); background: var(--bg); color: var(--ink); min-height: 100vh; line-height: 1.5; font-size: 16px; }
+button { font-family: inherit; }
+:focus-visible { outline: 3px solid var(--sub); outline-offset: 3px; }
+.icon { width: 1.25em; height: 1.25em; flex-shrink: 0; stroke: currentColor; fill: none; stroke-width: 2.2; stroke-linecap: round; stroke-linejoin: round; vertical-align: -0.2em; }
 
 /* Nav */
-.nav { background: #7c3aed; color: #fff; padding: 12px 16px; display: flex; align-items: center; gap: 10px; }
-.nav-back { background: none; border: none; color: #fff; font-size: 1rem; cursor: pointer; padding: 4px 8px; border-radius: 6px; white-space: nowrap; }
-.nav-back:hover { background: rgba(255,255,255,.2); }
-.nav-title { font-size: .95rem; font-weight: 600; }
+.nav { background: var(--ink); color: #fff; padding: 10px 12px; display: flex; align-items: center; gap: 10px; position: sticky; top: 0; z-index: 10; }
+.nav-back { display: inline-flex; align-items: center; gap: 4px; min-height: 44px; background: none; border: 2px solid rgba(255,255,255,.35); color: #fff; font-size: .95rem; font-weight: 700; cursor: pointer; padding: 6px 12px; border-radius: 10px; white-space: nowrap; }
+.nav-back:hover { background: rgba(255,255,255,.12); }
+.nav-title { font-size: 1rem; font-weight: 800; letter-spacing: .02em; }
 
 /* Screens */
 .screen { display: none; }
 .screen.active { display: block; }
 
 /* HOME */
-.home-header { background: #7c3aed; padding: 28px 16px 24px; text-align: center; color: #fff; }
-.home-header-icon { font-size: 2.8rem; margin-bottom: 6px; }
-.home-header h1 { font-size: 1.4rem; font-weight: 700; margin-bottom: 4px; }
-.home-header p { font-size: .82rem; opacity: .8; }
-.home-cards { padding: 20px 16px; max-width: 480px; margin: 0 auto; display: flex; flex-direction: column; gap: 12px; }
-.home-card { background: #fff; border: 2px solid #e2e8f0; border-radius: 14px; padding: 18px 16px; cursor: pointer; display: flex; align-items: center; gap: 14px; transition: all .15s; }
-.home-card:hover { border-color: #7c3aed; box-shadow: 0 4px 14px rgba(124,58,237,.12); transform: translateY(-1px); }
-.home-card-icon { font-size: 2.2rem; flex-shrink: 0; }
-.home-card h2 { font-size: .98rem; font-weight: 600; margin-bottom: 2px; }
-.home-card p { font-size: .78rem; color: #64748b; }
+.home-wrap { max-width: 520px; margin: 0 auto; padding: 20px 16px 32px; }
+.home-header { background: var(--main); color: var(--on-main); border: 3px solid var(--line); border-radius: 20px; box-shadow: var(--shadow); padding: 22px 20px; margin-bottom: 20px; position: relative; overflow: hidden; }
+.home-header::after { content: ""; position: absolute; right: -28px; top: -28px; width: 120px; height: 120px; border-radius: 50%; background: var(--deco); opacity: .9; }
+.home-kicker { font-size: .8rem; font-weight: 800; letter-spacing: .12em; text-transform: uppercase; }
+.home-header h1 { font-size: 2rem; line-height: 1.1; font-weight: 900; margin: 6px 0 8px; position: relative; z-index: 1; }
+.home-header p { font-size: .92rem; font-weight: 600; position: relative; z-index: 1; }
+.home-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
+.home-card { text-align: left; border: 3px solid var(--line); border-radius: var(--radius); box-shadow: var(--shadow); padding: 16px 14px; cursor: pointer; display: flex; flex-direction: column; gap: 10px; min-height: 150px; color: var(--ink); transition: transform .15s ease-out, box-shadow .15s ease-out; }
+.home-card:hover { transform: translate(-2px,-2px); box-shadow: 6px 6px 0 var(--line); }
+.home-card:active { transform: translate(2px,2px); box-shadow: var(--shadow-sm); }
+.home-card .icon { width: 34px; height: 34px; }
+.home-card h2 { font-size: 1.02rem; font-weight: 800; line-height: 1.3; }
+.home-card p { font-size: .8rem; color: var(--ink); opacity: .85; }
+.c-peach { background: var(--tile1); } .c-mint { background: var(--tile2); } .c-sky { background: var(--tile3); } .c-lilac { background: var(--tile4); }
+.home-card.wide { grid-column: 1 / -1; min-height: 0; flex-direction: row; align-items: center; }
 
 /* Shared layout */
-.page-wrap { padding: 16px; max-width: 480px; margin: 0 auto; }
+.page-wrap { padding: 16px; max-width: 520px; margin: 0 auto; }
 
 /* Mode tabs */
-.mode-tabs { display: flex; gap: 8px; margin-bottom: 14px; }
-.mode-tab { padding: 7px 16px; border: 2px solid #e2e8f0; border-radius: 20px; font-size: .8rem; cursor: pointer; background: #fff; color: #475569; transition: all .15s; }
-.mode-tab.active { border-color: #7c3aed; background: #7c3aed; color: #fff; font-weight: 600; }
+.mode-tabs { display: flex; gap: 0; margin-bottom: 14px; border: 3px solid var(--line); border-radius: 12px; overflow: hidden; }
+.mode-tab { flex: 1; min-height: 48px; padding: 8px 10px; border: none; font-size: .92rem; font-weight: 700; cursor: pointer; background: var(--card); color: var(--ink); display: inline-flex; align-items: center; justify-content: center; gap: 6px; }
+.mode-tab + .mode-tab { border-left: 3px solid var(--line); }
+.mode-tab.active { background: var(--ink); color: #fff; }
 
 /* Timer card */
-.timer-card { background: #fff; border-radius: 16px; padding: 20px 16px 16px; margin-bottom: 12px; box-shadow: 0 1px 4px rgba(0,0,0,.07); text-align: center; }
-.timer-digits { font-size: 3.8rem; font-weight: 700; letter-spacing: -2px; font-variant-numeric: tabular-nums; color: #334155; transition: color .3s; }
-.timer-digits.running { color: #7c3aed; }
-.timer-digits.done { color: #059669; }
-.timer-sub { font-size: .73rem; color: #94a3b8; margin-top: 2px; }
+.timer-card { background: var(--ink); color: #fff; border: 3px solid var(--line); border-radius: 18px; padding: 18px 16px 14px; margin-bottom: 14px; text-align: center; box-shadow: var(--shadow); }
+.timer-digits { font-size: 4.6rem; line-height: 1; font-weight: 900; letter-spacing: -1px; font-variant-numeric: tabular-nums; color: #fff; transition: color .3s; }
+.timer-digits.running { color: var(--glow); }
+.timer-digits.done { color: var(--done); }
+.timer-sub { font-size: .85rem; color: #D6D3D1; margin-top: 6px; font-weight: 600; }
 
 /* Stats row */
-.stats-row { display: flex; gap: 10px; margin-bottom: 12px; }
-.stat-card { background: #fff; border-radius: 12px; padding: 12px; flex: 1; text-align: center; box-shadow: 0 1px 4px rgba(0,0,0,.07); }
-.stat-num { font-size: 1.9rem; font-weight: 700; color: #7c3aed; }
-.stat-label { font-size: .7rem; color: #94a3b8; margin-top: 2px; }
+.stats-row { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; margin-bottom: 14px; }
+.stat-card { background: var(--card); border: 3px solid var(--line); border-radius: var(--radius); padding: 10px 12px; text-align: center; box-shadow: var(--shadow-sm); }
+.stat-num { font-size: 2.4rem; line-height: 1.1; font-weight: 900; font-variant-numeric: tabular-nums; color: var(--ink); }
+.stat-label { font-size: .8rem; color: var(--ink-soft); font-weight: 700; margin-top: 2px; }
 
 /* Click button */
-.click-btn { width: 100%; min-height: 110px; border: none; border-radius: 16px; background: #7c3aed; color: #fff; font-size: 1.1rem; font-weight: 600; cursor: pointer; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 6px; box-shadow: 0 4px 14px rgba(124,58,237,.3); transition: all .1s; user-select: none; -webkit-user-select: none; margin-bottom: 10px; }
-.click-btn:active { transform: scale(.96); box-shadow: 0 2px 6px rgba(124,58,237,.2); }
-.click-btn:disabled { background: #e2e8f0; color: #94a3b8; box-shadow: none; cursor: default; }
-.click-sub { font-size: .76rem; opacity: .75; }
+.click-btn { width: 100%; min-height: 150px; border: 3px solid var(--line); border-radius: 20px; background: var(--main); color: var(--on-main); font-size: 1.3rem; font-weight: 900; cursor: pointer; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 6px; box-shadow: 6px 6px 0 var(--line); transition: transform .08s ease-out, box-shadow .08s ease-out, background .08s; user-select: none; -webkit-user-select: none; touch-action: manipulation; margin-bottom: 14px; }
+.click-btn .icon { width: 44px; height: 44px; }
+.click-btn.flash, .click-btn:active:not(:disabled) { transform: translate(4px,4px); box-shadow: 2px 2px 0 var(--line); background: var(--main-hi); }
+.click-btn:disabled { background: #E7E5E4; color: var(--ink-soft); box-shadow: none; cursor: not-allowed; border-style: dashed; }
+.click-sub { font-size: .85rem; font-weight: 700; }
 
 /* Control row */
-.ctrl-row { display: flex; gap: 10px; }
-.ctrl-btn { flex: 1; padding: 12px; border: none; border-radius: 10px; font-size: .9rem; font-weight: 600; cursor: pointer; transition: opacity .15s; }
-.ctrl-start { background: #059669; color: #fff; }
-.ctrl-stop  { background: #dc2626; color: #fff; }
-.ctrl-reset { background: #f1f5f9; color: #475569; }
-.ctrl-btn:hover { opacity: .88; }
-.ctrl-btn:disabled { opacity: .4; cursor: default; }
+.ctrl-row { display: grid; grid-template-columns: 2fr 1fr; gap: 12px; }
+.ctrl-btn { min-height: 52px; padding: 12px; border: 3px solid var(--line); border-radius: 12px; font-size: 1rem; font-weight: 800; cursor: pointer; box-shadow: var(--shadow-sm); display: inline-flex; align-items: center; justify-content: center; gap: 6px; transition: transform .1s ease-out, box-shadow .1s ease-out; }
+.ctrl-btn:active:not(:disabled) { transform: translate(2px,2px); box-shadow: none; }
+.ctrl-start { background: var(--sub); color: #fff; }
+.ctrl-stop  { background: var(--red); color: #fff; }
+.ctrl-reset { background: var(--card); color: var(--ink); }
+.ctrl-btn:disabled { opacity: .55; cursor: not-allowed; }
 
 /* Result panel */
-.result-panel { background: #f0fdf4; border: 2px solid #86efac; border-radius: 14px; padding: 20px 16px; margin-top: 14px; text-align: center; }
-.result-wpm { font-size: 3.2rem; font-weight: 700; color: #059669; }
-.result-label { font-size: .82rem; color: #166534; margin-bottom: 14px; }
+.result-panel { background: var(--green-bg); border: 3px solid var(--line); border-radius: 18px; box-shadow: var(--shadow); padding: 18px 16px; margin-top: 18px; text-align: center; }
+.result-head { display: inline-flex; align-items: center; gap: 6px; font-size: .95rem; font-weight: 800; color: var(--green); }
+.result-wpm { font-size: 4rem; line-height: 1.1; font-weight: 900; color: var(--ink); font-variant-numeric: tabular-nums; }
+.result-label { font-size: .85rem; color: var(--ink-soft); font-weight: 700; margin-bottom: 12px; }
 
 /* Gauge */
 .gauge-wrap { margin: 8px 0 4px; }
-.gauge-track { height: 10px; background: #e2e8f0; border-radius: 5px; overflow: hidden; margin-bottom: 5px; }
-.gauge-fill { height: 100%; border-radius: 5px; transition: width .6s ease; }
-.gauge-ticks { display: flex; justify-content: space-between; font-size: .62rem; color: #94a3b8; padding: 0 1px; }
-.gauge-rating { font-size: .95rem; font-weight: 600; margin-top: 6px; }
+.gauge-track { height: 16px; background: var(--card); border: 2px solid var(--line); border-radius: 8px; overflow: hidden; margin-bottom: 6px; }
+.gauge-fill { height: 100%; transition: width .6s ease-out; }
+.gauge-ticks { display: flex; justify-content: space-between; font-size: .75rem; color: var(--ink-soft); font-weight: 700; padding: 0 1px; }
+.gauge-rating { font-size: 1.05rem; font-weight: 900; margin-top: 8px; }
 
 /* Save form */
-.save-form { text-align: left; margin-top: 14px; background: #fff; border-radius: 12px; border: 1px solid #e2e8f0; padding: 14px; }
-.save-form-title { font-size: .85rem; font-weight: 600; margin-bottom: 10px; }
-.field-group { display: flex; flex-direction: column; gap: 8px; }
-.field-label { font-size: .75rem; color: #64748b; font-weight: 500; margin-bottom: 3px; }
-.f-input { width: 100%; padding: 8px 12px; border: 1.5px solid #e2e8f0; border-radius: 8px; font-size: .9rem; font-family: inherit; }
-.f-input:focus { outline: none; border-color: #7c3aed; }
-.save-btn { width: 100%; padding: 10px; background: #7c3aed; color: #fff; border: none; border-radius: 8px; font-size: .9rem; font-weight: 600; cursor: pointer; margin-top: 8px; }
-.save-btn:hover { background: #6d28d9; }
+.save-form { text-align: left; margin-top: 16px; background: var(--card); border-radius: 12px; border: 2px solid var(--line); padding: 14px; }
+.save-form-title { display: flex; align-items: center; gap: 6px; font-size: .95rem; font-weight: 800; margin-bottom: 10px; }
+.field-group { display: flex; flex-direction: column; gap: 10px; }
+.field-label { display: block; font-size: .85rem; color: var(--ink); font-weight: 700; margin-bottom: 4px; }
+.f-input { width: 100%; min-height: 48px; padding: 10px 12px; border: 2px solid var(--line); border-radius: 10px; font-size: 1rem; font-family: inherit; background: #fff; color: var(--ink); }
+.f-input:focus { outline: 3px solid var(--sub); outline-offset: 1px; }
+.save-btn { width: 100%; min-height: 52px; padding: 12px; background: var(--sub); color: #fff; border: 3px solid var(--line); border-radius: 12px; font-size: 1rem; font-weight: 800; cursor: pointer; margin-top: 12px; box-shadow: var(--shadow-sm); display: inline-flex; align-items: center; justify-content: center; gap: 6px; }
+.save-btn:hover { background: var(--sub-deep); }
+.save-btn:active { transform: translate(2px,2px); box-shadow: none; }
 
 /* Transcribe screen */
-.info-box { border-radius: 10px; padding: 11px 14px; font-size: .8rem; margin-bottom: 14px; }
-.info-blue { background: #eff6ff; border: 1px solid #bfdbfe; color: #1e40af; }
-.transcript-box { background: #fff; border: 1.5px solid #e2e8f0; border-radius: 12px; padding: 14px; min-height: 100px; font-size: .92rem; line-height: 1.65; color: #334155; margin-bottom: 12px; white-space: pre-wrap; transition: border-color .3s; }
-.transcript-box.listening { border-color: #ef4444; }
-@keyframes pulse { 0%,100%{opacity:1}50%{opacity:.5} }
-.listening-dot { display: inline-block; width: 8px; height: 8px; border-radius: 50%; background: #ef4444; animation: pulse 1.2s infinite; margin-right: 6px; }
-.mic-btn { width: 100%; padding: 14px; border: none; border-radius: 14px; font-size: .95rem; font-weight: 600; cursor: pointer; background: #7c3aed; color: #fff; margin-bottom: 10px; transition: background .15s; }
-.mic-btn.active { background: #dc2626; }
+.info-box { display: flex; gap: 8px; align-items: flex-start; border-radius: 12px; padding: 12px 14px; font-size: .88rem; font-weight: 600; margin-bottom: 14px; border: 2px solid var(--line); }
+.info-blue { background: var(--info); color: var(--ink); }
+.info-yellow { background: var(--note); color: var(--ink); }
+.transcript-box { background: var(--card); border: 3px solid var(--line); border-radius: 14px; padding: 14px; min-height: 110px; font-size: 1rem; line-height: 1.7; color: var(--ink); margin-bottom: 14px; white-space: pre-wrap; transition: border-color .3s; }
+.transcript-box.listening { border-color: var(--red); }
+@keyframes pulse { 0%,100%{opacity:1}50%{opacity:.4} }
+.listening-dot { display: inline-block; width: 10px; height: 10px; border-radius: 50%; background: var(--red); animation: pulse 1.2s infinite; margin-right: 6px; }
+.mic-btn { width: 100%; min-height: 64px; padding: 14px; border: 3px solid var(--line); border-radius: 16px; font-size: 1.1rem; font-weight: 900; cursor: pointer; background: var(--main); color: var(--on-main); margin-bottom: 12px; box-shadow: var(--shadow); display: inline-flex; align-items: center; justify-content: center; gap: 8px; }
+.mic-btn.active { background: var(--red); color: #fff; }
+.mic-btn:active { transform: translate(3px,3px); box-shadow: var(--shadow-sm); }
 
 /* Manual input screen */
-.input-card { background: #fff; border-radius: 14px; padding: 20px; box-shadow: 0 1px 4px rgba(0,0,0,.07); }
-.input-card h2 { font-size: 1rem; font-weight: 600; margin-bottom: 14px; }
-.info-yellow { background: #fef3c7; border: 1px solid #fde68a; color: #92400e; }
-.big-num-input { font-size: 2.5rem; font-weight: 700; width: 100%; text-align: center; padding: 12px; border: 2px solid #e2e8f0; border-radius: 10px; color: #7c3aed; font-family: inherit; }
-.big-num-input:focus { outline: none; border-color: #7c3aed; }
+.input-card { background: var(--card); border: 3px solid var(--line); border-radius: 16px; padding: 18px; box-shadow: var(--shadow); }
+.input-card h2 { font-size: 1.1rem; font-weight: 900; margin-bottom: 14px; }
+.big-num-input { font-size: 3rem; font-weight: 900; width: 100%; text-align: center; padding: 10px; border: 3px solid var(--line); border-radius: 12px; color: var(--ink); font-family: inherit; background: var(--soft); font-variant-numeric: tabular-nums; }
+.big-num-input:focus { outline: 3px solid var(--sub); outline-offset: 2px; }
 
 /* History screen */
-.chart-card { background: #fff; border-radius: 14px; padding: 16px; margin-bottom: 14px; box-shadow: 0 1px 4px rgba(0,0,0,.07); }
-.chart-card h3 { font-size: .88rem; font-weight: 600; color: #475569; margin-bottom: 12px; }
-.record-list { display: flex; flex-direction: column; gap: 8px; }
-.record-item { background: #fff; border-radius: 10px; padding: 11px 14px; box-shadow: 0 1px 4px rgba(0,0,0,.07); display: flex; align-items: center; gap: 12px; }
-.record-wpm { font-size: 1.5rem; font-weight: 700; min-width: 56px; text-align: right; }
+.chart-card { background: var(--card); border: 3px solid var(--line); border-radius: 16px; padding: 14px; margin-bottom: 16px; box-shadow: var(--shadow); }
+.chart-card h3 { display: flex; align-items: center; gap: 6px; font-size: .95rem; font-weight: 800; color: var(--ink); margin-bottom: 10px; }
+.record-list { display: flex; flex-direction: column; gap: 10px; }
+.record-item { background: var(--card); border: 2px solid var(--line); border-radius: 12px; padding: 10px 8px 10px 0; display: flex; align-items: center; gap: 12px; overflow: hidden; }
+.record-wpm { font-size: 1.6rem; font-weight: 900; min-width: 72px; text-align: center; font-variant-numeric: tabular-nums; align-self: stretch; display: flex; align-items: center; justify-content: center; border-right: 2px solid var(--line); margin: -10px 0; }
 .record-info { flex: 1; min-width: 0; }
-.record-topic { font-size: .88rem; font-weight: 500; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
-.record-meta { font-size: .72rem; color: #94a3b8; margin-top: 2px; }
-.del-btn { background: none; border: none; color: #cbd5e1; cursor: pointer; font-size: 1rem; padding: 4px 6px; border-radius: 6px; flex-shrink: 0; }
-.del-btn:hover { color: #dc2626; background: #fee2e2; }
-.no-records { text-align: center; color: #94a3b8; padding: 40px 16px; font-size: .88rem; }
-.clear-btn { width: 100%; padding: 10px; background: #fff; border: 1.5px solid #e2e8f0; border-radius: 8px; color: #94a3b8; font-size: .8rem; cursor: pointer; margin-top: 10px; }
-.clear-btn:hover { border-color: #dc2626; color: #dc2626; }
+.record-topic { display: flex; align-items: center; gap: 6px; font-size: .95rem; font-weight: 700; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.record-meta { font-size: .8rem; color: var(--ink-soft); margin-top: 2px; font-weight: 600; }
+.rating-chip { display: inline-block; padding: 0 8px; border-radius: 999px; color: #fff; font-weight: 800; font-size: .75rem; }
+.del-btn { background: none; border: 2px solid transparent; color: var(--ink-soft); cursor: pointer; min-width: 44px; min-height: 44px; border-radius: 10px; flex-shrink: 0; display: inline-flex; align-items: center; justify-content: center; }
+.del-btn:hover { color: var(--red); border-color: var(--red); background: #FEE2E2; }
+.no-records { text-align: center; color: var(--ink-soft); padding: 40px 16px; font-size: .95rem; font-weight: 700; border: 2px dashed var(--ink-soft); border-radius: 12px; }
+.clear-btn { width: 100%; min-height: 48px; padding: 10px; background: transparent; border: 2px solid var(--ink-soft); border-radius: 10px; color: var(--ink-soft); font-size: .88rem; font-weight: 700; cursor: pointer; margin-top: 14px; }
+.clear-btn:hover { border-color: var(--red); color: var(--red); }
 
 /* Toast */
-.toast { position: fixed; bottom: 28px; left: 50%; transform: translateX(-50%) translateY(10px); background: #1e293b; color: #fff; padding: 9px 20px; border-radius: 20px; font-size: .83rem; opacity: 0; pointer-events: none; z-index: 9999; transition: opacity .25s, transform .25s; white-space: nowrap; }
+.toast { position: fixed; bottom: 28px; left: 50%; transform: translateX(-50%) translateY(10px); background: var(--ink); color: #fff; padding: 10px 22px; border-radius: 12px; border: 2px solid #fff; font-size: .9rem; font-weight: 700; opacity: 0; pointer-events: none; z-index: 9999; transition: opacity .25s, transform .25s; white-space: nowrap; }
 .toast.show { opacity: 1; transform: translateX(-50%) translateY(0); }
 
 @media (max-width: 360px) {
-  .timer-digits { font-size: 3rem; }
-  .stat-num { font-size: 1.6rem; }
-  .result-wpm { font-size: 2.6rem; }
+  .timer-digits { font-size: 3.6rem; }
+  .stat-num { font-size: 2rem; }
+  .result-wpm { font-size: 3.2rem; }
+  .home-grid { grid-template-columns: 1fr; }
+  .home-card { min-height: 0; }
+}
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { transition: none !important; animation: none !important; }
 }
 </style>
 </head>
 <body>
-<div class="toast" id="toast"></div>
+<!-- SVG アイコン（Lucide 風・自作の線画） -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="i-ear" viewBox="0 0 24 24"><path d="M6 8.5a6 6 0 0 1 12 0c0 4-4 4.5-4 8a3.5 3.5 0 0 1-6.5 1.8"/><path d="M15 8.5a3 3 0 1 0-6 0c0 1.2.6 1.8 1.2 2.4"/></symbol>
+  <symbol id="i-pencil" viewBox="0 0 24 24"><path d="M17 3a2.8 2.8 0 0 1 4 4L7.5 20.5 2 22l1.5-5.5Z"/><path d="m15 5 4 4"/></symbol>
+  <symbol id="i-mic" viewBox="0 0 24 24"><rect x="9" y="2" width="6" height="12" rx="3"/><path d="M19 10v1a7 7 0 0 1-14 0v-1"/><path d="M12 18v4"/></symbol>
+  <symbol id="i-chart" viewBox="0 0 24 24"><path d="M3 3v18h18"/><path d="M7 16v-4"/><path d="M12 16V8"/><path d="M17 16v-7"/></symbol>
+  <symbol id="i-back" viewBox="0 0 24 24"><path d="m15 18-6-6 6-6"/></symbol>
+  <symbol id="i-timer" viewBox="0 0 24 24"><circle cx="12" cy="13" r="8"/><path d="M12 9v4l2 2"/><path d="M10 2h4"/></symbol>
+  <symbol id="i-play" viewBox="0 0 24 24"><path d="M7 4v16l13-8Z"/></symbol>
+  <symbol id="i-stop" viewBox="0 0 24 24"><rect x="5" y="5" width="14" height="14" rx="2"/></symbol>
+  <symbol id="i-tap" viewBox="0 0 24 24"><path d="M9 11V5a2 2 0 0 1 4 0v5"/><path d="M13 10a2 2 0 0 1 4 0v1a2 2 0 0 1 4 0v4a7 7 0 0 1-7 7h-1.5a6 6 0 0 1-4.7-2.3L4.5 16.8a2 2 0 0 1 3-2.6L9 15.5"/></symbol>
+  <symbol id="i-save" viewBox="0 0 24 24"><path d="M19 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11l5 5v11a2 2 0 0 1-2 2Z"/><path d="M17 21v-8H7v8"/><path d="M7 3v5h8"/></symbol>
+  <symbol id="i-check" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="m8 12 3 3 5-6"/></symbol>
+  <symbol id="i-info" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M12 16v-4"/><path d="M12 8h.01"/></symbol>
+  <symbol id="i-x" viewBox="0 0 24 24"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></symbol>
+</svg>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
 
 <!-- ───────── HOME ───────── -->
 <div id="home" class="screen active">
-  <div class="home-header">
-    <div class="home-header-icon">🗣️</div>
-    <h1>Speaking WPM Meter</h1>
-    <p>スピーキング速度を計測・記録する</p>
-  </div>
-  <div class="home-cards">
-    <div class="home-card" onclick="showScreen('measure')">
-      <div class="home-card-icon">👂</div>
-      <div>
-        <h2>計測する（聞き手用）</h2>
-        <p>クリックカウンターで語数を数え、WPMを算出する</p>
-      </div>
+  <div class="home-wrap">
+    <div class="home-header">
+      <div class="home-kicker">Speaking</div>
+      <h1>WPM Meter</h1>
+      <p>1分間に何語話せたかを計って、記録する</p>
     </div>
-    <div class="home-card" onclick="showScreen('input')">
-      <div class="home-card-icon">✏️</div>
-      <div>
-        <h2>自分の記録を入力</h2>
-        <p>ペアが計測してくれた自分のWPMを記録する</p>
-      </div>
-    </div>
-    <div class="home-card" onclick="showScreen('transcribe')">
-      <div class="home-card-icon">🎤</div>
-      <div>
-        <h2>音声で自動計測</h2>
-        <p>マイクで話すと自動でWPMを算出（Chrome/Edge）</p>
-      </div>
-    </div>
-    <div class="home-card" onclick="showScreen('history')">
-      <div class="home-card-icon">📈</div>
-      <div>
-        <h2>記録・グラフを見る</h2>
-        <p>過去のWPM記録と推移グラフ</p>
-      </div>
+    <div class="home-grid">
+      <button class="home-card c-peach" onclick="showScreen('measure')">
+        <svg class="icon" aria-hidden="true"><use href="#i-ear"/></svg>
+        <div><h2>計測する<br>（聞き手用）</h2><p>タップで語数を数えて WPM を出す</p></div>
+      </button>
+      <button class="home-card c-mint" onclick="showScreen('input')">
+        <svg class="icon" aria-hidden="true"><use href="#i-pencil"/></svg>
+        <div><h2>自分の記録を入力</h2><p>ペアが計ってくれた WPM を残す</p></div>
+      </button>
+      <button class="home-card c-sky" onclick="showScreen('transcribe')">
+        <svg class="icon" aria-hidden="true"><use href="#i-mic"/></svg>
+        <div><h2>音声で自動計測</h2><p>マイクで話すと自動で WPM（Chrome / Edge）</p></div>
+      </button>
+      <button class="home-card c-lilac" onclick="showScreen('history')">
+        <svg class="icon" aria-hidden="true"><use href="#i-chart"/></svg>
+        <div><h2>記録・グラフ</h2><p>これまでの WPM と伸び</p></div>
+      </button>
     </div>
   </div>
 </div>
@@ -176,24 +236,21 @@ body { font-family: system-ui, -apple-system, sans-serif; background: #f8fafc; c
 <!-- ───────── MEASURE ───────── -->
 <div id="measure" class="screen">
   <div class="nav">
-    <button class="nav-back" onclick="resetMeasure();showScreen('home')">← ホーム</button>
+    <button class="nav-back" onclick="resetMeasure();showScreen('home')"><svg class="icon" aria-hidden="true"><use href="#i-back"/></svg>ホーム</button>
     <span class="nav-title">計測モード（聞き手用）</span>
   </div>
   <div class="page-wrap">
 
-    <!-- Mode tabs -->
-    <div class="mode-tabs">
-      <button class="mode-tab active" id="tab-60s" onclick="setMeasureMode('60s')">⏱ 60秒（基本）</button>
-      <button class="mode-tab" id="tab-free" onclick="setMeasureMode('free')">▶ 自由タイマー</button>
+    <div class="mode-tabs" role="tablist">
+      <button class="mode-tab active" id="tab-60s" onclick="setMeasureMode('60s')"><svg class="icon" aria-hidden="true"><use href="#i-timer"/></svg>60秒（基本）</button>
+      <button class="mode-tab" id="tab-free" onclick="setMeasureMode('free')"><svg class="icon" aria-hidden="true"><use href="#i-play"/></svg>自由タイマー</button>
     </div>
 
-    <!-- Timer -->
     <div class="timer-card">
       <div class="timer-digits" id="timer-digits">1:00</div>
       <div class="timer-sub" id="timer-sub">60秒タイマー</div>
     </div>
 
-    <!-- Stats -->
     <div class="stats-row">
       <div class="stat-card">
         <div class="stat-num" id="stat-words">0</div>
@@ -205,22 +262,19 @@ body { font-family: system-ui, -apple-system, sans-serif; background: #f8fafc; c
       </div>
     </div>
 
-    <!-- Click button -->
     <button class="click-btn" id="click-btn" onclick="handleClick()" disabled>
-      <span style="font-size:2.2rem">👆</span>
+      <svg class="icon" aria-hidden="true"><use href="#i-tap"/></svg>
       <span>タップして 1語 カウント</span>
       <span class="click-sub" id="click-sub">まず「スタート」を押してください</span>
     </button>
 
-    <!-- Controls -->
     <div class="ctrl-row">
       <button class="ctrl-btn ctrl-start" id="main-btn" onclick="handleMainBtn()">スタート</button>
       <button class="ctrl-btn ctrl-reset" onclick="resetMeasure()">リセット</button>
     </div>
 
-    <!-- Result -->
     <div id="measure-result" class="result-panel" style="display:none">
-      <div style="font-size:.82rem;color:#166534;margin-bottom:4px;">計測完了！</div>
+      <div class="result-head"><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg>計測完了！</div>
       <div class="result-wpm" id="m-result-wpm">0</div>
       <div class="result-label">WPM（Words Per Minute）</div>
       <div class="gauge-wrap">
@@ -229,14 +283,14 @@ body { font-family: system-ui, -apple-system, sans-serif; background: #f8fafc; c
         <div class="gauge-rating" id="m-gauge-rating"></div>
       </div>
       <div class="save-form">
-        <div class="save-form-title">💾 この記録を保存する</div>
+        <div class="save-form-title"><svg class="icon" aria-hidden="true"><use href="#i-save"/></svg>この記録を保存する</div>
         <div class="field-group">
           <div>
-            <div class="field-label">トピック</div>
+            <label class="field-label" for="m-topic">トピック</label>
             <input class="f-input" id="m-topic" type="text" placeholder="例：自己紹介、環境問題">
           </div>
           <div>
-            <div class="field-label">日付</div>
+            <label class="field-label" for="m-date">日付</label>
             <input class="f-input" id="m-date" type="date">
           </div>
         </div>
@@ -250,20 +304,20 @@ body { font-family: system-ui, -apple-system, sans-serif; background: #f8fafc; c
 <!-- ───────── TRANSCRIBE ───────── -->
 <div id="transcribe" class="screen">
   <div class="nav">
-    <button class="nav-back" onclick="stopRecognition();showScreen('home')">← ホーム</button>
+    <button class="nav-back" onclick="stopRecognition();showScreen('home')"><svg class="icon" aria-hidden="true"><use href="#i-back"/></svg>ホーム</button>
     <span class="nav-title">音声で自動計測</span>
   </div>
   <div class="page-wrap">
     <div class="info-box info-blue">
-      💡 Chrome / Edge でのみ動作します。HTTPS または localhost が必要です（GitHub Pages 公開後に確認）。
+      <svg class="icon" aria-hidden="true"><use href="#i-info"/></svg>
+      <span>Chrome / Edge でのみ動作します。HTTPS または localhost が必要です（GitHub Pages 公開後に確認）。</span>
     </div>
 
-    <!-- Timer & Stats -->
-    <div class="timer-card" style="margin-bottom:12px">
+    <div class="timer-card">
       <div class="timer-digits" id="trans-digits">0:00</div>
       <div class="timer-sub" id="trans-sub">マイクボタンを押して開始</div>
     </div>
-    <div class="stats-row" style="margin-bottom:12px">
+    <div class="stats-row">
       <div class="stat-card">
         <div class="stat-num" id="trans-words">0</div>
         <div class="stat-label">語数</div>
@@ -274,15 +328,12 @@ body { font-family: system-ui, -apple-system, sans-serif; background: #f8fafc; c
       </div>
     </div>
 
-    <!-- Transcript -->
-    <div class="transcript-box" id="transcript-box">（ここに文字起こしが表示されます）</div>
+    <div class="transcript-box" id="transcript-box" aria-live="polite">（ここに文字起こしが表示されます）</div>
 
-    <!-- Mic button -->
-    <button class="mic-btn" id="mic-btn" onclick="toggleRecognition()">🎤 計測開始</button>
+    <button class="mic-btn" id="mic-btn" onclick="toggleRecognition()"></button>
 
-    <!-- Result -->
     <div id="trans-result" class="result-panel" style="display:none">
-      <div style="font-size:.82rem;color:#166534;margin-bottom:4px;">計測完了！</div>
+      <div class="result-head"><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg>計測完了！</div>
       <div class="result-wpm" id="t-result-wpm">0</div>
       <div class="result-label">WPM</div>
       <div class="gauge-wrap">
@@ -291,14 +342,14 @@ body { font-family: system-ui, -apple-system, sans-serif; background: #f8fafc; c
         <div class="gauge-rating" id="t-gauge-rating"></div>
       </div>
       <div class="save-form">
-        <div class="save-form-title">💾 この記録を保存する</div>
+        <div class="save-form-title"><svg class="icon" aria-hidden="true"><use href="#i-save"/></svg>この記録を保存する</div>
         <div class="field-group">
           <div>
-            <div class="field-label">トピック</div>
+            <label class="field-label" for="t-topic">トピック</label>
             <input class="f-input" id="t-topic" type="text" placeholder="例：自己紹介、環境問題">
           </div>
           <div>
-            <div class="field-label">日付</div>
+            <label class="field-label" for="t-date">日付</label>
             <input class="f-input" id="t-date" type="date">
           </div>
         </div>
@@ -312,34 +363,35 @@ body { font-family: system-ui, -apple-system, sans-serif; background: #f8fafc; c
 <!-- ───────── INPUT ───────── -->
 <div id="input" class="screen">
   <div class="nav">
-    <button class="nav-back" onclick="showScreen('home')">← ホーム</button>
+    <button class="nav-back" onclick="showScreen('home')"><svg class="icon" aria-hidden="true"><use href="#i-back"/></svg>ホーム</button>
     <span class="nav-title">自分の記録を入力</span>
   </div>
   <div class="page-wrap">
-    <div class="info-box info-yellow" style="margin-bottom:14px">
-      📋 ペアが計測してくれたあなたのWPMを記録します。カウンターとは連動していません。
+    <div class="info-box info-yellow">
+      <svg class="icon" aria-hidden="true"><use href="#i-info"/></svg>
+      <span>ペアが計測してくれたあなたの WPM を記録します。カウンターとは連動していません。</span>
     </div>
     <div class="input-card">
-      <h2>WPMを入力して記録する</h2>
+      <h2>WPM を入力して記録する</h2>
       <div class="field-group">
         <div>
-          <div class="field-label">WPM（ペアが計測した語/分）</div>
-          <input class="big-num-input" id="inp-wpm" type="number" min="1" max="400"
-            placeholder="例: 95" oninput="updateInputGauge()">
+          <label class="field-label" for="inp-wpm">WPM（ペアが計測した語/分）</label>
+          <input class="big-num-input" id="inp-wpm" type="number" inputmode="numeric" min="1" max="400"
+            placeholder="95" oninput="updateInputGauge()">
         </div>
         <div id="inp-gauge-wrap" style="display:none">
           <div class="gauge-track"><div class="gauge-fill" id="inp-gauge-fill" style="width:0"></div></div>
-          <div class="gauge-rating" id="inp-gauge-rating" style="text-align:center;margin-top:4px"></div>
+          <div class="gauge-rating" id="inp-gauge-rating" style="text-align:center"></div>
         </div>
         <div>
-          <div class="field-label">トピック</div>
+          <label class="field-label" for="inp-topic">トピック</label>
           <input class="f-input" id="inp-topic" type="text" placeholder="例：自己紹介、環境問題">
         </div>
         <div>
-          <div class="field-label">日付</div>
+          <label class="field-label" for="inp-date">日付</label>
           <input class="f-input" id="inp-date" type="date">
         </div>
-        <button class="save-btn" onclick="saveManualRecord()">💾 記録を保存</button>
+        <button class="save-btn" onclick="saveManualRecord()"><svg class="icon" aria-hidden="true"><use href="#i-save"/></svg>記録を保存</button>
       </div>
     </div>
   </div>
@@ -348,13 +400,13 @@ body { font-family: system-ui, -apple-system, sans-serif; background: #f8fafc; c
 <!-- ───────── HISTORY ───────── -->
 <div id="history" class="screen">
   <div class="nav">
-    <button class="nav-back" onclick="showScreen('home')">← ホーム</button>
+    <button class="nav-back" onclick="showScreen('home')"><svg class="icon" aria-hidden="true"><use href="#i-back"/></svg>ホーム</button>
     <span class="nav-title">記録・グラフ</span>
   </div>
   <div class="page-wrap">
     <div class="chart-card">
-      <h3>📈 WPM 推移（直近12件）</h3>
-      <canvas id="wpm-canvas"></canvas>
+      <h3><svg class="icon" aria-hidden="true"><use href="#i-chart"/></svg>WPM 推移（直近12件）</h3>
+      <canvas id="wpm-canvas" role="img" aria-label="WPM の推移グラフ"></canvas>
     </div>
     <div id="record-list" class="record-list"></div>
     <button class="clear-btn" onclick="clearAllRecords()">すべての記録を削除</button>
@@ -362,6 +414,12 @@ body { font-family: system-ui, -apple-system, sans-serif; background: #f8fafc; c
 </div>
 
 <script>
+/* ======================== ICON HELPERS (v2) ======================== */
+function ico(id) { return `<svg class="icon" aria-hidden="true"><use href="#i-${id}"/></svg>`; }
+const MIC_IDLE = ico('mic') + '計測開始';
+const MIC_STOP = ico('stop') + 'ストップ';
+document.getElementById('mic-btn').innerHTML = MIC_IDLE;
+
 /* ======================== STATE ======================== */
 let measureMode = '60s';
 let isRunning  = false;
@@ -396,6 +454,7 @@ function fmtTime(sec) {
 function showScreen(id) {
   document.querySelectorAll('.screen').forEach(s => s.classList.remove('active'));
   document.getElementById(id).classList.add('active');
+  window.scrollTo(0, 0);
   if (id === 'history')  renderHistory();
   if (id === 'input')    document.getElementById('inp-date').value = todayStr();
   if (id === 'measure')  document.getElementById('m-date').value = todayStr();
@@ -403,12 +462,13 @@ function showScreen(id) {
 }
 
 /* ======================== WPM RATING ======================== */
+/* v2：色は白地で文字コントラスト 4.5:1 以上になるものに変更。色だけでなく必ず文字ラベルと一緒に出す */
 function rating(wpm) {
-  if (wpm < 80)  return { label:'ゆっくり',      color:'#94a3b8', pct: wpm/80*22 };
-  if (wpm < 100) return { label:'普通',          color:'#22c55e', pct: 22+(wpm-80)/20*18 };
-  if (wpm < 120) return { label:'流暢',          color:'#06b6d4', pct: 40+(wpm-100)/20*20 };
-  if (wpm < 150) return { label:'上級',          color:'#f59e0b', pct: 60+(wpm-120)/30*20 };
-                 return { label:'ネイティブ並み 🌟', color:'#7c3aed', pct: Math.min(80+(wpm-150)/50*20,100) };
+  if (wpm < 80)  return { label:'ゆっくり',       color:'#57534E', pct: wpm/80*22 };
+  if (wpm < 100) return { label:'普通',           color:'#15803D', pct: 22+(wpm-80)/20*18 };
+  if (wpm < 120) return { label:'流暢',           color:'#0E7490', pct: 40+(wpm-100)/20*20 };
+  if (wpm < 150) return { label:'上級',           color:'#B45309', pct: 60+(wpm-120)/30*20 };
+                 return { label:'ネイティブ並み', color:'#1D4ED8', pct: Math.min(80+(wpm-150)/50*20,100) };
 }
 
 function renderGauge(wpm, fillId, ratingId) {
@@ -463,7 +523,7 @@ function startMeasure() {
     mainBtn.textContent = '計測中…'; mainBtn.disabled = true;
     mainBtn.className = 'ctrl-btn ctrl-start';
   } else {
-    mainBtn.textContent = '⏹ ストップ'; mainBtn.disabled = false;
+    mainBtn.innerHTML = ico('stop') + 'ストップ'; mainBtn.disabled = false;
     mainBtn.className = 'ctrl-btn ctrl-stop';
   }
 
@@ -490,8 +550,8 @@ function handleClick() {
   wordCount++;
   document.getElementById('stat-words').textContent = wordCount;
   const btn = document.getElementById('click-btn');
-  btn.style.background = '#5b21b6';
-  setTimeout(() => { btn.style.background = '#7c3aed'; }, 90);
+  btn.classList.add('flash');
+  setTimeout(() => btn.classList.remove('flash'), 90);
 }
 
 function finishMeasure() {
@@ -559,7 +619,7 @@ function toggleRecognition() {
 
 function startRecognition() {
   const SR = window.SpeechRecognition || window.webkitSpeechRecognition;
-  if (!SR) { alert('このブラウザは音声認識に対応していません。\nChrome または Edge をお使いください。'); return; }
+  if (!SR) { showToast('このブラウザは音声認識に対応していません（Chrome / Edge で）'); return; }
 
   recFinal = ''; recWordCount = 0; recRunning = true; recStartTime = Date.now();
 
@@ -571,7 +631,7 @@ function startRecognition() {
   document.getElementById('trans-digits').textContent = '0:00';
   document.getElementById('trans-digits').classList.add('running');
   document.getElementById('trans-sub').innerHTML = '<span class="listening-dot"></span>認識中… 英語で話してください';
-  document.getElementById('mic-btn').textContent = '⏹ ストップ';
+  document.getElementById('mic-btn').innerHTML = MIC_STOP;
   document.getElementById('mic-btn').classList.add('active');
 
   recognition = new SR();
@@ -616,7 +676,7 @@ function stopRecognition() {
   document.getElementById('transcript-box').classList.remove('listening');
   document.getElementById('trans-digits').classList.remove('running');
   document.getElementById('trans-sub').textContent = '計測終了';
-  document.getElementById('mic-btn').textContent = '🎤 計測開始';
+  document.getElementById('mic-btn').innerHTML = MIC_IDLE;
   document.getElementById('mic-btn').classList.remove('active');
 }
 
@@ -686,7 +746,7 @@ function clearAllRecords() {
 }
 
 /* ======================== HISTORY ======================== */
-const MODE_ICON = { counter:'👂', manual:'✏️', auto:'🎤' };
+const MODE_ICON = { counter:'ear', manual:'pencil', auto:'mic' };
 
 function renderHistory() {
   const all     = getRecords();
@@ -703,10 +763,10 @@ function renderHistory() {
     return `<div class="record-item">
       <div class="record-wpm" style="color:${ri.color}">${r.wpm}</div>
       <div class="record-info">
-        <div class="record-topic">${MODE_ICON[r.mode]||''} ${esc(r.topic)}</div>
-        <div class="record-meta">${r.date} &nbsp;·&nbsp; <span style="color:${ri.color}">${ri.label}</span></div>
+        <div class="record-topic">${MODE_ICON[r.mode] ? ico(MODE_ICON[r.mode]) : ''}<span>${esc(r.topic)}</span></div>
+        <div class="record-meta">${r.date} &nbsp;<span class="rating-chip" style="background:${ri.color}">${ri.label}</span></div>
       </div>
-      <button class="del-btn" onclick="deleteRecord(${r.id})" title="削除">✕</button>
+      <button class="del-btn" onclick="deleteRecord(${r.id})" aria-label="この記録を削除">${ico('x')}</button>
     </div>`;
   }).join('');
 }
@@ -715,37 +775,41 @@ function renderChart(records) {
   const canvas = document.getElementById('wpm-canvas');
   const ctx = canvas.getContext('2d');
   const dpr = window.devicePixelRatio || 1;
-  const W = (canvas.parentElement.clientWidth || 360) - 32;
-  const H = 160;
+  const W = (canvas.parentElement.clientWidth || 360) - 34;
+  const H = 180;
   canvas.width  = W * dpr;
   canvas.height = H * dpr;
   canvas.style.width  = W + 'px';
   canvas.style.height = H + 'px';
   ctx.scale(dpr, dpr);
   ctx.clearRect(0, 0, W, H);
+  const FONT = getComputedStyle(document.body).fontFamily;
 
   if (!records.length) {
-    ctx.fillStyle = '#94a3b8'; ctx.font = '13px system-ui'; ctx.textAlign = 'center';
+    ctx.fillStyle = '#57534E'; ctx.font = `bold 14px ${FONT}`; ctx.textAlign = 'center';
     ctx.fillText('記録がありません', W/2, H/2);
     return;
   }
 
   const data   = records.slice(-12);
   const maxWPM = Math.max(...data.map(r => r.wpm), 160);
-  const pL = 38, pR = 8, pT = 18, pB = 28;
+  const pL = 36, pR = 6, pT = 16, pB = 28;
   const cW = W - pL - pR, cH = H - pT - pB;
 
-  // Grid lines
   [80, 100, 120, 150].forEach(v => {
     const y = pT + cH - (v / maxWPM * cH);
     if (y < pT || y > pT + cH) return;
-    ctx.strokeStyle = '#f1f5f9'; ctx.lineWidth = 1;
+    ctx.strokeStyle = '#E7E5E4'; ctx.lineWidth = 1; ctx.setLineDash([4, 4]);
     ctx.beginPath(); ctx.moveTo(pL, y); ctx.lineTo(W - pR, y); ctx.stroke();
-    ctx.fillStyle = '#cbd5e1'; ctx.font = '9px system-ui'; ctx.textAlign = 'right';
-    ctx.fillText(v, pL - 3, y + 3);
+    ctx.setLineDash([]);
+    ctx.fillStyle = '#57534E'; ctx.font = `bold 11px ${FONT}`; ctx.textAlign = 'right';
+    ctx.fillText(v, pL - 5, y + 4);
   });
+  // baseline
+  ctx.strokeStyle = '#1C1917'; ctx.lineWidth = 2;
+  ctx.beginPath(); ctx.moveTo(pL, pT + cH); ctx.lineTo(W - pR, pT + cH); ctx.stroke();
 
-  const barW = Math.max(8, Math.min(28, cW / data.length * 0.55));
+  const barW = Math.max(10, Math.min(30, cW / data.length * 0.6));
   const step  = cW / data.length;
 
   data.forEach((r, i) => {
@@ -754,23 +818,18 @@ function renderChart(records) {
     const y   = pT + cH - bH;
     const ri  = rating(r.wpm);
 
-    ctx.fillStyle = ri.color + 'cc';
+    ctx.fillStyle = ri.color;
+    ctx.strokeStyle = '#1C1917'; ctx.lineWidth = 1.5;
     ctx.beginPath();
-    if (ctx.roundRect) {
-      ctx.roundRect(x - barW/2, y, barW, bH, [3, 3, 0, 0]);
-    } else {
-      ctx.rect(x - barW/2, y, barW, bH);
-    }
-    ctx.fill();
+    if (ctx.roundRect) ctx.roundRect(x - barW/2, y, barW, bH, [4, 4, 0, 0]);
+    else ctx.rect(x - barW/2, y, barW, bH);
+    ctx.fill(); ctx.stroke();
 
-    if (bH > 16) {
-      ctx.fillStyle = '#fff'; ctx.font = 'bold 8px system-ui'; ctx.textAlign = 'center';
-      ctx.fillText(r.wpm, x, y + 11);
-    }
+    ctx.fillStyle = '#1C1917'; ctx.font = `bold 11px ${FONT}`; ctx.textAlign = 'center';
+    ctx.fillText(r.wpm, x, y - 4);
 
-    const lbl = r.date.slice(5);
-    ctx.fillStyle = '#94a3b8'; ctx.font = '7.5px system-ui'; ctx.textAlign = 'center';
-    ctx.fillText(lbl, x, H - 10);
+    ctx.fillStyle = '#57534E'; ctx.font = `10px ${FONT}`;
+    ctx.fillText(r.date.slice(5), x, H - 8);
   });
 }
 
