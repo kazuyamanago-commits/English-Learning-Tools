@@ -17,10 +17,12 @@
   const have = [...new Set(D.notes.map((n) => n.lesson))].sort((a, b) => a - b);
   function loadHome() { try { return JSON.parse(localStorage.getItem(K.home) || '{}'); } catch (e) { return {}; } }
   function saveHome(h) { try { localStorage.setItem(K.home, JSON.stringify(h)); } catch (e) { /* */ } }
-  // 生徒がえらんだレッスン（はじめは、データのあるレッスンぜんぶ）
+  // 生徒がえらんだレッスン（はじめは config の defaultLessons。なければデータのあるレッスンぜんぶ）
+  // 2026-12-05 v2：L1〜L10 がそろったので、はじめから全部えらぶと10レッスン分がまざる → 教科書版は今までどおり L6・L7 から
+  const firstPick = (cfg.defaultLessons || []).filter((l) => have.includes(l));
   function lessons(home) {
     const sel = ((home || loadHome()).lessons || []).filter((l) => have.includes(l));
-    return sel.length ? sel : have.slice();
+    return sel.length ? sel : (firstPick.length ? firstPick.slice() : have.slice());
   }
   const label = (ls) => (ls.length === have.length && have.length > 1 ? `${cfg.unit} ${have.join('・')}`
     : `${cfg.unit} ${ls.join('・')}`);

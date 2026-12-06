@@ -277,16 +277,19 @@
 
   // 次に出すカードを選ぶ
   // opts.mode: 'normal'（今日の練習）／'focus'（苦手語・★：opts.noteIds の語だけ・日付に関係なく）
+  // v2（2026-12-05）：opts.types＝出す問題の種類だけ（例 ['w2m']）／opts.anyStage＝③を卒業していなくても選んだ種類を出す（自分でやり方）
+  //   opts.noNew＝新しい語・抜き打ちを出さず、期限の来た復習と練習中だけ（「忘れたころに」）
   function pickNext(deck, state, now, opts) {
     opts = opts || {};
+    const only = opts.types && opts.types.length ? new Set(opts.types) : null;
     // 仕分けずみの語は出さない（苦手・★をえらんだときは出す）
-    const cards = buildCards(deck, state.settings.types).filter((c) => !(opts.mode !== 'focus' || opts.skipSorted) || !isSorted(state, c.noteId));
+    const cards = buildCards(deck, state.settings.types).filter((c) => (!only || only.has(c.type)) && (!(opts.mode !== 'focus' || opts.skipSorted) || !isSorted(state, c.noteId)));
     const learnAheadMs = 20 * MIN;
     if (opts.mode === 'focus') {
       const ids = new Set(opts.noteIds || []);
       const seen = opts.seen || new Set();
       // 新しい語は③（意味を選ぶ）から。③を卒業した語だけ ①②④ を出す（仕様 13章）
-      const cand = cards.filter((c) => ids.has(c.noteId) && !seen.has(c.id) && (c.type === 'w2m' || graduated(state, c.noteId)));
+      const cand = cards.filter((c) => ids.has(c.noteId) && !seen.has(c.id) && (c.type === 'w2m' || opts.anyStage || graduated(state, c.noteId)));
       cand.sort((a, b) => ((state.cards[a.id] || {}).last || 0) - ((state.cards[b.id] || {}).last || 0) || a.typeIndex - b.typeIndex);
       return cand.length ? { card: cand[0], queue: 'focus' } : null;
     }
@@ -303,6 +306,7 @@
     const byDue = (a, b) => state.cards[a.id].due - state.cards[b.id].due;
     if (learning.length) return { card: learning.sort(byDue)[0], queue: 'learning' };
     if (reviews.length) return { card: reviews.sort(byDue)[0], queue: 'review' };
+    if (opts.noNew) return ahead.length ? { card: ahead.sort(byDue)[0], queue: 'learning' } : null;
     const quiz = quizDue(deck, state, now, opts.lessons);
     if (quiz) return quiz;
     const today = dayKey(now);
@@ -311,6 +315,7 @@
       // 同じ語の前の種類のカードを、前の日までに見ていること（兄弟カードは同じ日に出さない）
       const ok = fresh.filter((c) => {
         if (touched.has(c.noteId)) return false;
+        if (opts.anyStage) return true;   // 自分でやり方：選んだ種類だけを出すので、前の種類を待たない
         const sibs = cards.filter((s) => s.noteId === c.noteId && s.typeIndex < c.typeIndex);
         return sibs.every((s) => state.cards[s.id]);
       });

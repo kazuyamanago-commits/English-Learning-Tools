@@ -215,7 +215,7 @@
     <label><input type="checkbox" id="opt-keys" checked>タイプ音</label>
     <label><input type="checkbox" id="opt-bgm" checked>BGM</label>
   </div>
-  <p class="key-hint">Esc キーでも 止める／つづける</p>
+  <p class="key-hint key-only">Esc キーでも 止める／つづける</p>
 </dialog>
 
 
@@ -249,32 +249,52 @@
     let list = base;
     if (scope === "weak") list = base.filter(n => VocabCore.noteStatus(DECK, st, n.id) === "leech");
     else if (scope === "star") list = base.filter(n => (st.stars || []).includes(n.id));
+    else if (scope === "forgot") list = base.filter(n => Object.keys(st.cards).some(id => id.startsWith(n.id + ":") && st.cards[id].state !== "new" && st.cards[id].due <= now));
     else if (scope === "today") {
       const touched = list.filter(n => Object.keys(st.cards).some(id => id.startsWith(n.id + ":") && st.cards[id].due <= now));
       if (touched.length >= 3) list = touched;   // 今日の復習が少ないときは、ぜんぶから
     }
-    if (mode !== "choice") list = list.filter(n => VocabCore.graduated(st, n.id));
+    if (mode !== "choice" && mode !== "mix") list = list.filter(n => VocabCore.graduated(st, n.id));
     return list;
+  }
+  // v2 抜き打ちテスト（mix・2026-12-05 先生承認）：問題の種類がまぜこぜ。③を卒業した語（または「わかる」の語）だけ打ちこみ、ほかは意味4択
+  // 「わかる」（仕分けずみ）の語を 10問のうち2〜3問まぜて、本当に覚えているか確かめる（まちがえたら練習リストへ）
+  const MIX_SORTED = [2, 3];
+  function mixMatch(notes, n) {
+    const st = VPStore.loadState();
+    const sorted = shuffle(notes.filter(x => VocabCore.isSorted(st, x.id)));
+    const k = Math.min(sorted.length, MIX_SORTED[0] + Math.floor(Math.random() * (MIX_SORTED[1] - MIX_SORTED[0] + 1)), n);
+    const rest = VocabCore.pickMatch(DECK, st, notes.filter(x => !VocabCore.isSorted(st, x.id)), n - k);
+    // 仕分けていない語が足りないときは、「わかる」の語で埋める
+    const more = sorted.slice(k, k + Math.max(0, n - k - rest.length));
+    const out = shuffle(sorted.slice(0, k).concat(more, rest));
+    return out.map(x => {
+      const typed = VocabCore.graduated(st, x.id) || VocabCore.isSorted(st, x.id);
+      const ms = ["choice"].concat(typed && x.kind === "word" ? ["spell", "dict"] : [], typed && x.clause ? ["clause"] : []);
+      return Object.assign(Object.create(x), { _m: ms[Math.floor(Math.random() * ms.length)], _sorted: VocabCore.isSorted(st, x.id) });
+    });
   }
   let notes = words;
   // 遊び方：choice＝意味4択（6秒）／spell＝日本語→英語を打つ／dict＝音声だけ→打つ（打ちこみは12秒・先生 11/25）
   // clause＝節のディクテーション（例文のうち、その語をふくむ節・2026-11-25 先生）。時間は長さで決める（clauseTime）
   const LIMIT = { choice: 6, spell: 12, dict: 12, clause: 20 };
   const clauseTime = n => Math.round(8 + 0.35 * n.clause.length);
+  const TOUCH = matchMedia("(hover: none) and (pointer: coarse)").matches;   // スマホ・タブレットではキーの案内を出さない（12/6 Muse 39）
   const HINT = {
-    choice: "1〜4 のキーでも答えられます。ボールがゴールラインをこえる前に！",
+    choice: (TOUCH ? "" : "1〜4 のキーでも答えられます。") + "ボールがゴールラインをこえる前に！",
     spell: "日本語の意味を見て、英語のつづりを打って Enter。下線は文字数です",
-    dict: "聞こえた語を打って Enter。聞きなおしは「もう一度」（または Ctrl キー）",
+    dict: TOUCH ? "聞こえた語を打って「決定」。聞きなおしは「もう一度」" : "聞こえた語を打って Enter。聞きなおしは「もう一度」（または Ctrl キー）",
     clause: "聞こえた英語（節）を打って Enter。大文字・コンマ・ピリオドは気にしなくてよい。聞きなおしは「もう一度」（または Ctrl キー）",
   };
-  let MODE = LIMIT[P.get("mode")] ? P.get("mode") : "choice";
+  let MODE = (LIMIT[P.get("mode")] || P.get("mode") === "mix") ? P.get("mode") : "choice";
+  const QM = () => (MODE === "mix" ? (match[q] && match[q]._m) || "choice" : MODE);
   // ホームで遊び方を選んできたときは、キックオフで聞きなおさない（「変える」で出す）
-  let askMode = !LIMIT[P.get("mode")];
-  const MODE_NAME = { choice: "意味4択", spell: "スペル", dict: "語のディクテーション", clause: "節のディクテーション" };
+  let askMode = !LIMIT[P.get("mode")] && P.get("mode") !== "mix";
+  const MODE_NAME = { choice: "意味4択", spell: "スペル", dict: "語のディクテーション", clause: "節のディクテーション", mix: "抜き打ちテスト（まぜこぜ）" };
   const N = Number(P.get("n")) || 10;  // 1試合の語の数
   let TIME = LIMIT[MODE];
   let matchP = 0, match = [], q = 0, me = 0, op = 0, streak = 0, missed = [], busy = true, voice = null, bgm = null, raf = 0, t0 = 0;
-  const typing = () => MODE !== "choice";
+  const typing = () => QM() !== "choice";
   // 節：大文字・コンマ・ピリオド・アポストロフィの形は問わない
   const loose = s => norm(s).replace(/[’‘`]/g, "'").replace(/[^a-z0-9' ]/g, " ").replace(/\s+/g, " ").trim();
   const norm = s => s.trim().toLowerCase().replace(/\s+/g, " ");
@@ -282,7 +302,7 @@
   const tts = t => { if (!("speechSynthesis" in window)) return; speechSynthesis.cancel(); const u = new SpeechSynthesisUtterance(t); u.lang = "en-US"; u.rate = .95; speechSynthesis.speak(u); };
   const say = n => {
     if (voice) voice.pause(); if ("speechSynthesis" in window) speechSynthesis.cancel();
-    const kind = MODE === "clause" ? "clause" : "word";
+    const kind = QM() === "clause" ? "clause" : "word";
     if (window.AUDIO_HAVE && !AUDIO_HAVE.has(`${n.id}_${kind}`)) { voice = { pause() {}, src: `${A}audio/${n.id}_${kind}.mp3` }; return tts(kind === "clause" ? n.clause : n.word); }
     const a = voice = new Audio(`${A}audio/${n.id}_${kind}.mp3`);
     a.addEventListener("error", () => { if (voice === a && kind === "clause") tts(n.clause); });
@@ -328,21 +348,30 @@
     newMatch();
   }
 
+  // 問題ごとの見た目（mix は問題ごとに変わる）
+  function layout(m) {
+    $("choices").hidden = m !== "choice"; $("type").hidden = m === "choice";
+    $("replay").hidden = m !== "dict" && m !== "clause";
+    $("hint").textContent = HINT[m] + (TOUCH ? "" : "（Esc で一時停止）");
+    TIME = Number(P.get("t")) || LIMIT[m];
+  }
   function setMode(m) {
+    if (m === "mix") { MODE = "mix"; layout("choice"); $("hint").textContent = "問題ごとに種類が変わります（意味4択・スペル・聞いて打つ・節）（Esc で一時停止）"; return; }
     try { const k = WR.keys.home, h = JSON.parse(localStorage.getItem(k) || "{}"); if (h.mode && h.mode !== m) { h.mode = m; localStorage.setItem(k, JSON.stringify(h)); } } catch {}
     MODE = m; TIME = Number(P.get("t")) || LIMIT[m];
     for (const b of document.querySelectorAll(".mode")) b.setAttribute("aria-pressed", b.dataset.mode === m);
     $("choices").hidden = typing(); $("type").hidden = !typing();
     $("replay").hidden = m !== "dict" && m !== "clause";
-    $("hint").textContent = HINT[m] + "（Esc で一時停止）";
+    $("hint").textContent = HINT[m] + (TOUCH ? "" : "（Esc で一時停止）");
   }
 
   function newMatch() {
     notes = pool(MODE);
+    if (MODE === "mix" && !notes.length && P.has("selftest")) notes = words;
     if (!notes.length && P.has("selftest")) notes = words;
     $("ko-modes").hidden = !askMode; $("ko-mode").hidden = askMode; $("ko-mode-name").textContent = MODE_NAME[MODE];
     $("ko-empty").hidden = notes.length > 0; $("start").disabled = !notes.length;
-    match = VocabCore.pickMatch(DECK, VPStore.loadState(), notes, N); matchP = 0; q = 0; me = 0; op = 0; streak = 0; missed = []; busy = true;
+    match = MODE === "mix" ? mixMatch(notes, N) : VocabCore.pickMatch(DECK, VPStore.loadState(), notes, N); matchP = 0; q = 0; me = 0; op = 0; streak = 0; missed = []; busy = true;
     $("s-me").textContent = 0; $("s-op").textContent = 0; $("streak").textContent = 0; $("qall").textContent = match.length; $("ko-n").textContent = match.length;
     $("kickoff").showModal();
   }
@@ -351,10 +380,12 @@
     if (paused) { pending = ask; return; }   // 止めている間に次の問題の時刻が来たら、つづけたときに出す
     busy = false;
     const n = match[q], ball = $("word-ball");
+    const M = QM();
+    if (MODE === "mix") { layout(M); $("sec").textContent = TIME; }
     $("qno").textContent = q + 1;
     ball.className = "ball rolling";
     $("buddy").src = `${A}char/A5_cheer.png`; $("say").textContent = "いけー！";
-    if (MODE === "choice") {
+    if (M === "choice") {
       $("word").textContent = n.word;
       const right = n.choice || n.meaning;
       const opts = shuffle([right, ...n.wrong]);
@@ -362,14 +393,14 @@
       say(n);
     } else {
       // スペル：意味だけ見せる（先に音を聞かせると答えになるので、音は答えたあと）／ディクテーション：音だけ
-      if (MODE === "clause" && !P.get("t")) { TIME = clauseTime(n); $("sec").textContent = TIME; }
-      if (MODE === "spell") { ball.classList.add("ja"); $("word").textContent = n.meaning; }
+      if (M === "clause" && !P.get("t")) { TIME = clauseTime(n); $("sec").textContent = TIME; }
+      if (M === "spell") { ball.classList.add("ja"); $("word").textContent = n.meaning; }
       else { $("word").innerHTML = `<svg class="ic"><use href="#i-speaker"/></svg>`; say(n); }
       // 助け：スペルは「最初の1文字＋文字数の下線」、ディクテーションは「文字数の下線」だけ
       // 節は語ごとの下線（文字数の目安）
-      const target = MODE === "clause" ? n.clause : n.word;
-      $("slots").classList.toggle("clause", MODE === "clause");
-      $("slots").textContent = [...target].map((c, k) => c === " " ? " " : /[,;:'’-]/.test(c) && MODE === "clause" ? c : k === 0 && MODE === "spell" ? c : "_").join("");
+      const target = M === "clause" ? n.clause : n.word;
+      $("slots").classList.toggle("clause", M === "clause");
+      $("slots").textContent = [...target].map((c, k) => c === " " ? " " : /[,;:'’-]/.test(c) && M === "clause" ? c : k === 0 && M === "spell" ? c : "_").join("");
       const inp = $("typed"); inp.value = ""; inp.className = ""; inp.readOnly = false; inp.focus();
       $("answer").textContent = "";
     }
@@ -388,19 +419,20 @@
 
   function end(ok, timeout) {
     if (busy) return; busy = true; cancelAnimationFrame(raf);
-    const n = match[q];
-    if (MODE === "choice") { for (const b of $("choices").children) if (b.dataset.ok === "true") b.classList.add("right"); }
+    const n = match[q], M = QM();
+    if (M === "choice") { for (const b of $("choices").children) if (b.dataset.ok === "true") b.classList.add("right"); }
     else {
       // 正しいつづりを必ず見せる（まちがったつづりを覚えないように）
       const inp = $("typed"); inp.readOnly = true; inp.classList.add(ok ? "right" : "wrong");
       $("word-ball").classList.remove("ja"); $("word").textContent = n.word;
-      $("answer").innerHTML = MODE === "clause"
+      $("answer").innerHTML = M === "clause"
         ? `${ok ? "正解！" : "正しくは"}<span class="en clause">${esc(n.clause)}</span>${esc(n.word)}：${esc(n.meaning)}`
         : `${ok ? "正解！" : "正しくは"}<span class="en">${esc(n.word)}</span>${esc(n.meaning)}`;
-      if (MODE === "spell") say(n);
+      if (M === "spell") say(n);
     }
     // 練習の記録と P（スタジアムの遊び方 → カードの種類は vp.js の表）。同じ語は1日1回なので、2回目からは P が増えない
-    const got = VPStore.record({ noteId: n.id, type: VP.CONFIG.stadiumType[MODE], correct: ok });
+    const got = VPStore.record({ noteId: n.id, type: VP.CONFIG.stadiumType[M], correct: ok });
+    if (!ok && n._sorted) VPStore.backToList(n.id);   // 「わかる」の語をまちがえた → 練習リストへ
     matchP += got.p;
     if (got.p) { const g = $("gain"); g.textContent = `P +${got.p}`; g.classList.remove("pop"); void g.offsetWidth; g.classList.add("pop"); }
     if (ok) { me++; streak++; $("word-ball").classList.add("shot"); sfx("goal"); $("buddy").src = `${A}char/A4_streak.png`; $("say").textContent = "ゴール！"; }
@@ -421,7 +453,7 @@
     $("ft-char").src = `${A}char/${win ? "A6_champion" : draw ? "A3_thinking" : "A2_wrong"}.png`;
     $("ft-msg").textContent = win ? `勝利！ ${match.length}語中 ${me}語 正解` : draw ? "引き分け！ あと1点だった" : "負け… まちがえた語を見直して、もう1試合！";
     $("ft-missed").innerHTML = missed.length
-      ? missed.map(n => `<li><span class="en">${esc(MODE === "clause" ? n.clause : n.word)}</span>${esc(MODE === "clause" ? n.word + "：" + n.meaning : n.meaning)}</li>`).join("")
+      ? missed.map(n => { const c = (n._m || MODE) === "clause"; return `<li><span class="en">${esc(c ? n.clause : n.word)}</span>${esc(c ? n.word + "：" + n.meaning : n.meaning)}${n._sorted ? "（練習リストにもどしました）" : ""}</li>`; }).join("")
       : "<li>まちがえた語はありません。完ぺき！</li>";
     $("ft-p").textContent = matchP ? `この試合で P +${matchP}` : "P は増えませんでした（今日はもう答えた語ばかり）";
     $("fulltime").showModal();
@@ -457,7 +489,7 @@
     if (busy) return;
     const v = norm($("typed").value); if (!v) return;   // 空のままは数えない
     const n = match[q];
-    if (MODE === "clause") return end(loose(v) === loose(n.clause), false);
+    if (QM() === "clause") return end(loose(v) === loose(n.clause), false);
     end((n.answers || [n.word]).some(a => norm(a) === v), false);
   });
   $("replay").addEventListener("click", () => { if (!busy) { say(match[q]); $("typed").focus(); } });
@@ -465,8 +497,8 @@
   document.addEventListener("keydown", e => {
     if ($("kickoff").open || $("fulltime").open || $("pause").open) return;
     if (e.key === "Escape") { e.preventDefault(); return pause(); }
-    if ((MODE === "dict" || MODE === "clause") && e.key === "Control") return $("replay").click();
-    if (MODE === "choice" && /^[1-4]$/.test(e.key)) $("choices").children[e.key - 1]?.click();
+    if ((QM() === "dict" || QM() === "clause") && e.key === "Control") return $("replay").click();
+    if (QM() === "choice" && /^[1-4]$/.test(e.key)) $("choices").children[e.key - 1]?.click();
   });
   setMode(MODE);
   newMatch();

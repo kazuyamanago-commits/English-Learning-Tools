@@ -14,6 +14,9 @@
   const $ = (s) => document.querySelector(s);
   const notesById = Object.fromEntries(D.notes.map((n) => [n.id, n]));
   const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)');
+  // v2 ホーム（2026-12-05 先生承認・projects/word-ring-v2-spec.md）：教科書版だけ（config.homeV2）。?home=classic で前のホーム（テスト用）
+  const V2 = !!W.cfg.homeV2 && new URLSearchParams(location.search).get('home') !== 'classic';
+  if (V2) document.body.classList.add('v2');
 
   // ---------- 記録 ----------
   function load() {
@@ -109,6 +112,7 @@
     if (id === 'words') renderWords();
     if (id === 'records') renderRecords();
     if (id === 'settings') renderSettings();
+    if (id === 'custom') renderCustom();
     window.scrollTo({ top: 0 });
   }
   document.querySelectorAll('nav.tabs button').forEach((b) => b.addEventListener('click', () => show(b.dataset.go)));
@@ -157,6 +161,7 @@
     $('#meter').replaceChildren(...Array.from({ length: all }, (_, k) => h('i', { class: k < recall ? 'on' : null })));
     $('#c-new').textContent = c.fresh; $('#c-learn').textContent = c.learning; $('#c-review').textContent = c.review + c.learning;
     $('#c-today').textContent = c.fresh + c.review + c.learning;
+    $('#c-forgot').textContent = c.review + c.learning;
     $('#n-leech').textContent = leechIds().length;
     $('#n-star').textContent = starIds().length;
     const vp = vpNow();
@@ -170,10 +175,12 @@
     if (!m && prefs.scope === 'today' && !c.fresh && !c.learning && !c.review) {
       m = c.nextLearningAt ? `今日の分はほぼ終わり。練習中の語が ${Math.max(1, Math.round((c.nextLearningAt - t) / 60000))} 分後にもう一度出ます。` : '今日の分は終わりました。また明日！ ほかの「なにを」やスタジアムでも遊べます';
     }
+    if (!m && prefs.scope === 'forgot' && !c.review && !c.learning) m = '忘れたころに出す語は、今はありません（覚えた語は、忘れかけたころにここに出てきます）';
     if (!m && prefs.scope === 'weak' && !leechIds().length) m = '苦手な語はまだありません（1回でもまちがえた語が入ります。別の日に2回続けて正解すると卒業）';
     if (!m && prefs.scope === 'star' && !starIds().length) m = '★の語はまだありません（答えのカードや単語帳で★をつけます）';
     $('#home-msg').textContent = m;
     renderChoice0();
+    if (V2) renderHome2(msg);
   }
   function renderChoice0() {
     for (const b of document.querySelectorAll('[data-scope]')) b.setAttribute('aria-pressed', String(b.dataset.scope === prefs.scope));
@@ -189,7 +196,10 @@
   for (const b of document.querySelectorAll('[data-how]')) b.addEventListener('click', () => { prefs.how = b.dataset.how; savePrefs(); sfx(prefs.how === 'stadium' ? 'whistle' : 'flip'); renderChoice0(); });
   for (const b of document.querySelectorAll('[data-mode]')) b.addEventListener('click', () => { prefs.mode = b.dataset.mode; savePrefs(); sfx('click'); renderChoice0(); });
 
+  const learnIds = () => { const ok = new Set(selNotes().map((n) => n.id)); return (prefs.flipLearn || []).filter((id) => ok.has(id) && !C.isSorted(state, id)); };
   function sessionFor(scope) {
+    if (scope === 'forgot') return { mode: 'normal', lessons: selLessons(), noNew: true, label: '忘れたころに' };
+    if (scope === 'list') return { mode: 'focus', noteIds: learnIds(), label: '練習リスト' };
     if (scope === 'weak') return { mode: 'focus', noteIds: leechIds(), label: '苦手な語' };
     if (scope === 'star') return { mode: 'focus', noteIds: starIds(), label: '★の語' };
     if (scope === 'all') return { mode: 'focus', noteIds: selNotes().map((n) => n.id), label: `${W.label(selLessons())} ぜんぶ`, skipSorted: true };
@@ -208,6 +218,7 @@
     }
     const s = sessionFor(prefs.scope);
     if (s.mode === 'focus' && !s.noteIds.length) { renderHome(); return; }
+    if (prefs.scope === 'forgot' && !C.pickNext(D, state, now(), s)) { renderHome(); return; }
     startSession(s);
   }
   $('#start').addEventListener('click', go);
@@ -462,7 +473,7 @@
     h('div', { class: 'actions' },
       h('button', { type: 'submit', class: 'primary' }, '答える', kbd('Enter')),
       card.type !== 'm2w' && stage === 0 ? h('button', { type: 'button', class: 'hint-btn', 'aria-keyshortcuts': '?', onclick: () => giveHint(cur, hintOut) }, 'ヒント', kbd('?')) : null,
-      h('button', { type: 'button', class: 'give', 'aria-keyshortcuts': 'Escape', onclick: () => finish(cur, 1, { gave: true, answers }) }, '覚えていない（Esc）')));
+      h('button', { type: 'button', class: 'give', 'aria-keyshortcuts': 'Escape', onclick: () => finish(cur, 1, { gave: true, answers }) }, '覚えていない', kbd('Esc'))));
     return cardShell(cur, form);
   }
 
@@ -511,7 +522,7 @@
         h('p', {}, h('b', { class: 'en' }, note.word), ' の意味は？'));
     }
     body.push(box, h('div', { class: 'actions' },
-      h('button', { type: 'button', class: 'give', 'aria-keyshortcuts': 'Escape', onclick: () => finish(cur, 1, { gave: true }) }, '覚えていない（Esc）')));
+      h('button', { type: 'button', class: 'give', 'aria-keyshortcuts': 'Escape', onclick: () => finish(cur, 1, { gave: true }) }, '覚えていない', kbd('Esc'))));
     return cardShell(cur, ...body);
   }
 
@@ -563,6 +574,8 @@
       }
     } else {
       cs = C.answer(state, cur.card, g, t, ms, cur.stage > 0);
+      // v2「覚えていない語を覚える」：まちがえた語は、その回の最後にもう一度（12/5 仕様 2-2）
+      if (session && session.retryWrong && g === 1) session.seen.delete(cur.card.id);
       if (cur.queue === 'quiz') {
         // カードで「覚えている」にした語が抜き打ちでまちがえたら、カード一覧でも「覚えていない」にもどす（11/30 先生）
         const wasSelf = !!(state.sorted && state.sorted[cur.card.noteId] && state.sorted[cur.card.noteId].self);
@@ -625,6 +638,7 @@
     if (e.ctrlKey || e.metaKey || e.altKey || e.isComposing || e.keyCode === 229) return;
     // ホーム：Enter で始める（ボタン・リンクの上では、そのボタンが動く）
     if (!$('#home').hidden) {
+      if (V2) return;   // v2 のホームには「始める」がない（ボタンごとに始める）
       if (e.key === 'Enter' && !document.querySelector('dialog[open]') && !(e.target instanceof HTMLButtonElement || e.target instanceof HTMLAnchorElement || e.target instanceof HTMLInputElement)) { e.preventDefault(); go(); }
       return;
     }
@@ -905,8 +919,177 @@
     dlg.returnValue = '';
   });
 
+  // ======================================================================
+  // v2 ホーム（2026-12-05 先生承認・projects/word-ring-v2-spec.md）
+  // ② 単語カードで仕分け（わかる＝仕分けずみ／練習にいれる＝練習リスト prefs.flipLearn）・③ やること4つ・自分でやり方・節の練習
+  // 記録の名前は今のまま（仕分け・練習リストは前の「カードで仕分け」と同じしくみ）
+  // ======================================================================
+  const BUDDY = { front: ['A7_hello', 'めくってみて！'], back: ['A3_thinking', 'おぼえてた？'], known: ['A1_correct', 'やったね！'],
+    learn: ['A5_cheer', 'いっしょに練習しよう！'], done: ['A6_champion', 'ぜんぶ仕分けた！'] };
+  let wc = { open: false, last: null };   // カードの裏表・最後の操作（元に戻す用）
+  const buddy = (k) => { const [img, say] = BUDDY[k]; $('#buddy-img').src = `${A}char/${img}.png`; $('#buddy-say').textContent = say; };
+  // 仕分けるカード：えらんだレッスンの語のうち、まだ仕分けていない・練習リストにも入れていない語（レッスン・番号の順）
+  const wcPool = () => { const inList = new Set(prefs.flipLearn || []); return selNotes().filter((n) => !C.isSorted(state, n.id) && !inList.has(n.id)); };
+  const spanText = (parts) => parts.map(([t, b]) => (b ? h('b', {}, t) : t));
+  function renderHome2(msg) {
+    const sel = selNotes(), pool = wcPool(), note = pool[0];
+    const known = sel.filter((n) => C.isSorted(state, n.id)).length, learn = learnIds().length;
+    const card = $('#wc-card');
+    if (!note) {
+      card.replaceChildren(h('p', { class: 'done' }, sel.length ? 'えらんだレッスンの語は、ぜんぶ仕分けました！ ③で練習しよう' : 'レッスンをえらんでね'));
+      $('#wc-known').disabled = $('#wc-learn').disabled = true;
+      buddy(sel.length ? 'done' : 'front');
+    } else {
+      const face = wc.open
+        ? h('button', { type: 'button', 'aria-label': `${note.word}：${note.meaning}（タップで表にもどす）`, onclick: () => { wc.open = false; renderHome2(); } },
+          h('span', { class: 'wb', lang: 'en' }, note.word), h('p', { class: 'm' }, note.meaning),
+          h('p', { class: 'ex', lang: 'en' }, ...spanText(note.example)),
+          h('span', { class: 'tap' }, '🔊 もう一度きく', h('span', { class: 'key-only' }, '：↑ キー')))
+        : h('button', { type: 'button', 'aria-label': `${note.word}（タップで意味）`, onclick: () => { wc.open = true; sfx('flip'); speak(wordSay(note)); renderHome2(); } },
+          h('span', { class: 'w', lang: 'en' }, note.word), h('p', { class: 'tap' }, 'タップして裏（意味・例文）を見る'));
+      card.replaceChildren(face, h('span', { class: 'tab' }, `L${note.lesson}`), h('span', { class: 'cnt' }, `${known + learn + 1} / ${sel.length}`));
+      $('#wc-known').disabled = $('#wc-learn').disabled = false;
+      if (!wc.last) buddy(wc.open ? 'back' : 'front');
+    }
+    $('#wc-note').replaceChildren('練習リスト ', h('b', {}, String(learn)), ' 語 ・ わかる ', h('b', {}, String(known)), ' 語');
+    $('#n-learn').textContent = `${learn}語`;
+    $('#home2-msg').textContent = msg || '';
+  }
+  function wcAct(kind) {
+    const note = wcPool()[0];
+    if (!note) return;
+    if (kind === 'known') { C.selfSort(state, note.id, now()); save(); sfx('correct'); }
+    else { prefs.flipLearn = [...new Set((prefs.flipLearn || []).concat(note.id))]; savePrefs(); sfx('click'); }
+    wc = { open: false, last: { kind, id: note.id, word: note.word } };
+    buddy(kind);
+    const u = $('#wc-undo');
+    u.hidden = false;
+    u.replaceChildren(h('span', {}, `「${note.word}」を${kind === 'known' ? '「わかる」に' : '練習リストに'}入れました`), h('button', { type: 'button', onclick: wcUndo }, '元に戻す'));
+    renderHome2();
+    const b = $('#wc-card button'); if (b) b.focus({ preventScroll: true });
+  }
+  function wcUndo() {
+    const l = wc.last; if (!l) return;
+    if (l.kind === 'known') { C.unselfSort(state, l.id); save(); }
+    else { prefs.flipLearn = (prefs.flipLearn || []).filter((id) => id !== l.id); savePrefs(); }
+    wc = { open: false, last: null };
+    $('#wc-undo').hidden = true; sfx('click');
+    renderHome2();
+  }
+  $('#wc-known').addEventListener('click', () => wcAct('known'));
+  $('#wc-learn').addEventListener('click', () => wcAct('learn'));
+  // ③ やること
+  $('#do-quiz').addEventListener('click', () => { savePrefs(); location.href = `stadium.html?mode=mix&lessons=${selLessons().join(',')}`; });
+  $('#do-learn').addEventListener('click', () => {
+    const ids = learnIds();
+    if (!ids.length) { renderHome2('練習リストはまだ空です。まず②で「練習にいれる」語をえらぼう'); return; }
+    startSession({ mode: 'focus', noteIds: ids, types: ['w2m'], anyStage: true, retryWrong: true, label: '練習リスト（訳の4択）' });
+  });
+  $('#do-clause').addEventListener('click', () => {
+    const p = $('#clause-pick'), open = p.hidden;
+    p.hidden = !open; $('#do-clause').setAttribute('aria-expanded', String(open));
+    if (open) $('#clause-practice').focus();
+  });
+  $('#clause-match').addEventListener('click', () => { savePrefs(); location.href = `stadium.html?mode=clause&lessons=${selLessons().join(',')}`; });
+  $('#clause-practice').addEventListener('click', () => startClause(selNotes().filter((n) => n.clause), 'えらんだレッスン'));
+  $('#do-custom').addEventListener('click', () => show('custom'));
+
+  // ---------- 自分でやり方をえらぶ ----------
+  const CRANGE_IDS = { list: () => learnIds(), weak: () => leechIds(), star: () => starIds(), all: () => selNotes().map((n) => n.id) };
+  function renderCustom() {
+    prefs.cType = prefs.cType || 'w2m'; prefs.cRange = prefs.cRange || 'today';
+    const c = C.counts(D, state, now(), selLessons());
+    $('#custom-sub').textContent = `えらんだレッスン：${W.label(selLessons())}`;
+    $('#cr-today').textContent = c.fresh + c.review + c.learning; $('#cr-forgot').textContent = c.review + c.learning;
+    $('#cr-list').textContent = learnIds().length; $('#cr-weak').textContent = leechIds().length; $('#cr-star').textContent = starIds().length;
+    $('#cr-all').textContent = selNotes().length;
+    for (const b of document.querySelectorAll('[data-ctype]')) b.setAttribute('aria-pressed', String(b.dataset.ctype === prefs.cType));
+    for (const b of document.querySelectorAll('[data-crange]')) {
+      b.setAttribute('aria-pressed', String(b.dataset.crange === prefs.cRange));
+      b.disabled = prefs.cType === 'clause' && (b.dataset.crange === 'today' || b.dataset.crange === 'forgot');   // 節は語の記録を使わないので「語の範囲」だけ
+    }
+    if (prefs.cType === 'clause' && (prefs.cRange === 'today' || prefs.cRange === 'forgot')) { prefs.cRange = 'all'; renderCustom(); }
+  }
+  for (const b of document.querySelectorAll('[data-ctype]')) b.addEventListener('click', () => { prefs.cType = b.dataset.ctype; savePrefs(); sfx('click'); $('#custom-msg').textContent = ''; renderCustom(); });
+  for (const b of document.querySelectorAll('[data-crange]')) b.addEventListener('click', () => { prefs.cRange = b.dataset.crange; savePrefs(); sfx('click'); $('#custom-msg').textContent = ''; renderCustom(); });
+  $('#custom-back').addEventListener('click', () => show('home'));
+  $('#custom-go').addEventListener('click', () => {
+    const type = prefs.cType, range = prefs.cRange;
+    if (type === 'clause') {
+      const ids = new Set(CRANGE_IDS[range]());
+      const notes = D.notes.filter((n) => ids.has(n.id) && n.clause);
+      if (!notes.length) { $('#custom-msg').textContent = 'この範囲には節の問題がありません'; return; }
+      startClause(notes, '自分でえらんだ範囲'); return;
+    }
+    const base = range === 'today' ? { mode: 'normal', lessons: selLessons() } : sessionFor(range);
+    const s = Object.assign({}, base, { types: [type], anyStage: true });
+    if (s.mode === 'focus' && !s.noteIds.length) { $('#custom-msg').textContent = 'この範囲の語はまだありません'; return; }
+    if (!C.pickNext(D, state, now(), s)) { $('#custom-msg').textContent = range === 'forgot' ? '忘れたころに出す語は、今はありません' : 'この組み合わせで今出せる問題はありません'; return; }
+    startSession(s);
+  });
+
+  // ---------- 節ディクテーション（練習）：時間なし・1文ずつ・まちがえた節はその回の最後にもう一度 ----------
+  const CL_ROUND = 10;
+  let cl = null;   // { queue: [note], done, right, missed: Set, label, cur, answered }
+  const loose = (t) => String(t).toLowerCase().replace(/[’‘`]/g, "'").replace(/[^a-z0-9' ]/g, ' ').replace(/\s+/g, ' ').trim();
+  const clauseSay = (n) => ({ id: n.id, kind: 'clause', text: n.clause });
+  function startClause(notes, label) {
+    if (!notes.length) { if (V2) renderHome2('えらんだレッスンには節の問題がありません'); return; }
+    const pick = shuffle(notes).slice(0, CL_ROUND);
+    cl = { queue: pick, total: pick.length, done: 0, right: 0, missed: new Set(), label, cur: null, answered: false };
+    show('clause');
+    clNext();
+  }
+  function clNext() {
+    if (!cl) return;
+    if (!cl.queue.length) return clEnd();
+    const n = cl.cur = cl.queue.shift(); cl.answered = false;
+    $('#cl-count').textContent = cl.queue.length + 1;
+    $('#cl-bar').style.width = `${(100 * cl.done) / (cl.total + cl.missed.size || 1)}%`;
+    $('#cl-slots').textContent = [...n.clause].map((ch) => (ch === ' ' ? ' ' : /[,;:'’-]/.test(ch) ? ch : '_')).join('');
+    const inp = $('#cl-in'); inp.value = ''; inp.className = ''; inp.readOnly = false;
+    $('#cl-ans').replaceChildren(); $('#cl-next').hidden = true;
+    inp.focus();
+    speak(clauseSay(n));
+  }
+  function clCheck() {
+    if (!cl || cl.answered) return;
+    const v = $('#cl-in').value; if (!v.trim()) return;
+    const n = cl.cur, ok = loose(v) === loose(n.clause);
+    cl.answered = true; cl.done++;
+    if (ok) cl.right++; else if (!cl.missed.has(n.id)) { cl.missed.add(n.id); cl.queue.push(n); }   // まちがえた節は最後にもう一度（1回だけ）
+    sfx(ok ? 'correct' : 'wrong');
+    const inp = $('#cl-in'); inp.readOnly = true; inp.classList.add(ok ? 'right' : 'wrong');
+    $('#cl-ans').replaceChildren(h('b', {}, ok ? '正解！' : '正しくは'), h('span', { class: 'en', lang: 'en' }, n.clause), `${n.word}：${n.meaning}`);
+    $('#cl-next').hidden = false; $('#cl-next').focus();
+  }
+  function clEnd() {
+    const c = cl; cl = null;
+    show('home');
+    if (c && c.done) {
+      $('#end-h').textContent = '節ディクテーション、おしまい！';
+      $('#end-msg').textContent = `${c.done} 回答えました（正解 ${c.right}）・まちがえた節 ${c.missed.size}`;
+      $('#end-again').hidden = true; endAgain = null;
+      $('#end').showModal(); sfx('fanfare');
+    }
+  }
+  $('#cl-form').addEventListener('submit', (e) => { e.preventDefault(); clCheck(); });
+  $('#cl-next').addEventListener('click', clNext);
+  $('#cl-say').addEventListener('click', () => { if (cl && cl.cur) speak(clauseSay(cl.cur)); $('#cl-in').focus(); });
+  $('#cl-quit').addEventListener('click', () => clEnd());
+  document.addEventListener('keydown', (e) => {
+    if ($('#clause').hidden || !cl) return;
+    if (e.key === 'Control') { e.preventDefault(); $('#cl-say').click(); return; }
+    if (e.key === 'Enter' && cl.answered && e.target !== $('#cl-next')) { e.preventDefault(); clNext(); }
+  });
+  // ホームのカード：↑ でもう一度聞く・Enter／Space で裏返す（カードにフォーカスがあるとき）
+  document.addEventListener('keydown', (e) => {
+    if (!V2 || $('#home').hidden || document.querySelector('dialog[open]')) return;
+    if (e.key === 'ArrowUp' && wc.open) { const n = wcPool()[0]; if (n) { e.preventDefault(); speak(wordSay(n)); } }
+  });
+
   // テスト用：今の問題・記録・時間の倍率
-  window.VocabApp = { get state() { return state; }, get ledger() { return ledger; }, get current() { return current; }, ROUND };
+  window.VocabApp = { get state() { return state; }, get ledger() { return ledger; }, get current() { return current; }, get prefs() { return prefs; }, get clause() { return cl; }, V2, ROUND };
   show('home');
   $('#start').focus();
 })();

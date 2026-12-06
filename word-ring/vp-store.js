@@ -46,5 +46,13 @@
   function bumpSession() { const st = loadState(); st.sessions = (st.sessions || 0) + 1; save(STATE_KEY, C.exportState(st)); }
   function setNick(nick) { const lg = loadLedger(); lg.nick = String(nick || '').trim().slice(0, 16); save(LEDGER_KEY, lg); return lg.nick; }
 
-  window.VPStore = { loadState, loadLedger, bumpSession, record, dailyDone, snapshot, setNick, STATE_KEY, LEDGER_KEY };
+  // v2（2026-12-05）：抜き打ちテストで「わかる」（仕分けずみ）の語をまちがえた → 仕分けを外して練習リストにもどす
+  function backToList(noteId) {
+    const st = loadState();
+    if (!st.sorted || !st.sorted[noteId]) return false;
+    delete st.sorted[noteId]; save(STATE_KEY, C.exportState(st));
+    const home = window.WR.loadHome(); home.flipLearn = [...new Set((home.flipLearn || []).concat(noteId))]; window.WR.saveHome(home);
+    return true;
+  }
+  window.VPStore = { loadState, loadLedger, bumpSession, record, dailyDone, snapshot, setNick, backToList, STATE_KEY, LEDGER_KEY };
 })();

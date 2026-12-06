@@ -398,6 +398,73 @@ kbd { font-family: var(--font-en); font-size: .75em; border: 1px solid currentCo
   .card { padding: 22px 18px 20px 38px; }
   .streak { padding: 6px 10px; }
 }
+
+/* ---------- v2（2026-12-05）：新しいホーム ---------- */
+h3.q { font-size: 15px; margin: 20px 0 10px; display: flex; align-items: center; gap: 8px; }
+h3.q .no { font: 700 12px var(--en); width: 22px; height: 22px; border-radius: 50%; background: var(--ink); color: var(--paper); display: grid; place-items: center; }
+body:not(.v2) .v2only { display: none !important; }
+body.v2 .v1only { display: none !important; }
+@font-face { font-family: "WRHand"; src: url("assets/fonts/PatrickHand-Regular.ttf") format("truetype"); font-display: swap; }
+.ringset { position: relative; height: 214px; margin: 86px 6px 0; }   /* E と吹き出しが見出しに重ならないように */
+.ring2 { position: absolute; left: 26px; top: -12px; width: 42px; height: 42px; border-radius: 50%; border: 6px solid #C9CED6; border-top-color: #F1F3F6; border-left-color: #9AA2AE; z-index: 9; box-shadow: 2px 3px 4px #0003; pointer-events: none; }
+.wcard { position: absolute; inset: 0 0 auto 0; height: 196px; background: var(--paper); border-radius: 12px; box-shadow: 0 8px 18px #1e2a4433;
+  background-image: linear-gradient(var(--grid) 1px, transparent 1px); background-size: 100% 30px; background-position: 0 50px; }
+.wcard::before { content: ""; position: absolute; left: 37px; top: 8px; width: 20px; height: 20px; border-radius: 50%; background: var(--desk); box-shadow: inset 0 2px 3px #0004; }
+.wcard.c3 { rotate: -6deg; translate: -8px 14px; filter: brightness(.94); }
+.wcard.c2 { rotate: 3.5deg; translate: 10px 8px; filter: brightness(.97); }
+.wcard.c1 { rotate: -1deg; padding: 0; overflow: hidden; }
+.wcard.c1 > button { all: unset; box-sizing: border-box; display: block; width: 100%; height: 100%; padding: 22px 20px 14px 66px; cursor: pointer; text-align: left; }
+.wcard.c1 > button:focus-visible { outline: 3px solid var(--pitch); outline-offset: -3px; border-radius: 12px; }
+.wcard .w { font-family: "WRHand", "Segoe Print", "Bradley Hand", var(--en); font-size: 2.3rem; line-height: 1.15; overflow-wrap: anywhere; }
+.wcard .wb { font: 600 1.4rem/1.2 var(--en); }
+.wcard .m { font-weight: 800; font-size: 1.15rem; margin: 2px 0 0; }
+.wcard .ex { font-family: var(--en); font-size: 14px; margin: 8px 0 0; color: #3b4660; }
+.wcard .tap { margin-top: 8px; font-size: 13px; color: var(--muted); font-weight: 700; }
+.wcard .tab { position: absolute; right: 0; bottom: 40px; background: var(--green); color: #fff; font: 700 12px var(--en); padding: 3px 10px 3px 9px; border-radius: 6px 0 0 6px; }
+.wcard .cnt { position: absolute; right: 16px; bottom: 12px; font: 500 14px var(--en); color: #7A8796; }
+.wcard .done { display: grid; place-items: center; height: 100%; padding: 20px 20px 20px 66px; font-weight: 700; color: var(--muted); }
+.buddy { position: absolute; right: 2px; top: -72px; z-index: 12; display: flex; align-items: flex-end; gap: 2px; pointer-events: none; }
+.buddy img { width: 80px; height: auto; filter: drop-shadow(0 6px 8px #1e2a4433); }
+.buddy .bubble { position: relative; margin-bottom: 46px; }
+.sort2 { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; margin-top: 6px; }
+.sort2 button { border-radius: 999px; padding: 12px 8px; font-weight: 800; font-size: 15px; background: var(--paper); border: 1.5px solid var(--grid); box-shadow: 0 2px 0 #1e2a441f; }
+.sort2 button.primary { background: var(--pitch); color: var(--on-pitch); border: 0; box-shadow: 0 3px 0 #1f6e4b; }
+.sort2 button:disabled { opacity: .45; }
+.list-note { margin: 8px 0 0; font-size: 13px; color: var(--muted); text-align: center; }
+.list-note b { color: var(--ink); font: 700 15px var(--en); }
+.wc-undo { text-align: center; font-size: 13px; margin: 4px 0 0; }
+.wc-undo button { font-size: 13px; padding: 2px 10px; min-block-size: 32px; margin-left: 6px; }
+.do4 { display: grid; gap: 10px; }
+.do4 .tile { position: relative; text-align: left; border: 0; border-radius: 14px; color: #fff; padding: 14px 16px; min-height: 96px; overflow: hidden;
+  background: repeating-linear-gradient(90deg, #14523A 0 34px, #11492F 34px 68px); box-shadow: 0 10px 24px -12px #1e2a4455; }
+.do4 .tile .badge { display: inline-block; background: #FFC83D; color: #3a2a00; font: 700 11px var(--en); padding: 1px 8px; border-radius: 999px; }
+.do4 .tile b { display: block; font-size: 18px; margin-top: 4px; position: relative; z-index: 1; }
+.do4 .tile small { position: relative; z-index: 1; font-size: 13px; }
+.do4 .tile .ballimg { position: absolute; right: 12px; top: 14px; width: 52px; }
+.do4 .opt { display: flex; align-items: center; gap: 14px; text-align: left; background: var(--paper); border: 0; border-radius: 14px; padding: 12px 14px; box-shadow: 0 1px 0 #fff2 inset, 0 10px 24px -12px #1e2a4455, 0 2px 4px #1e2a4422; border-left: 6px solid var(--grid); }
+.do4 .opt.learn { border-left-color: var(--green); } .do4 .opt.dict { border-left-color: #1D4ED8; } .do4 .opt.custom { border-left-color: var(--ink); }
+.do4 .oic { width: 44px; height: 44px; border-radius: 12px; display: grid; place-items: center; flex: none; font-weight: 700; background: color-mix(in srgb, var(--green) 16%, var(--paper)); color: var(--green); }
+.do4 .opt.dict .oic { background: color-mix(in srgb, #3B82F6 18%, var(--paper)); color: #3B82F6; } .do4 .opt.custom .oic { background: color-mix(in srgb, var(--ink) 12%, var(--paper)); color: var(--ink); }
+.do4 .ot { flex: 1; } .do4 .ot b { display: block; font-size: 16px; } .do4 .ot small { font-size: 13px; color: var(--muted); }
+.do4 .obadge { font: 700 14px var(--en); background: var(--green); color: #fff; border-radius: 999px; padding: 2px 10px; white-space: nowrap; }
+.clause-pick { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
+.clause-pick[hidden], .wc-undo[hidden] { display: none; }
+.clause-pick button { text-align: left; border-radius: 12px; padding: 10px 12px; background: color-mix(in srgb, #1D4ED8 10%, var(--paper)); border: 1.5px solid color-mix(in srgb, #1D4ED8 35%, var(--paper)); color: var(--ink); }
+.clause-pick b { display: block; } .clause-pick small { font-size: 12px; color: var(--muted); }
+.cgrid { display: grid; grid-template-columns: repeat(auto-fit, minmax(140px, 1fr)); gap: 8px; }
+.cgrid button { text-align: left; border-radius: 12px; padding: 10px 12px; background: var(--paper); box-shadow: 0 2px 0 #1e2a441f; }
+.cgrid button b { display: block; font: 600 17px var(--en); } .cgrid button small { font-size: 12px; color: var(--muted); }
+.cgrid button[aria-pressed=true] { outline: 2.5px solid var(--ink); outline-offset: 1px; background: color-mix(in srgb, var(--green) 18%, var(--paper)); }
+.back-home { display: block; margin: 12px auto 0; }
+.cl-card { padding: 18px 16px; margin-top: 12px; }
+.cl-h { font-weight: 800; margin: 0 0 8px; } .cl-h small { display: block; font-weight: 400; font-size: 12px; color: var(--muted); }
+.cl-say { display: inline-flex; align-items: center; gap: 6px; font-weight: 700; }
+.cl-say small { font-size: 11px; color: var(--muted); }
+.cl-slots { letter-spacing: .12em; font-size: 17px; line-height: 1.6; margin: 10px 0; color: var(--muted); }
+#cl-form { display: flex; gap: 8px; } #cl-form input { flex: 1; } #cl-form input.right { border-color: var(--green); } #cl-form input.wrong { border-color: var(--red); }
+.cl-ans { min-height: 1.6em; margin: 10px 0; } .cl-ans .en { display: block; font-size: 18px; margin: 4px 0; }
+#cl-next { width: 100%; }
+@media (prefers-reduced-motion: reduce) { .wcard { transition: none; } }
 </style>
 </head>
 <body>
@@ -412,7 +479,7 @@ kbd { font-family: var(--font-en); font-size: .75em; border: 1px solid currentCo
       <div class="streak" title="今週練習した日（週4日で達成）"><svg class="ic" aria-hidden="true"><use href="#i-flame"/></svg>今週 <b id="wdays">0</b>日<small id="wgoal"></small></div>
     </header>
 
-    <section class="today paper" aria-labelledby="today-h">
+    <section class="today paper v1only" aria-labelledby="today-h">
       <div class="ring" aria-hidden="true"></div>
       <h2 id="today-h">今日のカード <span class="tag" id="topic"></span></h2>
       <div>
@@ -435,16 +502,51 @@ kbd { font-family: var(--font-en); font-size: .75em; border: 1px solid currentCo
     <div class="shelf" id="shelf" role="group" aria-label="レッスンをえらぶ（いくつでも）"></div>
     <div class="shelf-note" id="shelf-note" role="status" hidden></div>
 
-    <h2 class="q"><span class="no">2</span>なにを</h2>
-    <div class="scope" role="group" aria-label="なにを練習するか">
+    <!-- v2（2026-12-05 先生承認・projects/word-ring-v2-spec.md）：② 単語カードで仕分け（案B のカード）・③ やること4つ -->
+    <div class="v2only">
+      <h2 class="q"><span class="no">2</span>単語カードで仕分け <small class="q-note">タップで意味</small></h2>
+      <div class="ringset" id="wc">
+        <div class="buddy" aria-hidden="true"><span class="bubble" id="buddy-say">めくってみて！</span><img id="buddy-img" src="assets/char/A7_hello.png" alt=""></div>
+        <div class="ring2" aria-hidden="true"></div>
+        <div class="wcard c3" aria-hidden="true"></div><div class="wcard c2" aria-hidden="true"></div>
+        <div class="wcard c1" id="wc-card"></div>
+      </div>
+      <div class="sort2" role="group" aria-label="この語をどうするか">
+        <button type="button" id="wc-known">わかる</button>
+        <button type="button" id="wc-learn" class="primary">練習にいれる</button>
+      </div>
+      <p class="list-note" id="wc-note" role="status"></p>
+      <p class="wc-undo" id="wc-undo" hidden></p>
+
+      <h2 class="q"><span class="no">3</span>やること</h2>
+      <div class="do4">
+        <button type="button" class="tile stadium do-quiz" id="do-quiz">
+          <img class="ballimg" src="assets/cup/ball.svg" alt="">
+          <span class="badge">GAME</span>
+          <b>抜き打ちテスト（スタジアム）</b><small>えらんだレッスンから10問・問題の種類はまぜこぜ</small>
+        </button>
+        <button type="button" class="opt learn" id="do-learn"><span class="oic" aria-hidden="true">訳</span><span class="ot"><b>覚えていない語を覚える</b><small>練習リストの語を、訳の選択肢で</small></span><span class="obadge" id="n-learn">0語</span></button>
+        <button type="button" class="opt dict" id="do-clause" aria-expanded="false" aria-controls="clause-pick"><span class="oic" aria-hidden="true"><svg class="ic"><use href="#i-speaker"/></svg></span><span class="ot"><b>節ディクテーション</b><small>例文の節を聞いて打つ（えらんだレッスンから）</small></span></button>
+        <div class="clause-pick" id="clause-pick" role="group" aria-label="節ディクテーションの形" hidden>
+          <button type="button" id="clause-practice"><b>練習</b><small>時間なし・1文ずつ・まちがえた節はもう一度</small></button>
+          <button type="button" id="clause-match"><b>試合</b><small>スタジアムで節の試合（時間あり）</small></button>
+        </div>
+        <button type="button" class="opt custom" id="do-custom"><span class="oic" aria-hidden="true"><svg class="ic"><use href="#i-cards"/></svg></span><span class="ot"><b>自分でやり方をえらぶ</b><small>問題の種類と範囲をえらんで練習（今日の分・忘れたころに も）</small></span></button>
+      </div>
+      <p class="go-note" id="home2-msg" role="status"></p>
+    </div>
+
+    <h2 class="q v1only"><span class="no">2</span>なにを</h2>
+    <div class="scope v1only" role="group" aria-label="なにを練習するか">
       <button type="button" data-scope="today"><b id="c-today">0</b><span>今日の分（おまかせ）</span></button>
+      <button type="button" data-scope="forgot"><b id="c-forgot">0</b><span>忘れたころに</span></button>
       <button type="button" data-scope="weak" id="start-leech"><b id="n-leech">0</b><span>苦手な語</span></button>
       <button type="button" data-scope="star" id="start-star"><b id="n-star">0</b><span>★ My単語帳</span></button>
       <button type="button" data-scope="all"><b id="n-all2">38</b><span>えらんだレッスン ぜんぶ</span></button>
     </div>
 
-    <h2 class="q"><span class="no">3</span>どうやって</h2>
-    <div class="how" role="group" aria-label="どうやって練習するか">
+    <h2 class="q v1only"><span class="no">3</span>どうやって</h2>
+    <div class="how v1only" role="group" aria-label="どうやって練習するか">
       <button class="tile card-t" type="button" data-how="card">
         <span class="mini" aria-hidden="true"><i></i><i>effort</i></span>
         <b>カードで練習</b><small>めくって覚える・毎日の基本</small>
@@ -463,16 +565,16 @@ kbd { font-family: var(--font-en); font-size: .75em; border: 1px solid currentCo
         <b>入門テスト（仕分け）</b><small>ランダムに出題。もうできている語を見つけて、練習から外す</small>
       </button>
     </div>
-    <div class="match-mode" id="match-mode" role="group" aria-label="試合の種類" hidden>
+    <div class="match-mode v1only" id="match-mode" role="group" aria-label="試合の種類" hidden>
       <button type="button" data-mode="choice"><svg class="ic" aria-hidden="true"><use href="#i-cards"/></svg>意味4択<small>6秒</small></button>
       <button type="button" data-mode="spell"><svg class="ic" aria-hidden="true"><use href="#i-keyboard"/></svg>スペル<small>日本語→英語</small></button>
       <button type="button" data-mode="dict"><svg class="ic" aria-hidden="true"><use href="#i-speaker"/></svg>語のディクテ<small>語を聞いて打つ</small></button>
       <button type="button" data-mode="clause"><svg class="ic" aria-hidden="true"><use href="#i-mic"/></svg>節のディクテ<small>節を聞いて打つ</small></button>
     </div>
 
-    <button class="go" type="button" id="start"><svg class="ic" aria-hidden="true"><use href="#i-play"/></svg><span id="go-label">始める</span></button>
+    <button class="go v1only" type="button" id="start"><svg class="ic" aria-hidden="true"><use href="#i-play"/></svg><span id="go-label">始める</span></button>
     <p class="go-note" id="home-msg" role="status"></p>
-    <p class="go-note">Enter キーでも始められます。前回えらんだものを覚えています。1回は約20枚（5〜10分）</p>
+    <p class="go-note v1only"><span class="key-only">Enter キーでも始められます。</span>前回えらんだものを覚えています。1回は約20枚（5〜10分）</p>
   </section>
 
   <section class="screen" id="practice" aria-labelledby="practice-h" hidden>
@@ -496,6 +598,47 @@ kbd { font-family: var(--font-en); font-size: .75em; border: 1px solid currentCo
     <div class="flip-bar">
       <div class="flip-undo" id="flip-undo" role="status" hidden></div>
       <button class="go" type="button" id="flip-go"><svg class="ic" aria-hidden="true"><use href="#i-play"/></svg><span id="flip-go-label">覚えていない語を練習する</span></button>
+    </div>
+  </section>
+
+  <section class="screen" id="custom" aria-labelledby="custom-h" hidden>
+    <h2 id="custom-h" class="sc-h"><svg class="ic" aria-hidden="true"><use href="#i-cards"/></svg>自分でやり方をえらぶ</h2>
+    <p class="note" id="custom-sub"></p>
+    <h3 class="q"><span class="no">1</span>問題の種類</h3>
+    <div class="cgrid" id="c-types" role="group" aria-label="問題の種類">
+      <button type="button" data-ctype="w2m"><b>意味4択</b><small>英語 → 意味をえらぶ</small></button>
+      <button type="button" data-ctype="cloze"><b>例文の空所</b><small>例文の空所に打つ</small></button>
+      <button type="button" data-ctype="listen"><b>聞いて書く</b><small>語を聞いて打つ</small></button>
+      <button type="button" data-ctype="m2w"><b>意味から書く</b><small>日本語 → 英語を打つ</small></button>
+      <button type="button" data-ctype="clause"><b>節のディクテ</b><small>例文の節を聞いて打つ</small></button>
+    </div>
+    <h3 class="q"><span class="no">2</span>範囲</h3>
+    <div class="cgrid" id="c-ranges" role="group" aria-label="範囲">
+      <button type="button" data-crange="today"><b id="cr-today">0</b><small>今日の分（おまかせ）</small></button>
+      <button type="button" data-crange="forgot"><b id="cr-forgot">0</b><small>忘れたころに</small></button>
+      <button type="button" data-crange="list"><b id="cr-list">0</b><small>練習リスト</small></button>
+      <button type="button" data-crange="weak"><b id="cr-weak">0</b><small>苦手な語</small></button>
+      <button type="button" data-crange="star"><b id="cr-star">0</b><small>★ My単語帳</small></button>
+      <button type="button" data-crange="all"><b id="cr-all">0</b><small>えらんだレッスン ぜんぶ</small></button>
+    </div>
+    <button class="go" type="button" id="custom-go"><svg class="ic" aria-hidden="true"><use href="#i-play"/></svg>始める</button>
+    <p class="go-note" id="custom-msg" role="status"></p>
+    <button type="button" class="quiet back-home" id="custom-back">ホームにもどる</button>
+  </section>
+
+  <section class="screen" id="clause" aria-labelledby="clause-h" hidden>
+    <h2 id="clause-h" class="visually-hidden">節ディクテーション（練習）</h2>
+    <div class="topbar">
+      <div class="left"><span>のこり <b class="en" id="cl-count">10</b></span><div class="bar" aria-hidden="true"><i id="cl-bar"></i></div></div>
+      <button type="button" class="quiet" id="cl-quit">やめる</button>
+    </div>
+    <div class="paper cl-card">
+      <p class="cl-h">聞こえた英語（節）を打とう <small>大文字・コンマ・ピリオドは気にしなくてよい</small></p>
+      <button type="button" class="cl-say" id="cl-say"><svg class="ic" aria-hidden="true"><use href="#i-speaker"/></svg>もう一度聞く <small class="key-only">Ctrl キー</small></button>
+      <p class="cl-slots en" id="cl-slots" aria-hidden="true"></p>
+      <form id="cl-form" autocomplete="off"><label class="visually-hidden" for="cl-in">聞こえた英語</label><input id="cl-in" type="text" lang="en" spellcheck="false" autocapitalize="off"><button type="submit" class="primary">答える</button></form>
+      <div class="cl-ans" id="cl-ans" role="status"></div>
+      <button type="button" class="primary" id="cl-next" hidden>次へ</button>
     </div>
   </section>
 

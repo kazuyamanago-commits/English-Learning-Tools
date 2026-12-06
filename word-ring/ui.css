@@ -31,3 +31,8 @@ button { font: inherit; color: inherit; cursor: pointer; }
 .mock-note {
   position: fixed; left: 12px; bottom: 10px; font-size: 12px; opacity: .65;
 }
+
+/* スマホ・タブレット（指で操作）：キーボードの案内を出さない（12/6 Muse 39） */
+@media (hover: none) and (pointer: coarse) {
+  kbd, .keys, .key-only { display: none !important; }
+}
