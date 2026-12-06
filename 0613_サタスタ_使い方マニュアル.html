@@ -59,6 +59,11 @@ li { margin: 6px 0; }
 .phase-num { background: #16a34a; color: white; border-radius: 50%; width: 30px; height: 30px; display: flex; align-items: center; justify-content: center; font-weight: bold; flex-shrink: 0; }
 .phase-body { flex: 1; }
 
+.open-btn { display: inline-block; margin: 6px 0 10px; padding: 8px 16px; background: #1a3a5c; color: #fff !important; border-radius: 999px; font-weight: bold; font-size: .9rem; text-decoration: none; }
+.open-btn:hover { opacity: .85; }
+.rec-note { font-size: .85rem; color: #4b5563; background: #f3f4f6; border-radius: 6px; padding: 8px 12px; margin: 8px 0 4px; }
+.portal { background: #eef4ff; border: 2px solid #1a3a5c; border-radius: 10px; padding: 14px 16px; margin: 0 0 18px; }
+.portal a { font-weight: bold; word-break: break-all; }
 .warn { background: #fff8e1; border-left: 4px solid #f0b429; padding: 12px 16px; border-radius: 6px; margin: 12px 0; font-size: .93rem; }
 .tip  { background: #eff6ff; border-left: 4px solid #2563eb; padding: 12px 16px; border-radius: 6px; margin: 12px 0; font-size: .93rem; }
 .tip.green  { background: #f0fdf4; border-left-color: #16a34a; }
@@ -109,7 +114,7 @@ tr:nth-child(even) td { background: #f9fafb; }
 
 <div class="hero">
   <h1>英語学習ツールガイド</h1>
-  <p>速読 ／ 進研模試対策 ／ Speaking WPM ／ タイピング ／ SchoolAI ／ NotebookLM</p>
+  <p>Word Ring ／ Falling Dictation ／ 速読 ／ 進研模試対策 ／ Speaking WPM ／ SchoolAI ／ NotebookLM</p>
 </div>
 
 <div class="container">
@@ -117,19 +122,37 @@ tr:nth-child(even) td { background: #f9fafb; }
   <div class="nav-pills">
     <a class="pill" href="#tools">ツール一覧</a>
     <a class="pill" href="#bookmark">ブックマーク</a>
+    <a class="pill" href="#wordring">Word Ring</a>
+    <a class="pill" href="#falling">Falling Dictation</a>
+    <a class="pill" href="#timer">速読タイマー</a>
     <a class="pill" href="#speed">速読アプリ</a>
     <a class="pill" href="#shinken">進研模試対策</a>
     <a class="pill" href="#wpm">Speaking WPM</a>
-    <a class="pill" href="#typing">タイピング</a>
-    <a class="pill" href="#exam">岡山大過去問</a>
     <a class="pill" href="#schoolai">SchoolAI</a>
     <a class="pill" href="#notebooklm">NotebookLM</a>
     <a class="pill" href="#faq">よくある質問</a>
   </div>
 
+  <div class="portal">🏠 <strong>ツールはすべて、このページ（英語学習ツール一覧）から開けます：</strong><br><a href="https://kazuyamanago-commits.github.io/English-Learning-Tools/" target="_blank" rel="noopener">https://kazuyamanago-commits.github.io/English-Learning-Tools/</a><br><span style="font-size:.88rem;color:#4b5563">各章の「▶ ○○ を開く」からも開けます。このページごとブックマークしておこう。</span></div>
+
   <!-- ツール一覧 -->
   <h2 id="tools">今日使うツール一覧</h2>
   <div class="tool-grid">
+    <div class="tool-card green">
+      <div class="tool-icon">🃏</div>
+      <div class="tool-name">Word Ring<span class="chip-new">NEW</span></div>
+      <div class="tool-desc">教科書・速単の単語を、単語カードで毎日少しずつ。忘れかけたころにまた出てくる。教科書版と速単版。</div>
+    </div>
+    <div class="tool-card blue">
+      <div class="tool-icon">🦁</div>
+      <div class="tool-name">Falling Dictation<span class="chip-new">NEW</span></div>
+      <div class="tool-desc">英コミュⅠ L1〜L10 の英文を聞いて書くゲーム。語・語句・節・全文の4モード。</div>
+    </div>
+    <div class="tool-card teal">
+      <div class="tool-icon">⏱️</div>
+      <div class="tool-name">速読タイマー</div>
+      <div class="tool-desc">教科書などを読む時間を計って WPM を出す。分からない単語は Weblio で調べられる。</div>
+    </div>
     <div class="tool-card green">
       <div class="tool-icon">📖</div>
       <div class="tool-name">速読トレーニング</div>
@@ -137,23 +160,13 @@ tr:nth-child(even) td { background: #f9fafb; }
     </div>
     <div class="tool-card orange">
       <div class="tool-icon">📝</div>
-      <div class="tool-name">進研模試 英語対策<span class="chip-new">NEW</span></div>
-      <div class="tool-desc">高1・7月進研模試 大問3〜6 を6年分収録。取り組んだ年度に ✓ 済みバッジが付く。</div>
+      <div class="tool-name">進研模試に向けた学習アプリ</div>
+      <div class="tool-desc">高1・11月進研模試の傾向と、オリジナルの練習問題（大問1〜6）。リスニングは読み上げで聞ける。</div>
     </div>
     <div class="tool-card blue">
       <div class="tool-icon">🎤</div>
-      <div class="tool-name">Speaking WPM Meter<span class="chip-new">NEW</span></div>
-      <div class="tool-desc">スピーキング速度を計測・記録。クリックカウンター・マイク自動認識・手動入力の3モード。</div>
-    </div>
-    <div class="tool-card indigo">
-      <div class="tool-icon">⌨️</div>
-      <div class="tool-name">タイピング練習 Level 1〜4<span class="chip-new">NEW</span></div>
-      <div class="tool-desc">各レッスン英文でタイピング練習。Scene別・段落別に挑戦。WPM・正確率・ランク記録。</div>
-    </div>
-    <div class="tool-card blue">
-      <div class="tool-icon">🎓</div>
-      <div class="tool-name">岡山大学 過去問</div>
-      <div class="tool-desc">岡山大学の入試問題をブラウザで解く。T/F・選択は自動採点。記述はAIサポート。</div>
+      <div class="tool-name">Speaking WPM Meter</div>
+      <div class="tool-desc">スピーキングの速さ（1分間に何語）を計って記録。タップで数える・自分で入力・マイクで自動の3つ。</div>
     </div>
     <div class="tool-card purple">
       <div class="tool-icon">🤖</div>
@@ -189,7 +202,6 @@ tr:nth-child(even) td { background: #f9fafb; }
         <div class="bm-list" style="margin-top:14px">
           <div class="bm-cat">● 今日使うAIツール</div>
           <a class="bm-item" href="https://school-ai-app.mingaku.net/redirect?mode=v4cgCdC3WYvOrsCZbfEB&common=false&showheader=true&showfooter=false&ref=schools/PR3Wc2GdpN8GA9edVgHJ/prompts/v4cgCdC3WYvOrsCZbfEB" target="_blank"><span class="bi">🤖</span><div><strong>SchoolAI</strong><br><span style="font-size:.75rem;color:#6b7280">記述問題・英作文ヒント</span></div></a>
-          <a class="bm-item" href="https://notebooklm.google.com/notebook/607bb9e0-807c-4ed7-b536-f48bc058c526" target="_blank"><span class="bi">📝</span><div><strong>NotebookLM（過去問）</strong><br><span style="font-size:.75rem;color:#6b7280">大問3 和文英訳 語彙・文法</span></div></a>
           <a class="bm-item" href="https://notebooklm.google.com/notebook/7cc1232f-a698-4886-82b9-b336de575baf?authuser=1" target="_blank"><span class="bi">📚</span><div><strong>NotebookLM（文法解説）</strong><br><span style="font-size:.75rem;color:#6b7280">英文法・構文の参考資料</span></div></a>
           <a class="bm-item" href="https://gelpweb.benesse.ne.jp/public/start" target="_blank"><span class="bi">🎓</span><div><strong>GELP</strong><br><span style="font-size:.75rem;color:#6b7280">英語学習プラットフォーム</span></div></a>
           <div class="bm-cat">● 辞書・翻訳</div>
@@ -222,14 +234,88 @@ tr:nth-child(even) td { background: #f9fafb; }
 
   <div class="tip">
     💡 <strong>アプリはすべてURLを開くだけで使えます（ダウンロード不要）。</strong><br>
-    先生から共有されたリンク（英語学習ツール一覧ページ）をブックマークしておくと、次回からすぐにアクセスできます。
+    英語学習ツール一覧ページ（<a href="https://kazuyamanago-commits.github.io/English-Learning-Tools/" target="_blank" rel="noopener">https://kazuyamanago-commits.github.io/English-Learning-Tools/</a>）をブックマークしておくと、次回からすぐにアクセスできます。
   </div>
+
+  <!-- Word Ring -->
+  <h2 id="wordring">🃏 Word Ring の使い方<span class="chip-new">NEW</span></h2>
+  <p>単語を「単語カード」で毎日少しずつ練習するアプリです。覚えた語は間をあけて、忘れかけたころにまた出てきます。</p>
+  <a class="open-btn" href="word-ring/index.html" target="_blank" rel="noopener">▶ Word Ring（教科書版） を開く</a> <a class="open-btn" href="word-ring-sokutan/index.html" target="_blank" rel="noopener">▶ Word Ring（速単版） を開く</a>
+  <div class="card">
+    <span class="badge b-green">使い方の流れ</span>
+    <div class="step-row" style="margin-top:10px">
+      <div class="step-num green">1</div>
+      <div class="step-body"><strong>どのレッスン</strong>を選ぶ（いくつでも選べます）</div>
+    </div>
+    <div class="step-row">
+      <div class="step-num green">2</div>
+      <div class="step-body"><strong>なにを</strong>を選ぶ：「今日の分（おまかせ）」・苦手な語・★ My単語帳・えらんだレッスンぜんぶ</div>
+    </div>
+    <div class="step-row">
+      <div class="step-num green">3</div>
+      <div class="step-body"><strong>どうやって</strong>を選んで「始める」：カードで練習（毎日の基本）・スタジアムで試合（10語で1試合）・カードで仕分け・入門テスト</div>
+    </div>
+    <div class="step-row">
+      <div class="step-num green">4</div>
+      <div class="step-body"><strong>答える</strong>：まちがえると、ヒントつきでもう一度出ます。1回は約20枚（5〜10分）</div>
+    </div>
+    <div class="step-row">
+      <div class="step-num green">5</div>
+      <div class="step-body"><strong>「記録」</strong>で、思い出せる語の数・この7日に答えた数・正答率（最初の答え／やり直し後）を確かめる</div>
+    </div>
+  </div>
+  <p class="rec-note">🔒 記録はこの端末のブラウザの中だけに残ります（先生には見えません。端末やブラウザを変えると引き継がれません）。</p>
+
+  <!-- Falling Dictation -->
+  <h2 id="falling">🦁 Falling Dictation の使い方<span class="chip-new">NEW</span></h2>
+  <p>落ちてくる英語を聞いて、正しくタイプするゲームです。英コミュⅠ の L1〜L10 の英文が出ます。</p>
+  <a class="open-btn" href="falling-dictation.html" target="_blank" rel="noopener">▶ Falling Dictation を開く</a>
+  <div class="card">
+    <span class="badge b-blue">使い方の流れ</span>
+    <div class="step-row" style="margin-top:10px">
+      <div class="step-num">1</div>
+      <div class="step-body"><strong>レッスンとモードを選ぶ</strong>：語・語句・節・全文の4つ。★はそのモードの最高評価</div>
+    </div>
+    <div class="step-row">
+      <div class="step-num">2</div>
+      <div class="step-body"><strong>聞いて打つ</strong>：落ちてくる語句の英語を打って <kbd>Enter</kbd>。もう一度聞くは <kbd>F2</kbd>、一時停止は <kbd>Esc</kbd>、答えを見て次へは <kbd>Tab</kbd>（ライフが1減る）</div>
+    </div>
+    <div class="step-row">
+      <div class="step-num">3</div>
+      <div class="step-body"><strong>結果</strong>：ミスした問題だけ再挑戦できます。「📊 学習記録」でつまずいた語を確かめよう</div>
+    </div>
+  </div>
+  <div class="warn">⚠️ 今はパソコン（キーボード）向けです。スマホ・タブレットで遊べるようにする準備をしています。</div>
+  <p class="rec-note">🔒 記録はこの端末のブラウザの中だけに残ります（先生には見えません。端末やブラウザを変えると引き継がれません）。</p>
+
+  <!-- 速読タイマー -->
+  <h2 id="timer">⏱️ 速読タイマーの使い方</h2>
+  <p>教科書など、手元の英文を読む速さ（WPM：1分あたりの語数）を計るタイマーです。</p>
+  <a class="open-btn" href="speed-reading-timer.html" target="_blank" rel="noopener">▶ 速読タイマー を開く</a>
+  <div class="card">
+    <span class="badge b-teal">使い方の流れ</span>
+    <div class="step-row" style="margin-top:10px">
+      <div class="step-num teal">1</div>
+      <div class="step-body"><strong>語数を選ぶ</strong>（400語・300語、または自分で入力）</div>
+    </div>
+    <div class="step-row">
+      <div class="step-num teal">2</div>
+      <div class="step-body">「スタート」→ 読む →「読み終わった！」で WPM が出ます</div>
+    </div>
+    <div class="step-row">
+      <div class="step-num teal">3</div>
+      <div class="step-body">下に記録が残ります。分からない単語は「Weblio」で調べられます</div>
+    </div>
+  </div>
+  <div class="tip">💡 速すぎる計測（ボタンの押しまちがいなど）は「計測時間が短すぎます」と出て、記録しないこともできます。</div>
+  <p class="rec-note">🔒 記録はこの端末のブラウザの中だけに残ります（先生には見えません。端末やブラウザを変えると引き継がれません）。</p>
 
   <!-- 速読アプリ -->
   <h2 id="speed">📖 速読トレーニングアプリの使い方</h2>
+  <a class="open-btn" href="Level1_速読トレーニング.html" target="_blank" rel="noopener">▶ Level 1 を開く</a> <a class="open-btn" href="Level2_速読トレーニング.html" target="_blank" rel="noopener">▶ Level 2 を開く</a>
 
   <div class="card">
-    <span class="badge b-green">Level 1</span> 民話・昔話（各約300〜350語）／ 3択 × 8問<br>
+    <span class="badge b-green">Level 1</span> 民話・昔話（各約300語）／ 3択 × 8問<br>
     <span class="badge b-green" style="margin-top:4px">Level 2</span> ニュージーランドの話題（各約390〜410語）／ 4択 × 10問
   </div>
 
@@ -244,11 +330,11 @@ tr:nth-child(even) td { background: #f9fafb; }
     </div>
     <div class="phase-row">
       <div class="phase-num">2</div>
-      <div class="phase-body"><strong>内容理解問題（Questions）</strong><br>読んだ内容をもとに選択問題（8〜10問）に答えます。</div>
+      <div class="phase-body"><strong>内容理解問題（Questions）</strong><br>読んだ内容をもとに選択問題（Level 1 は8問・Level 2 は10問）に答えます。全部答えてから「答え合わせ」。</div>
     </div>
     <div class="phase-row">
       <div class="phase-num">3</div>
-      <div class="phase-body"><strong>結果（Results）</strong><br>スコアと各問の正誤・解説が表示されます。</div>
+      <div class="phase-body"><strong>結果（Results）</strong><br>スコアと各問の正誤・正解が表示されます（解説はありません）。まちがえた問題は、本文にもどって答えの根拠を探そう。</div>
     </div>
     <div class="phase-row">
       <div class="phase-num">4</div>
@@ -262,55 +348,55 @@ tr:nth-child(even) td { background: #f9fafb; }
 
   <div class="tip green">
     📈 <strong>WPM の目安：</strong>高校生は 150〜200 WPM が目標。<br>
-    ホーム画面の「WPM履歴」で過去の記録をグラフで確認できます。
+    教材一覧の下の「📊 進捗グラフ」で全教材の WPM・正答数の推移を、各教材の「📈 WPM 履歴」でその教材の記録を確認できます。
   </div>
 
+  <p class="rec-note">🔒 記録はこの端末のブラウザの中だけに残ります（先生には見えません。端末やブラウザを変えると引き継がれません）。</p>
+
   <!-- 進研模試 英語対策 -->
-  <h2 id="shinken">📝 進研模試 英語対策アプリの使い方<span class="chip-new">NEW</span></h2>
-  <p>高1・7月進研模試の大問3〜6を6年分（2020〜2025年度）収録したアプリです。本番を想定して取り組もう。</p>
+  <h2 id="shinken">📝 進研模試に向けた学習アプリの使い方</h2>
+  <p>高1・11月進研模試の3年分（2023〜2025年度）を分析した「傾向」と、それをもとに作ったオリジナルの練習問題（大問1〜6）のアプリです。</p>
+  <a class="open-btn" href="shinken11-exam.html" target="_blank" rel="noopener">▶ 進研模試に向けた学習アプリ を開く</a>
 
   <div class="card">
     <span class="badge b-orange">大問の構成</span>
     <table style="margin-top:10px">
-      <tr><th>大問</th><th>内容</th><th>問題数</th></tr>
-      <tr><td>大問 3</td><td>文法・語彙（空所補充・誤り発見・語順整序）</td><td>約10問</td></tr>
-      <tr><td>大問 4</td><td>長文読解（会話文・説明文）</td><td>約10問</td></tr>
-      <tr><td>大問 5</td><td>長文読解 ＋ 図表読み取り</td><td>約8問</td></tr>
-      <tr><td>大問 6</td><td>英作文（条件英作文・自由英作文）</td><td>2問</td></tr>
+      <tr><th>大問</th><th>内容</th></tr>
+      <tr><td>分析</td><td>高１11月進研模試の傾向（よく出る事項・語彙・文法のレベル）。まずここから</td></tr>
+      <tr><td>大問 1（選択）</td><td>リスニング（読み上げ機能で聞けます）</td></tr>
+      <tr><td>大問 2（選択）</td><td>会話表現</td></tr>
+      <tr><td>大問 3</td><td>文法・語法：A 空所補充（4択）×15問・B 並べかえ×6問</td></tr>
+      <tr><td>大問 4</td><td>長文読解（物語・伝記）</td></tr>
+      <tr><td>大問 5</td><td>長文読解（説明文・図表）</td></tr>
+      <tr><td>大問 6</td><td>表現力（和文英訳・自由英作文）</td></tr>
     </table>
+    <p style="font-size:.85rem;color:#6b7280;margin-top:6px">本番では大問1・2のどちらか1題を選び、3〜6は必答です。</p>
   </div>
 
   <div class="card">
     <span class="badge b-orange">使い方の流れ</span>
     <div class="step-row" style="margin-top:10px">
       <div class="step-num orange">1</div>
-      <div class="step-body"><strong>大問を選ぶ</strong><br>ホーム画面で「大問3」〜「大問6」のカードをクリック。取り組んだことがある大問には <strong>✓ N / 6 完了</strong> が表示されます。</div>
+      <div class="step-body"><strong>大問を選ぶ</strong><br>ホーム画面のカードをクリック。はじめは「分析（傾向）」を読むのがおすすめ。</div>
     </div>
     <div class="step-row">
       <div class="step-num orange">2</div>
-      <div class="step-body"><strong>年度を選ぶ</strong><br>2020〜2025年の6年分から選べます。取り組み済みの年度には <strong>✓ 済み</strong> バッジが付きます。</div>
+      <div class="step-body"><strong>1問ずつ解いて「答え合わせ」</strong><br>問ごとに「答え合わせ」ボタンがあります。全体の合計点や結果の画面はありません。解き直すときは「やり直す」。</div>
     </div>
     <div class="step-row">
       <div class="step-num orange">3</div>
-      <div class="step-body"><strong>問題を解く</strong><br>選択肢は選んで「答え合わせ」ボタンで確認。英作文はメモ欄に自分の答えを書こう。</div>
+      <div class="step-body"><strong>解説・全訳で確かめる</strong><br>まちがえた問題は、解説と全訳を読んで理由を確かめよう。</div>
     </div>
     <div class="step-row">
       <div class="step-num orange">4</div>
-      <div class="step-body"><strong>解答・解説を確認する</strong><br>「解答を見る」ボタンで全問の正解が表示されます。間違えた問題は解説を読んで理解しよう。</div>
-    </div>
-    <div class="step-row">
-      <div class="step-num orange">5</div>
       <div class="step-body"><strong>英作文は SchoolAI に相談（大問6）</strong><br>書いた英文を SchoolAI に貼り付けると、文法や表現のアドバイスがもらえます。</div>
     </div>
   </div>
-
-  <div class="tip orange">
-    ✓ <strong>取り組み記録は自動で保存されます。</strong><br>
-    一度取り組むとその年度に「済み」バッジが付きます。すべての年度を制覇してみよう！
-  </div>
+  <div class="tip">💡 文字サイズは画面右上の <strong>小 ／ 中 ／ 大</strong> ボタンで変更できます。</div>
 
   <!-- Speaking WPM Meter -->
-  <h2 id="wpm">🎤 Speaking WPM Meter の使い方<span class="chip-new">NEW</span></h2>
+  <h2 id="wpm">🎤 Speaking WPM Meter の使い方</h2>
+  <a class="open-btn" href="speaking-wpm.html" target="_blank" rel="noopener">▶ Speaking WPM Meter を開く</a>
   <p>自分やパートナーのスピーキング速度（WPM：Words Per Minute＝1分あたりの語数）を計測・記録するツールです。</p>
 
   <div class="card">
@@ -318,24 +404,24 @@ tr:nth-child(even) td { background: #f9fafb; }
     <div class="step-row" style="margin-top:12px">
       <div class="step-num gray" style="font-size:.75rem;width:34px;border-radius:8px;">👂</div>
       <div class="step-body">
-        <strong>クリックカウンター（基本モード）</strong><br>
-        パートナーが話している間、1語ごとにボタンをクリック。60秒計測でWPMを自動計算。<br>
+        <strong>計測する（聞き手用）</strong><br>
+        パートナーが話している間、1語ごとにボタンをタップ。「60秒（基本）」か「自由タイマー（ストップを押すまで）」で WPM を自動計算。<br>
         <em style="font-size:.85rem;color:#6b7280">→ 自分が「聞き役」になってパートナーの速度を測るときに使います。</em>
       </div>
     </div>
     <div class="step-row">
       <div class="step-num gray" style="font-size:.75rem;width:34px;border-radius:8px;">🎤</div>
       <div class="step-body">
-        <strong>音声自動認識（マイクモード）</strong><br>
-        マイクに向かって話すと、ブラウザが自動で語数をカウント。Chrome/Edge 推奨。<br>
+        <strong>音声で自動計測（マイク）</strong><br>
+        マイクに向かって英語で話すと、ブラウザが自動で語数を数えます（Chrome / Edge）。<br>
         <em style="font-size:.85rem;color:#6b7280">→ 自分のスピーキングを手を使わずに測りたいときに。</em>
       </div>
     </div>
     <div class="step-row">
       <div class="step-num gray" style="font-size:.75rem;width:34px;border-radius:8px;">✏️</div>
       <div class="step-body">
-        <strong>手動入力</strong><br>
-        「語数」と「秒数」を入力するとWPMを計算。後から記録したいときに使います。
+        <strong>自分の記録を入力</strong><br>
+        ペアが計ってくれた <strong>WPM の数</strong>を、トピック・日付と一緒に入力して残します。<br><em style="font-size:.85rem;color:#6b7280">→ 自分で計算するときは：WPM ＝ 話した語数 ÷ 話した秒数 × 60</em>
       </div>
     </div>
   </div>
@@ -344,19 +430,19 @@ tr:nth-child(even) td { background: #f9fafb; }
     <span class="badge b-blue">クリックカウンターの手順</span>
     <div class="step-row" style="margin-top:10px">
       <div class="step-num">1</div>
-      <div class="step-body">「👂 クリックカウンター」を選んで「スタート」を押す</div>
+      <div class="step-body">「計測する（聞き手用）」を選び、「60秒（基本）」か「自由タイマー」を選んで「スタート」を押す</div>
     </div>
     <div class="step-row">
       <div class="step-num">2</div>
-      <div class="step-body">パートナーが話し始めたら、<strong>1語ごとにボタンをクリック</strong>（60秒カウントダウン）</div>
+      <div class="step-body">パートナーが話し始めたら、<strong>1語ごとにボタンをタップ</strong></div>
     </div>
     <div class="step-row">
       <div class="step-num">3</div>
-      <div class="step-body">60秒経つと自動でWPMを表示。「記録する」でトピック・日付と一緒に保存</div>
+      <div class="step-body">60秒たつ（自由タイマーのときは「ストップ」を押す）と WPM が出ます。「記録を保存」でトピック・日付と一緒に保存</div>
     </div>
     <div class="step-row">
       <div class="step-num">4</div>
-      <div class="step-body">「📊 記録を見る」で過去の記録とグラフを確認</div>
+      <div class="step-body">ホームの「記録・グラフ」で過去の記録とグラフを確認</div>
     </div>
   </div>
 
@@ -380,99 +466,15 @@ tr:nth-child(even) td { background: #f9fafb; }
   </div>
 
   <div class="tip">
-    💡 <strong>クリックカウンターとWPM記録は別々に動きます。</strong><br>
-    カウンターでパートナーの語数を測りながら、自分のWPMは「手動入力」モードで別に記録することができます。
+    💡 <strong>ペアで計るとき：</strong>聞き手が「計測する」で相手の WPM を出し、話し手はその数を「自分の記録を入力」で自分の端末に残します。
   </div>
 
   <div class="warn">
     ⚠️ <strong>音声認識モード（🎤）はマイクの許可が必要です。</strong><br>
-    ブラウザがマイクの使用を確認してきたら「許可」を押してください。Safari（iPad）では音声認識は動作しません。
+    ブラウザがマイクの使用をたずねてきたら「許可」を押してください。マイクが使えないときは画面に案内が出ます。そのときは「自分の記録を入力」で記録できます。
   </div>
 
-  <!-- タイピング練習 -->
-  <h2 id="typing">⌨️ タイピング練習 の使い方<span class="chip-new">NEW</span></h2>
-  <p>各レッスンの英文を使ったタイピング練習ゲームです。Level 1〜4 の4種類があり、それぞれ Scene・段落ごとに挑戦できます。</p>
-
-  <div class="card" style="margin-bottom:12px">
-    <span class="badge b-indigo">レベル一覧</span>
-    <table style="width:100%;border-collapse:collapse;margin-top:10px;font-size:0.88rem">
-      <thead><tr style="background:#f0f4f8">
-        <th style="padding:6px 10px;text-align:left;border-bottom:1px solid #ddd">レベル</th>
-        <th style="padding:6px 10px;text-align:left;border-bottom:1px solid #ddd">教材</th>
-        <th style="padding:6px 10px;text-align:center;border-bottom:1px solid #ddd">段落数</th>
-      </tr></thead>
-      <tbody>
-        <tr><td style="padding:6px 10px">Level 1</td><td style="padding:6px 10px">Christian the Lion（全文）</td><td style="padding:6px 10px;text-align:center">14</td></tr>
-        <tr style="background:#f9fafb"><td style="padding:6px 10px">Level 2</td><td style="padding:6px 10px">Christian the Lion（全文）</td><td style="padding:6px 10px;text-align:center">14</td></tr>
-        <tr><td style="padding:6px 10px">Level 3</td><td style="padding:6px 10px">Bye Bye Plastics</td><td style="padding:6px 10px;text-align:center">9</td></tr>
-        <tr style="background:#f9fafb"><td style="padding:6px 10px">Level 4</td><td style="padding:6px 10px">Twice Bombed, Twice Survived</td><td style="padding:6px 10px;text-align:center">12</td></tr>
-      </tbody>
-    </table>
-  </div>
-
-  <div class="card">
-    <span class="badge b-indigo">使い方の流れ</span>
-    <div class="step-row" style="margin-top:10px">
-      <div class="step-num indigo">1</div>
-      <div class="step-body"><strong>段落を選ぶ</strong><br>一覧からScene・段落番号を選択します。クリアした段落にはランク（S〜D）が表示されます。</div>
-    </div>
-    <div class="step-row">
-      <div class="step-num indigo">2</div>
-      <div class="step-body"><strong>英文をタイピングする</strong><br>「スタート」を押して開始。表示された英文を正確にタイピングします。HP（ハート）がなくなるとゲームオーバー。</div>
-    </div>
-    <div class="step-row">
-      <div class="step-num indigo">3</div>
-      <div class="step-body"><strong>結果を確認する</strong><br>WPM（語/分）・正確率・コンボ数・スコアとランク（S/A/B/C/D）が表示されます。記録はブラウザに自動保存。</div>
-    </div>
-  </div>
-
-  <div class="tip indigo">
-    💡 <strong>まず「正確に」、次に「速く」が上達のコツです。</strong><br>
-    スピードを上げようとして間違えるより、確実に打つ練習から始めましょう。
-  </div>
-
-  <!-- 岡山大 過去問 -->
-  <h2 id="exam">🎓 岡山大学 過去問アプリの使い方</h2>
-  <p>岡山大学の英語入試（大問1〜4）をブラウザで解くアプリです。本番の試験問題に挑戦してみよう。</p>
-
-  <div class="card">
-    <span class="badge b-blue">大問の構成</span>
-    <table style="margin-top:10px">
-      <tr><th>大問</th><th>内容</th><th>採点</th></tr>
-      <tr><td>大問 1</td><td>長文読解（Super-Agers）— T/F × 5 ／ 記述 × 2</td><td>T/F は自動 ／ 記述は SchoolAI</td></tr>
-      <tr><td>大問 2</td><td>長文読解（Procrastination）— 選択 × 2 ／ 計算 × 1 ／ 記述 × 2</td><td>選択・計算は自動 ／ 記述は SchoolAI</td></tr>
-      <tr><td>大問 3</td><td>和文英訳 × 3</td><td>NotebookLM で語彙・文法確認</td></tr>
-      <tr><td>大問 4</td><td>自由英作文（約10行）</td><td>SchoolAI でフィードバック</td></tr>
-    </table>
-  </div>
-
-  <div class="card">
-    <span class="badge b-blue">使い方の流れ</span>
-    <div class="step-row" style="margin-top:10px">
-      <div class="step-num">1</div>
-      <div class="step-body"><strong>大問を選ぶ</strong><br>ホーム画面のカードをクリックして大問のページに進みます。</div>
-    </div>
-    <div class="step-row">
-      <div class="step-num">2</div>
-      <div class="step-body"><strong>本文を読む</strong><br>青い点線の単語をクリックすると、その場で意味がポップアップ表示されます。</div>
-    </div>
-    <div class="step-row">
-      <div class="step-num">3</div>
-      <div class="step-body"><strong>問題を解く</strong><br>T/F・選択式は「答え合わせ」ボタンで即座に確認。記述はメモ欄に自分の答えを書こう。</div>
-    </div>
-    <div class="step-row">
-      <div class="step-num">4</div>
-      <div class="step-body"><strong>記述・英作文はAIに相談</strong><br>「SchoolAI でヒントを受ける」ボタンを押すと、AIとの対話画面が別タブで開きます。</div>
-    </div>
-    <div class="step-row">
-      <div class="step-num">5</div>
-      <div class="step-body"><strong>大問 3 の英訳は NotebookLM</strong><br>「NotebookLM を開く」ボタンから文法・語彙の参考資料を参照できます。</div>
-    </div>
-  </div>
-
-  <div class="tip">
-    💡 文字サイズは画面右上の <strong>小 ／ 中 ／ 大</strong> ボタンで変更できます。
-  </div>
+  <p class="rec-note">🔒 記録はこの端末のブラウザの中だけに残ります（先生には見えません。端末やブラウザを変えると引き継がれません）。</p>
 
   <!-- SchoolAI -->
   <h2 id="schoolai">🤖 SchoolAI の使い方</h2>
@@ -482,11 +484,11 @@ tr:nth-child(even) td { background: #f9fafb; }
     <span class="badge b-purple">基本的な使い方</span>
     <div class="step-row" style="margin-top:10px">
       <div class="step-num purple">1</div>
-      <div class="step-body"><strong>過去問アプリの「SchoolAI でヒントを受ける」ボタン</strong>を押す<br><span style="font-size:.88rem;color:#6b7280">または先生から共有されたURLを直接開く</span></div>
+      <div class="step-body"><strong>上の「ブックマークを作ろう」の SchoolAI のリンク</strong>を開く<br><span style="font-size:.88rem;color:#6b7280">または先生から共有されたURLを直接開く</span></div>
     </div>
     <div class="step-row">
       <div class="step-num purple">2</div>
-      <div class="step-body"><strong>どの設問か明記して話しかける</strong><br>例：「大問1 設問2について答えます：スーパーエイジャーに関係すると思っていた食事や睡眠に差がなかったこと」</div>
+      <div class="step-body"><strong>どの設問か明記して話しかける</strong><br>例：「進研模試 大問6 英作文です：（書いた英文）」</div>
     </div>
     <div class="step-row">
       <div class="step-num purple">3</div>
@@ -500,9 +502,6 @@ tr:nth-child(even) td { background: #f9fafb; }
 
   <div class="prompt-box">
     <strong>💬 話しかけ方の例：</strong><br>
-    「大問1 設問2について答えます：スーパーエイジャーに意外なことが見られなかった例として、食事や睡眠の量に差がなかったことが挙げられます。」<br><br>
-    「大問2 設問4について答えます：問題を解く責任が学生自身にあるということ。」<br><br>
-    「大問4 英作文です：（書いた英文をそのまま貼り付ける）」<br><br>
     「進研模試 大問6 英作文です：（書いた英文をそのまま貼り付ける）」
   </div>
 
@@ -512,13 +511,13 @@ tr:nth-child(even) td { background: #f9fafb; }
 
   <!-- NotebookLM -->
   <h2 id="notebooklm">📚 NotebookLM の使い方</h2>
-  <p>大問3（和文英訳）に取り組むとき、英訳に必要な語彙・文法・構文を参考資料をもとに教えてくれるAIです。</p>
+  <p>和文英訳に取り組むとき、英訳に必要な語彙・文法・構文を参考資料をもとに教えてくれるAIです。</p>
 
   <div class="card">
     <span class="badge b-teal">基本的な使い方</span>
     <div class="step-row" style="margin-top:10px">
       <div class="step-num teal">1</div>
-      <div class="step-body">過去問アプリ 大問3 の「<strong>NotebookLM を開く</strong>」ボタンを押す</div>
+      <div class="step-body">上の「ブックマークを作ろう」の <strong>NotebookLM</strong> のリンクを開く（Google へのログインが必要）</div>
     </div>
     <div class="step-row">
       <div class="step-num teal">2</div>
@@ -534,7 +533,7 @@ tr:nth-child(even) td { background: #f9fafb; }
     <strong>📋 コピーして使えるプロンプト：</strong><br><br>
     ・この英作文が書けるために必要な<strong>語彙</strong>を一覧にして教えて<br>
     ・この英作文が書けるために必要な<strong>文法事項や構文をソースつき</strong>で教えて<br><br>
-    <span style="font-size:.85rem;color:#6b7280">※ 英訳したい日本語文（①〜③のどれか）を添えるとより具体的な回答が得られます。</span>
+    <span style="font-size:.85rem;color:#6b7280">※ 英訳したい日本語文を添えるとより具体的な回答が得られます。</span>
   </div>
 
   <div class="tip teal">
@@ -552,22 +551,17 @@ tr:nth-child(even) td { background: #f9fafb; }
 
   <div class="card">
     <div class="faq-q">Q. WPMの記録が消えてしまった</div>
-    <div class="faq-a">WPM の記録はブラウザの閲覧データとして保存されます。「閲覧履歴の削除」を行うと消えることがあります。大切な記録はスクリーンショットで残しておきましょう。</div>
+    <div class="faq-a">記録（WPM・Word Ring・Falling Dictation など）は、その端末のブラウザの中に保存されます。「閲覧履歴の削除」をしたり、別の端末・ブラウザで開いたりすると見えません。先生には送られません。大切な記録はスクリーンショットで残しておきましょう。</div>
   </div>
 
   <div class="card">
-    <div class="faq-q">Q. 進研模試の「済み」バッジが付かない / 消えた</div>
-    <div class="faq-a">問題ページを開いた時点で自動的に記録されます。同じブラウザ・同じデバイスで開いている限り引き継がれますが、「履歴の削除」をするとリセットされます。</div>
+    <div class="faq-q">Q. 速読で「計測時間が短すぎます」と出た</div>
+    <div class="faq-a">押しまちがいで記録がおかしくならないように、とても速い計測（目安 600 WPM 以上）のときに出ます。本当に読み終わっていなければ「もう一度読む」、記録しないなら「記録しないで問題へ」を押そう。</div>
   </div>
 
   <div class="card">
     <div class="faq-q">Q. Speaking WPM のマイクが反応しない</div>
-    <div class="faq-a">① アドレスバー横のアイコンをクリックして「マイクを許可」してください。② 音声認識は Chrome / Edge でのみ動作します。Safari（iPad）では音声認識モードは使えません（クリックカウンターと手動入力は使えます）。</div>
-  </div>
-
-  <div class="card">
-    <div class="faq-q">Q. タイピング練習でキーボードが出ない（iPad）</div>
-    <div class="faq-a">入力欄をタップするとソフトキーボードが表示されます。外付けキーボードがあればより快適に練習できます。</div>
+    <div class="faq-a">① アドレスバー横のアイコンをクリックして「マイクを許可」し、ページを読み込み直してください。② 音声で自動計測は Chrome / Edge で使えます。使えないときは「自分の記録を入力」で記録できます（「計測する」も使えます）。</div>
   </div>
 
   <div class="card">
@@ -589,18 +583,20 @@ tr:nth-child(even) td { background: #f9fafb; }
   <h2>動作環境まとめ</h2>
   <table>
     <tr><th>ツール</th><th>Chrome / Edge</th><th>Safari (iPad)</th></tr>
-    <tr><td>速読アプリ（タイマー・問題・シャドーイング）</td><td>✅</td><td>✅</td></tr>
-    <tr><td>進研模試（問題・解答・進捗バッジ）</td><td>✅</td><td>✅</td></tr>
-    <tr><td>Speaking WPM（クリックカウンター・手動入力）</td><td>✅</td><td>✅</td></tr>
-    <tr><td>Speaking WPM（音声自動認識）</td><td>✅</td><td>❌ 非対応</td></tr>
-    <tr><td>タイピング練習 Level 1〜4</td><td>✅</td><td>✅（外付けキーボード推奨）</td></tr>
-    <tr><td>岡山大過去問（T/F・選択・辞書ポップアップ）</td><td>✅</td><td>✅</td></tr>
+    <tr><td>Word Ring</td><td>✅</td><td>確認中</td></tr>
+    <tr><td>Falling Dictation</td><td>✅（キーボード）</td><td>確認中（スマホ・タブレット対応を準備中）</td></tr>
+    <tr><td>速読タイマー</td><td>✅</td><td>確認中</td></tr>
+    <tr><td>速読アプリ（タイマー・問題・シャドーイング）</td><td>✅</td><td>確認中（読み上げ）</td></tr>
+    <tr><td>進研模試に向けた学習アプリ</td><td>✅</td><td>確認中（リスニングの読み上げ）</td></tr>
+    <tr><td>Speaking WPM（計測する・自分の記録を入力）</td><td>✅</td><td>✅</td></tr>
+    <tr><td>Speaking WPM（音声で自動計測）</td><td>✅</td><td>確認中</td></tr>
     <tr><td>SchoolAI</td><td>✅</td><td>✅</td></tr>
     <tr><td>NotebookLM</td><td>✅</td><td>✅ ※要Googleログイン</td></tr>
   </table>
+  <p style="font-size:.85rem;color:#6b7280">「確認中」：iPad で音が出るかなどを先生が確かめています。困ったら先生に教えてください。</p>
 
   <div class="footer">
-    <p>広島大学附属福山高等学校 英語科 ／ 英語学習ツールガイド v3.0（2026-06-16）</p>
+    <p>広島大学附属福山高等学校 英語科 ／ 英語学習ツールガイド v3.1（2026-12-06）</p>
   </div>
 
 </div>
