@@ -110,6 +110,7 @@
     <div id="wpm-result">
         <div><span class="wpm-number" id="wpm-number">—</span> <span class="wpm-unit">WPM</span></div>
         <div class="wpm-detail" id="wpm-detail"></div>
+        <div id="short-warn" style="display:none;margin-top:12px;background:#fffbeb;border:2px solid #f59e0b;border-radius:10px;padding:10px 12px;text-align:left"></div>
     </div>
 </div>
 
@@ -137,6 +138,9 @@
     let startTime = null;
     let elapsedSeconds = 0;
     let isRunning = false;
+    const WARN_WPM = 600, MAX_WPM = 1000; // 短すぎる計測の警告・記録しない上限（12/6・速読トレーニングと同じ値）
+    const okRec = r => r.wpm > 0 && r.wpm <= MAX_WPM;
+    let pending = null;
 
     function getWordCount() {
         const sel = document.getElementById('word-count-select').value;
@@ -201,7 +205,30 @@
         document.getElementById('stop-btn').style.display = 'none';
         document.getElementById('reset-btn').style.display = 'block';
 
+        const warn = document.getElementById('short-warn');
+        if (elapsedSeconds < 1 || wpm > WARN_WPM) {
+            pending = { wpm, words, secs: elapsedSeconds };
+            const canKeep = elapsedSeconds >= 1 && wpm <= MAX_WPM;
+            warn.innerHTML = `<p style="margin:0 0 6px;font-weight:900;color:#92400e">⚠ 計測時間が短すぎます（${elapsedSeconds} 秒）。本当に読み終わりましたか？</p>`
+                + `<p style="margin:0 0 8px;font-size:.85rem;color:#78350f">${canKeep ? '' : 'この速さは記録できません。'}今回の計測はまだ記録していません。</p>`
+                + `<button type="button" class="btn" style="width:auto;display:inline-block;margin:2px" onclick="discardPending()">記録しない</button>`
+                + (canKeep ? `<button type="button" class="btn" style="width:auto;display:inline-block;margin:2px" onclick="keepPending()">このまま記録する</button>` : '');
+            warn.style.display = 'block';
+            return;
+        }
+        warn.style.display = 'none';
         saveWPM(wpm, words, elapsedSeconds);
+        renderHistory();
+    }
+
+    function discardPending() {
+        pending = null;
+        document.getElementById('short-warn').innerHTML = '<p style="margin:0;color:#92400e;font-weight:700">※ 今回は記録しませんでした</p>';
+    }
+    function keepPending() {
+        if (pending) saveWPM(pending.wpm, pending.words, pending.secs);
+        pending = null;
+        document.getElementById('short-warn').style.display = 'none';
         renderHistory();
     }
 
@@ -213,6 +240,8 @@
         document.getElementById('timer-display').textContent = '0:00';
         document.getElementById('timer-display').classList.remove('running');
         document.getElementById('wpm-result').style.display = 'none';
+        document.getElementById('short-warn').style.display = 'none';
+        pending = null;
         document.getElementById('start-btn').style.display = 'block';
         document.getElementById('start-btn').disabled = !document.getElementById('word-count-select').value
             || document.getElementById('word-count-select').value === 'custom';
@@ -243,16 +272,17 @@
             el.innerHTML = '<div class="hist-empty">まだ記録がありません。<br>計測後に自動で保存されます。</div>';
             return;
         }
-        const maxWPM = Math.max(...hist.map(r => r.wpm));
-        const bestWPM = maxWPM;
+        const okh = hist.filter(okRec);
+        const maxWPM = okh.length ? Math.max(...okh.map(r => r.wpm)) : 1;
+        const bestWPM = okh.length ? maxWPM : null;
         let html = '';
         hist.forEach((r, i) => {
-            const pct = Math.round(r.wpm / maxWPM * 100);
+            const pct = Math.min(100, Math.round(r.wpm / maxWPM * 100));
             const bestBadge = (i === hist.findIndex(x => x.wpm === bestWPM)) ? '<span class="hist-best">Best</span>' : '';
             html += `<div class="hist-row">
                 <span class="hist-date">${r.date}</span>
                 <div class="hist-bar-wrap"><div class="hist-bar" style="width:${pct}%"></div></div>
-                <span class="hist-wpm">${r.wpm} WPM${bestBadge}</span>
+                <span class="hist-wpm">${r.wpm} WPM${bestBadge}${okRec(r) ? '' : ' <small style="color:#b45309">（記録外）</small>'}</span>
                 <span class="hist-words">${r.words}語</span>
             </div>`;
         });

@@ -310,7 +310,7 @@ button { font-family: inherit; }
   <div class="page-wrap">
     <div class="info-box info-blue">
       <svg class="icon" aria-hidden="true"><use href="#i-info"/></svg>
-      <span>Chrome / Edge でのみ動作します。HTTPS または localhost が必要です（GitHub Pages 公開後に確認）。</span>
+      <span>Chrome / Edge で使えます。はじめてのときはブラウザが「マイクの使用」をたずねるので「許可」を押してください。マイクが使えないときは「手動で入力」でも記録できます。</span>
     </div>
 
     <div class="timer-card">
@@ -327,6 +327,8 @@ button { font-family: inherit; }
         <div class="stat-label">WPM</div>
       </div>
     </div>
+
+    <div id="trans-error" class="info-box" role="alert" style="display:none;background:#FEF2F2;border-color:#EF4444;color:#7F1D1D;flex-direction:column;align-items:stretch;gap:8px"></div>
 
     <div class="transcript-box" id="transcript-box" aria-live="polite">（ここに文字起こしが表示されます）</div>
 
@@ -611,6 +613,21 @@ let recTimerInt  = null;
 let recFinal     = '';
 let recWordCount = 0;
 let transWPM     = 0;
+let recError     = '';
+const MIC_ERR_JA = {
+  'not-allowed': 'マイクの使用が許可されていません。アドレスバーの左のマーク（鍵やスライダーの形）を押し、「マイク」を「許可」にしてから、ページを読み込み直してください。',
+  'service-not-allowed': 'このブラウザでは音声認識が使えない設定になっています。Chrome か Edge で開き、マイクを「許可」にしてください。',
+  'audio-capture': 'マイクが見つかりません。マイクがつながっているか、ほかのアプリが使っていないか確かめてください。',
+  'network': '音声認識にはインターネット接続が必要です。接続を確かめてください。',
+};
+function showMicError(code, text) {
+  const box = document.getElementById('trans-error');
+  box.innerHTML = '<strong>マイクで計測できませんでした</strong><span>' + esc(text || MIC_ERR_JA[code] || ('音声認識が使えませんでした（' + code + '）。')) + '</span>'
+    + '<button type="button" class="save-btn" style="margin:0" onclick="goManual()">手動で入力して記録する</button>';
+  box.style.display = 'flex';
+}
+function hideMicError() { document.getElementById('trans-error').style.display = 'none'; }
+function goManual() { stopRecognition(); hideMicError(); showScreen('input'); }
 
 function toggleRecognition() {
   if (recRunning) { stopRecognition(); showTransResult(); }
@@ -619,8 +636,9 @@ function toggleRecognition() {
 
 function startRecognition() {
   const SR = window.SpeechRecognition || window.webkitSpeechRecognition;
-  if (!SR) { showToast('このブラウザは音声認識に対応していません（Chrome / Edge で）'); return; }
+  if (!SR) { showMicError('', 'このブラウザは音声認識に対応していません。Chrome か Edge で開いてください。'); return; }
 
+  recError = ''; hideMicError();
   recFinal = ''; recWordCount = 0; recRunning = true; recStartTime = Date.now();
 
   document.getElementById('transcript-box').textContent = '';
@@ -652,7 +670,12 @@ function startRecognition() {
   };
 
   recognition.onerror = (e) => {
-    if (e.error !== 'aborted') document.getElementById('trans-sub').textContent = 'エラー: ' + e.error;
+    if (e.error === 'aborted' || e.error === 'no-speech') return;  // 黙っているだけ・止めたときは続ける
+    recError = e.error;
+    stopRecognition();
+    document.getElementById('trans-sub').textContent = '計測できませんでした';
+    document.getElementById('trans-result').style.display = 'none';
+    showMicError(e.error);
   };
 
   recognition.onend = () => { if (recRunning) recognition.start(); };
@@ -681,6 +704,15 @@ function stopRecognition() {
 }
 
 function showTransResult() {
+  const words = recFinal.trim().split(/\s+/).filter(Boolean).length;
+  if (recError || words === 0) {  // 失敗した計測は結果にしない・保存させない
+    transWPM = 0;
+    document.getElementById('trans-result').style.display = 'none';
+    document.getElementById('trans-sub').textContent = '計測できませんでした';
+    if (recError) showMicError(recError);
+    else showMicError('', '英語が1語も聞き取れなかったので、記録できません。マイクに近づいて、もう一度マイクボタンを押してください。');
+    return;
+  }
   const elapsed = recStartTime ? (Date.now() - recStartTime) / 1000 : 1;
   const wc = recFinal.trim().split(/\s+/).filter(Boolean).length;
   transWPM = elapsed > 0 ? Math.round(wc / elapsed * 60) : 0;
@@ -691,6 +723,7 @@ function showTransResult() {
 }
 
 function saveFromTrans() {
+  if (!transWPM || transWPM < 1) { showToast('計測できなかったので保存できません'); return; }
   const topic = document.getElementById('t-topic').value.trim() || '（未入力）';
   const date  = document.getElementById('t-date').value || todayStr();
   saveRecord({ wpm: transWPM, topic, date, mode: 'auto' });

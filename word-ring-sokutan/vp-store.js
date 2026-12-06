@@ -20,7 +20,7 @@
   function record({ noteId, type, correct, retry, ms }) {
     const now = Date.now(), state = loadState(), lg = loadLedger();
     const card = { id: `${noteId}:${type}`, noteId, type };
-    C.answer(state, card, correct ? 3 : 1, now, ms || 0);
+    C.answer(state, card, correct ? 3 : 1, now, ms || 0, !!retry);
     const p = V.awardP(lg, card.id, now, { correct, retry });
     const v = V.computeV(state.cards, now, state.sorted, DECK);
     V.recordV(lg, now, v);

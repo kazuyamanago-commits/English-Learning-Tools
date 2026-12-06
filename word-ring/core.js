@@ -180,13 +180,13 @@
   }
 
   // 答えたことを state に記録する（state を書きかえる）
-  function answer(state, card, g, now, ms) {
+  function answer(state, card, g, now, ms, retry) {
     const today = dayKey(now);
     if (state.daily.day !== today) state.daily = { day: today, newCount: 0 };
     const prev = state.cards[card.id];
     if (!prev) state.daily.newCount += 1;
     state.cards[card.id] = review(prev, g, now, state.settings);
-    state.log.push({ t: now, c: card.id, g, ms: Math.round(ms || 0) });
+    state.log.push(retry ? { t: now, c: card.id, g, ms: Math.round(ms || 0), r: 1 } : { t: now, c: card.id, g, ms: Math.round(ms || 0) });  // r:1＝まちがえたあとのやり直し（12/6）
     return state.cards[card.id];
   }
 
@@ -400,6 +400,7 @@
     const todayLog = state.log.filter((l) => dayKey(l.t) === today);
     const total = state.log.length;
     const correct = state.log.filter((l) => l.g > 1).length;
+    const firstRight = state.log.filter((l) => l.g > 1 && !l.r).length;  // 最初の答えで正解（やり直しの正解は入れない）
     const days = new Set(state.log.map((l) => dayKey(l.t)));
     let streak = 0;
     let t = now;
@@ -409,6 +410,7 @@
       status,
       todayCount: todayLog.length,
       accuracy: total ? Math.round((correct / total) * 100) : null,
+      firstAccuracy: total ? Math.round((firstRight / total) * 100) : null,
       streak,
     };
   }

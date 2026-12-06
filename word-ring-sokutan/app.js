@@ -316,7 +316,7 @@
   function startSession(opts) {
     if ($('#end').open) $('#end').close();
     show('practice');
-    session = Object.assign({ seen: new Set(), done: 0, right: 0, combo: 0, best: 0, p: 0, again: opts }, opts);
+    session = Object.assign({ seen: new Set(), done: 0, right: 0, first: 0, combo: 0, best: 0, p: 0, again: opts }, opts);
     nextCard();
   }
   // reason: 'round'（20枚）／'empty'（出す問題がない）／'quit'（やめる）
@@ -328,7 +328,7 @@
     const again = s && s.again;
     show('home');
     if (s && s.done) {
-      let msg = `この回：${s.done} 問に答えました（正解 ${s.right}）・P +${s.p}`;
+      let msg = `この回：${s.done} 問に答えました（最初で正解 ${s.first}・やり直して正解 ${s.right - s.first}）・P +${s.p}`;
       if (s.mode === 'sort') msg += `・仕分けずみ ${s.sorted}語（ふだんの練習には出ません）`;
       $('#end-h').textContent = reason === 'empty' && s.mode === 'normal' ? '今日の分、おしまい！' : reason === 'empty' && s.mode === 'sort' ? '仕分け、ぜんぶ終わり！' : '今日はここまで';
       $('#end-msg').textContent = msg;
@@ -562,7 +562,7 @@
         if (sortRes === 'sorted') { session.sorted++; session.out.add(cur.card.noteId); }
       }
     } else {
-      cs = C.answer(state, cur.card, g, t, ms);
+      cs = C.answer(state, cur.card, g, t, ms, cur.stage > 0);
       if (cur.queue === 'quiz') {
         // カードで「覚えている」にした語が抜き打ちでまちがえたら、カード一覧でも「覚えていない」にもどす（11/30 先生）
         const wasSelf = !!(state.sorted && state.sorted[cur.card.noteId] && state.sorted[cur.card.noteId].self);
@@ -577,6 +577,7 @@
     if (session) {
       session.done++;
       session.p += gotP;
+      if (g > 1 && cur.stage === 0) session.first++;
       if (g > 1) { session.right++; session.combo = cur.stage === 0 ? session.combo + 1 : 0; } else session.combo = 0;
       session.best = Math.max(session.best, session.combo);
       updateTop();
@@ -718,18 +719,18 @@
     const days = Array.from({ length: 7 }, (_, k) => {
       const t = vp.t - (6 - k) * C.DAY, key = C.dayKey(t);
       const logs = state.log.filter((l) => C.dayKey(l.t) === key);
-      return { k, t, ok: logs.filter((l) => l.g > 1).length, ng: logs.filter((l) => l.g === 1).length };
+      return { k, t, ok: logs.filter((l) => l.g > 1 && !l.r).length, rt: logs.filter((l) => l.g > 1 && l.r).length, ng: logs.filter((l) => l.g === 1).length };
     });
-    const max = Math.max(10, ...days.map((d) => d.ok + d.ng));
+    const max = Math.max(10, ...days.map((d) => d.ok + d.rt + d.ng));
     $('#r-days7').replaceChildren(...days.map((d) => h('div', { class: 'col' + (d.k === 6 ? ' today' : '') },
-      h('span', { class: 'n' }, String(d.ok + d.ng || '')),
-      h('div', { class: 'bar7', style: `height:${(100 * (d.ok + d.ng)) / max}%`, title: `正解 ${d.ok}・まちがい ${d.ng}` },
-        h('i', { class: 'ok', style: `flex:${d.ok}` }), h('i', { class: 'ng', style: `flex:${d.ng}` })),
+      h('span', { class: 'n' }, String(d.ok + d.rt + d.ng || '')),
+      h('div', { class: 'bar7', style: `height:${(100 * (d.ok + d.rt + d.ng)) / max}%`, title: `最初で正解 ${d.ok}・やり直して正解 ${d.rt}・まちがい ${d.ng}` },
+        h('i', { class: 'ok', style: `flex:${d.ok}` }), h('i', { class: 'ng', style: `flex:${d.ng + d.rt}` })),
       h('span', {}, d.k === 6 ? '今日' : WD[(new Date(d.t).getDay() + 6) % 7]))));
     const tile = (n, label) => h('div', {}, h('b', {}, String(n)), label);
     $('#stats').replaceChildren(
       tile(s.todayCount, '今日答えた数'),
-      tile(s.accuracy == null ? '—' : s.accuracy + '%', '正答率（これまで）'),
+      tile(s.firstAccuracy == null ? '—' : s.firstAccuracy + '%', s.accuracy == null ? '正答率（最初の答え）' : `正答率（最初の答え）・やり直し後 ${s.accuracy}%`),
       tile(s.streak + '日', '続いた日数'));
   }
 
