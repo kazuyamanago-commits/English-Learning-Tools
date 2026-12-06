@@ -244,7 +244,8 @@
     const st = VPStore.loadState(), now = Date.now(), scope = P.get("scope") || "all";
     // えらんだレッスン（ホームの棚・?lessons=6,7）。なければ生徒が前にえらんだもの
     const ls = (P.get("lessons") || "").split(",").map(Number).filter(Boolean);
-    const inL = WR.noteIn(ls.length ? ls : WR.lessons());
+    const pick = ls.length ? ls : WR.lessons();
+    const inL = WR.noteIn(pick.length ? pick : WR.have);   // なにもえらんでいないときは全部から
     const base = (mode === "clause" ? DECK.notes.filter(n => n.clause) : words).filter(inL);
     let list = base;
     if (scope === "weak") list = base.filter(n => VocabCore.noteStatus(DECK, st, n.id) === "leech");

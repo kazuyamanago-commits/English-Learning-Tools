@@ -6,7 +6,8 @@ window.WR_CONFIG = {
   name: 'Word Ring',
   sub: '速単の単語',
   unit: 'Lesson',
-  units: [63, 64, 65, 66, 67, 68, 69, 70, 71],   // Stage 7（いま学習中）。データのないものは「準備中」
+  units: Array.from({ length: 71 }, (_, i) => i + 1),   // L1〜L71（2026-12-07 全1052語を公開）
+  startEmpty: true,   // 2026-12-07 先生：はじめて開いたときは、どのレッスンもえらばれていない状態
   keys: { state: 'wordring-sokutan-v1', ledger: 'wordring-sokutan-vp-v1', home: 'wordring-sokutan-home-v1' },
   legacy: {},
 };

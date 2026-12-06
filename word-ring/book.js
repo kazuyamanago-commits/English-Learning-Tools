@@ -22,9 +22,11 @@
   const firstPick = (cfg.defaultLessons || []).filter((l) => have.includes(l));
   function lessons(home) {
     const sel = ((home || loadHome()).lessons || []).filter((l) => have.includes(l));
-    return sel.length ? sel : (firstPick.length ? firstPick.slice() : have.slice());
+    if (sel.length) return sel;
+    if (cfg.startEmpty) return [];   // 2026-12-07 先生：速単版は、はじめは何もえらばない（生徒が自分でえらぶ）
+    return firstPick.length ? firstPick.slice() : have.slice();
   }
-  const label = (ls) => (ls.length === have.length && have.length > 1 ? `${cfg.unit} ${have.join('・')}`
+  const label = (ls) => (!ls.length ? 'レッスンをえらんでね' : ls.length === have.length && have.length > 1 ? `${cfg.unit} ${have.join('・')}`
     : `${cfg.unit} ${ls.join('・')}`);
   const noteIn = (ls) => { const s = new Set(ls); return (n) => s.has(n.lesson); };
 

@@ -133,7 +133,7 @@
       return h('button', { type: 'button', 'aria-pressed': String(sel.includes(u)), 'aria-label': `${W.cfg.unit} ${u}（思い出せる語 ${r}／${ns.length}）`, onclick: () => {
         const cur = selLessons();
         const next = cur.includes(u) ? cur.filter((x) => x !== u) : cur.concat(u).sort((a, b) => a - b);
-        if (!next.length) { $('#home-msg').textContent = 'レッスンは1つ以上えらんでね'; return; }
+        if (!next.length && !W.cfg.startEmpty) { $('#home-msg').textContent = 'レッスンは1つ以上えらんでね'; return; }
         prefs.lessons = next; savePrefs(); sfx('flip'); renderHome();
       } }, h('b', {}, `L${u}`), h('small', {}, `${r}/${ns.length}`), h('span', { class: 'mbar', 'aria-hidden': 'true' }, h('i', { style: `width:${(100 * r) / ns.length}%` })));
     }));
@@ -207,6 +207,7 @@
   }
   function go() {
     savePrefs();
+    if (!selLessons().length) { renderHome('まず ① で、レッスンをえらんでね'); return; }
     if (prefs.how === 'stadium') { location.href = `stadium.html?mode=${prefs.mode}&scope=${prefs.scope}&lessons=${selLessons().join(',')}`; return; }
     if (prefs.how === 'flip') { startFlip(); return; }
     if (prefs.how === 'sort') {
