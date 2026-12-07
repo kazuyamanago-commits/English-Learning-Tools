@@ -529,7 +529,7 @@ var DECK = {
    "wrong": [
     "農業",
     "習慣",
-    "歴史"
+    "宗教"
    ],
    "wrongTypes": [
     {
@@ -969,6 +969,254 @@ var DECK = {
     {
      "type": "形",
      "note": "teach"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S1-11",
+   "lesson": 1,
+   "scene": "L1",
+   "word": "unite",
+   "kind": "word",
+   "pos": "動",
+   "meaning": "一つになる・団結する",
+   "phrases": "",
+   "example": [
+    [
+     "Different tea farmers ",
+     false
+    ],
+    [
+     "united",
+     true
+    ],
+    [
+     " to protect old trees.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "異なる茶農家が古い木を守るために",
+     false
+    ],
+    [
+     "団結した",
+     true
+    ],
+    [
+     "。",
+     false
+    ]
+   ],
+   "answers": [
+    "united"
+   ],
+   "clause": "Different tea farmers united to protect old trees",
+   "choice": "一つになる",
+   "wrong": [
+    "分ける",
+    "数える",
+    "収穫する"
+   ],
+   "wrongTypes": [
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "形",
+     "note": "count"
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S1-12",
+   "lesson": 1,
+   "scene": "L1",
+   "word": "characteristic",
+   "kind": "word",
+   "pos": "名",
+   "meaning": "特徴・特性",
+   "phrases": "",
+   "example": [
+    [
+     "A sweet smell is a ",
+     false
+    ],
+    [
+     "characteristic",
+     true
+    ],
+    [
+     " of this tea.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "甘い香りはこのお茶の",
+     false
+    ],
+    [
+     "特徴",
+     true
+    ],
+    [
+     "だ。",
+     false
+    ]
+   ],
+   "answers": [
+    "characteristic"
+   ],
+   "clause": "A sweet smell is a characteristic of this tea",
+   "choice": "特徴",
+   "wrong": [
+    "産地",
+    "文字",
+    "値段"
+   ],
+   "wrongTypes": [
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "形",
+     "note": "character"
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S1-13",
+   "lesson": 1,
+   "scene": "L1",
+   "word": "edible",
+   "kind": "word",
+   "pos": "形",
+   "meaning": "食べられる・食用の",
+   "phrases": "",
+   "example": [
+    [
+     "These tea leaves are ",
+     false
+    ],
+    [
+     "edible",
+     true
+    ],
+    [
+     " after cooking.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "これらの茶葉は調理すれば",
+     false
+    ],
+    [
+     "食べられる",
+     true
+    ],
+    [
+     "。",
+     false
+    ]
+   ],
+   "answers": [
+    "edible"
+   ],
+   "clause": "These tea leaves are edible after cooking",
+   "choice": "食べられる",
+   "wrong": [
+    "柔らかい",
+    "編集可能な",
+    "酸っぱい"
+   ],
+   "wrongTypes": [
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "形",
+     "note": "editable"
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S1-14",
+   "lesson": 1,
+   "scene": "L1",
+   "word": "account",
+   "kind": "word",
+   "pos": "名",
+   "meaning": "説明・報告；口座",
+   "phrases": "",
+   "example": [
+    [
+     "Her ",
+     false
+    ],
+    [
+     "account",
+     true
+    ],
+    [
+     " explains why the tea tastes sweet.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "彼女の",
+     false
+    ],
+    [
+     "説明",
+     true
+    ],
+    [
+     "で、そのお茶が甘い理由が分かる。",
+     false
+    ]
+   ],
+   "answers": [
+    "account"
+   ],
+   "clause": "Her account explains why the tea tastes sweet",
+   "choice": "説明",
+   "wrong": [
+    "量",
+    "背景",
+    "価格"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "amount"
     },
     {
      "type": "文脈",
@@ -1461,6 +1709,250 @@ var DECK = {
     {
      "type": "形",
      "note": "guide"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S2-09",
+   "lesson": 2,
+   "scene": "L2",
+   "word": "generate",
+   "kind": "word",
+   "pos": "動",
+   "meaning": "生み出す・発生させる",
+   "phrases": "",
+   "example": [
+    [
+     "The young wolves ",
+     false
+    ],
+    [
+     "generate",
+     true
+    ],
+    [
+     " heat by staying close.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "子オオカミは寄り添って熱を",
+     false
+    ],
+    [
+     "生み出す",
+     true
+    ],
+    [
+     "。",
+     false
+    ]
+   ],
+   "answers": [
+    "generate"
+   ],
+   "clause": "The young wolves generate heat by staying close",
+   "choice": "生み出す",
+   "wrong": [
+    "一般化する",
+    "支える",
+    "運ぶ"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "generalize"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S2-10",
+   "lesson": 2,
+   "scene": "L2",
+   "word": "meantime",
+   "kind": "word",
+   "pos": "名",
+   "meaning": "その間・合間",
+   "phrases": "",
+   "example": [
+    [
+     "In the ",
+     false
+    ],
+    [
+     "meantime",
+     true
+    ],
+    [
+     ", the young wolves stayed in the den.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "その間",
+     true
+    ],
+    [
+     "、子オオカミは巣穴にいた。",
+     false
+    ]
+   ],
+   "answers": [
+    "meantime"
+   ],
+   "clause": "In the meantime, the young wolves stayed in the den",
+   "choice": "その間",
+   "wrong": [
+    "食事の時間",
+    "夜明け",
+    "真夜中"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "mealtime"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S2-11",
+   "lesson": 2,
+   "scene": "L2",
+   "word": "secure",
+   "kind": "word",
+   "pos": "形",
+   "meaning": "安全な；確かな",
+   "phrases": "",
+   "example": [
+    [
+     "The den is a ",
+     false
+    ],
+    [
+     "secure",
+     true
+    ],
+    [
+     " place for young wolves.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "巣穴は子オオカミにとって",
+     false
+    ],
+    [
+     "安全な",
+     true
+    ],
+    [
+     "場所だ。",
+     false
+    ]
+   ],
+   "answers": [
+    "secure"
+   ],
+   "clause": "The den is a secure place for young wolves",
+   "choice": "安全な",
+   "wrong": [
+    "秘密の",
+    "暗い",
+    "狭い"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "secret"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S2-12",
+   "lesson": 2,
+   "scene": "L2",
+   "word": "offend",
+   "kind": "word",
+   "pos": "動",
+   "meaning": "怒らせる・気分を害する",
+   "phrases": "",
+   "example": [
+    [
+     "A young wolf may ",
+     false
+    ],
+    [
+     "offend",
+     true
+    ],
+    [
+     " its mother by biting.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "子オオカミはかむことで母を",
+     false
+    ],
+    [
+     "怒らせる",
+     true
+    ],
+    [
+     "かもしれない。",
+     false
+    ]
+   ],
+   "answers": [
+    "offend"
+   ],
+   "clause": "A young wolf may offend its mother by biting",
+   "choice": "怒らせる",
+   "wrong": [
+    "申し出る",
+    "起こす",
+    "近づく"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "offer"
     },
     {
      "type": "文脈",
@@ -2419,12 +2911,806 @@ var DECK = {
    "wrong": [
     "植物",
     "少しだけ",
-    "不足"
+    "半分"
    ],
    "wrongTypes": [
     {
      "type": "形",
      "note": "plant"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S3-17",
+   "lesson": 3,
+   "scene": "L3",
+   "word": "healthcare",
+   "kind": "word",
+   "pos": "名",
+   "meaning": "医療・健康管理",
+   "phrases": "",
+   "example": [
+    [
+     "Good ",
+     false
+    ],
+    [
+     "healthcare",
+     true
+    ],
+    [
+     " helps people use vitamins safely.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "よい",
+     false
+    ],
+    [
+     "医療",
+     true
+    ],
+    [
+     "は人々がビタミンを安全に使う助けになる。",
+     false
+    ]
+   ],
+   "answers": [
+    "healthcare"
+   ],
+   "clause": "Good healthcare helps people use vitamins safely",
+   "choice": "医療",
+   "wrong": [
+    "病院",
+    "福祉",
+    "食事"
+   ],
+   "wrongTypes": [
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "形",
+     "note": "welfare"
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S3-18",
+   "lesson": 3,
+   "scene": "L3",
+   "word": "harvest",
+   "kind": "word",
+   "pos": "動",
+   "meaning": "収穫する・刈り取る",
+   "phrases": "",
+   "example": [
+    [
+     "Farmers ",
+     false
+    ],
+    [
+     "harvest",
+     true
+    ],
+    [
+     " oranges rich in vitamin C.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "農家の人々はビタミンCの豊富なオレンジを",
+     false
+    ],
+    [
+     "収穫する",
+     true
+    ],
+    [
+     "。",
+     false
+    ]
+   ],
+   "answers": [
+    "harvest"
+   ],
+   "clause": "Farmers harvest oranges rich in vitamin C",
+   "choice": "収穫する",
+   "wrong": [
+    "利用する",
+    "植える",
+    "売る"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "harness"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S3-19",
+   "lesson": 3,
+   "scene": "L3",
+   "word": "none",
+   "kind": "word",
+   "pos": "代",
+   "meaning": "どれも〜ない・一人も〜ない",
+   "phrases": "",
+   "example": [
+    [
+     "None",
+     true
+    ],
+    [
+     " of the fruits were left for breakfast.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "朝食に残った果物は",
+     false
+    ],
+    [
+     "一つもなかった",
+     true
+    ],
+    [
+     "。",
+     false
+    ]
+   ],
+   "answers": [
+    "None"
+   ],
+   "clause": "None of the fruits were left for breakfast",
+   "choice": "一つもない",
+   "wrong": [
+    "九つ",
+    "すべて",
+    "いくつか"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "nine"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S3-20",
+   "lesson": 3,
+   "scene": "L3",
+   "word": "nor",
+   "kind": "word",
+   "pos": "接",
+   "meaning": "〜も〜ない",
+   "phrases": "",
+   "example": [
+    [
+     "The body cannot make vitamin C, ",
+     false
+    ],
+    [
+     "nor",
+     true
+    ],
+    [
+     " can it store much.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "体はビタミンCを作れず、多く蓄えること",
+     false
+    ],
+    [
+     "もできない",
+     true
+    ],
+    [
+     "。",
+     false
+    ]
+   ],
+   "answers": [
+    "nor"
+   ],
+   "clause": "nor can it store much",
+   "choice": "〜も〜ない",
+   "wrong": [
+    "〜かまたは",
+    "〜だから",
+    "〜しかし"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "or"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S3-21",
+   "lesson": 3,
+   "scene": "L3",
+   "word": "elsewhere",
+   "kind": "word",
+   "pos": "副",
+   "meaning": "ほかの場所で・よそへ",
+   "phrases": "",
+   "example": [
+    [
+     "Animals find vitamin C ",
+     false
+    ],
+    [
+     "elsewhere",
+     true
+    ],
+    [
+     ", not in their bodies.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "動物は体内ではなく、",
+     false
+    ],
+    [
+     "ほかの場所で",
+     true
+    ],
+    [
+     "ビタミンCを見つける。",
+     false
+    ]
+   ],
+   "answers": [
+    "elsewhere"
+   ],
+   "clause": "Animals find vitamin C elsewhere",
+   "choice": "ほかの場所で",
+   "wrong": [
+    "さもなければ",
+    "ここで",
+    "遠くで"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "otherwise"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S3-22",
+   "lesson": 3,
+   "scene": "L3",
+   "word": "struggle",
+   "kind": "word",
+   "pos": "動",
+   "meaning": "苦労する・もがく",
+   "phrases": "",
+   "example": [
+    [
+     "Sailors ",
+     false
+    ],
+    [
+     "struggled",
+     true
+    ],
+    [
+     " without fresh fruit for months.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "船乗りたちは何か月も新鮮な果物なしで",
+     false
+    ],
+    [
+     "苦労した",
+     true
+    ],
+    [
+     "。",
+     false
+    ]
+   ],
+   "answers": [
+    "struggled"
+   ],
+   "clause": "Sailors struggled without fresh fruit for months",
+   "choice": "苦労する",
+   "wrong": [
+    "くすくす笑う",
+    "眠り続ける",
+    "遊び回る"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "giggle"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S3-23",
+   "lesson": 3,
+   "scene": "L3",
+   "word": "victim",
+   "kind": "word",
+   "pos": "名",
+   "meaning": "被害者・犠牲者",
+   "phrases": "",
+   "example": [
+    [
+     "Many sailors became ",
+     false
+    ],
+    [
+     "victims",
+     true
+    ],
+    [
+     " of the disease.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "多くの船乗りがその病気の",
+     false
+    ],
+    [
+     "被害者",
+     true
+    ],
+    [
+     "になった。",
+     false
+    ]
+   ],
+   "answers": [
+    "victims"
+   ],
+   "clause": "Many sailors became victims of the disease",
+   "choice": "被害者",
+   "wrong": [
+    "勝利",
+    "生存者",
+    "医師"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "victory"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S3-24",
+   "lesson": 3,
+   "scene": "L3",
+   "word": "toll",
+   "kind": "word",
+   "pos": "名",
+   "meaning": "被害・犠牲；通行料",
+   "phrases": "",
+   "example": [
+    [
+     "The disease took a heavy ",
+     false
+    ],
+    [
+     "toll",
+     true
+    ],
+    [
+     " on sailors.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "その病気は船乗りたちに大きな",
+     false
+    ],
+    [
+     "被害",
+     true
+    ],
+    [
+     "を与えた。",
+     false
+    ]
+   ],
+   "answers": [
+    "toll"
+   ],
+   "clause": "The disease took a heavy toll on sailors",
+   "choice": "被害",
+   "wrong": [
+    "道具",
+    "重さ",
+    "怒り"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "tool"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S3-25",
+   "lesson": 3,
+   "scene": "L3",
+   "word": "sacrifice",
+   "kind": "word",
+   "pos": "名",
+   "meaning": "犠牲；いけにえ",
+   "phrases": "",
+   "example": [
+    [
+     "Their ",
+     false
+    ],
+    [
+     "sacrifice",
+     true
+    ],
+    [
+     " helped doctors learn about food.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "彼らの",
+     false
+    ],
+    [
+     "犠牲",
+     true
+    ],
+    [
+     "は医師が食べ物について学ぶ助けになった。",
+     false
+    ]
+   ],
+   "answers": [
+    "sacrifice"
+   ],
+   "clause": "Their sacrifice helped doctors learn about food",
+   "choice": "犠牲",
+   "wrong": [
+    "奉仕",
+    "努力",
+    "実験"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "service"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S3-26",
+   "lesson": 3,
+   "scene": "L3",
+   "word": "shortage",
+   "kind": "word",
+   "pos": "名",
+   "meaning": "不足・欠乏",
+   "phrases": "",
+   "example": [
+    [
+     "A ",
+     false
+    ],
+    [
+     "shortage",
+     true
+    ],
+    [
+     " of fruit made sailors ill.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "果物の",
+     false
+    ],
+    [
+     "不足",
+     true
+    ],
+    [
+     "で船乗りたちは病気になった。",
+     false
+    ]
+   ],
+   "answers": [
+    "shortage"
+   ],
+   "clause": "A shortage of fruit made sailors ill",
+   "choice": "不足",
+   "wrong": [
+    "短さ",
+    "価格",
+    "余り"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "shortness"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S3-27",
+   "lesson": 3,
+   "scene": "L3",
+   "word": "scarce",
+   "kind": "word",
+   "pos": "形",
+   "meaning": "乏しい・不足している",
+   "phrases": "",
+   "example": [
+    [
+     "Fresh food was ",
+     false
+    ],
+    [
+     "scarce",
+     true
+    ],
+    [
+     " on long sea trips.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "長い船旅では新鮮な食べ物が",
+     false
+    ],
+    [
+     "乏しかった",
+     true
+    ],
+    [
+     "。",
+     false
+    ]
+   ],
+   "answers": [
+    "scarce"
+   ],
+   "clause": "Fresh food was scarce on long sea trips",
+   "choice": "乏しい",
+   "wrong": [
+    "怖い",
+    "高価な",
+    "豊富な"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "scary"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S3-28",
+   "lesson": 3,
+   "scene": "L3",
+   "word": "curious",
+   "kind": "word",
+   "pos": "形",
+   "meaning": "好奇心の強い・知りたがる",
+   "phrases": "",
+   "example": [
+    [
+     "Curious",
+     true
+    ],
+    [
+     " doctors studied why sailors bled.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "好奇心の強い",
+     true
+    ],
+    [
+     "医師たちは船乗りが出血する理由を調べた。",
+     false
+    ]
+   ],
+   "answers": [
+    "Curious"
+   ],
+   "clause": "Curious doctors studied why sailors bled",
+   "choice": "好奇心の強い",
+   "wrong": [
+    "真剣な",
+    "有名な",
+    "無関心な"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "serious"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S3-29",
+   "lesson": 3,
+   "scene": "L3",
+   "word": "primate",
+   "kind": "word",
+   "pos": "名",
+   "meaning": "霊長類・サル目",
+   "phrases": "",
+   "example": [
+    [
+     "Humans and apes are both ",
+     false
+    ],
+    [
+     "primates",
+     true
+    ],
+    [
+     ".",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "人間も類人猿もどちらも",
+     false
+    ],
+    [
+     "霊長類",
+     true
+    ],
+    [
+     "だ。",
+     false
+    ]
+   ],
+   "answers": [
+    "primates"
+   ],
+   "clause": "Humans and apes are both primates",
+   "choice": "霊長類",
+   "wrong": [
+    "私立の",
+    "魚類",
+    "爬虫類"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "private"
     },
     {
      "type": "文脈",
@@ -2596,7 +3882,7 @@ var DECK = {
    "choice": "便利な",
    "wrong": [
     "自信のある",
-    "高価な",
+    "古い",
     "不要な"
    ],
    "wrongTypes": [
@@ -3141,6 +4427,184 @@ var DECK = {
     {
      "type": "形",
      "note": "service"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S4-13",
+   "lesson": 4,
+   "scene": "L4",
+   "word": "helpful",
+   "kind": "word",
+   "pos": "形",
+   "meaning": "役立つ・助けになる",
+   "phrases": "",
+   "example": [
+    [
+     "Buttons were ",
+     false
+    ],
+    [
+     "helpful",
+     true
+    ],
+    [
+     " when clothes were heavy.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "服が重かったころ、ボタンは",
+     false
+    ],
+    [
+     "役立った",
+     true
+    ],
+    [
+     "。",
+     false
+    ]
+   ],
+   "answers": [
+    "helpful"
+   ],
+   "clause": "Buttons were helpful when clothes were heavy",
+   "choice": "役立つ",
+   "wrong": [
+    "楽観的な",
+    "大きな",
+    "不便な"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "hopeful"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S4-14",
+   "lesson": 4,
+   "scene": "L4",
+   "word": "previous",
+   "kind": "word",
+   "pos": "形",
+   "meaning": "前の・以前の",
+   "phrases": "",
+   "example": [
+    [
+     "The ",
+     false
+    ],
+    [
+     "previous",
+     true
+    ],
+    [
+     " owner wore this coat daily.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "前の",
+     true
+    ],
+    [
+     "持ち主はこのコートを毎日着ていた。",
+     false
+    ]
+   ],
+   "answers": [
+    "previous"
+   ],
+   "clause": "The previous owner wore this coat daily",
+   "choice": "前の",
+   "wrong": [
+    "貴重な",
+    "新しい",
+    "次の"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "precious"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S4-15",
+   "lesson": 4,
+   "scene": "L4",
+   "word": "slave",
+   "kind": "word",
+   "pos": "名",
+   "meaning": "奴隷",
+   "phrases": "",
+   "example": [
+    [
+     "A ",
+     false
+    ],
+    [
+     "slave",
+     true
+    ],
+    [
+     " made clothes without pay.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "奴隷",
+     true
+    ],
+    [
+     "は賃金なしで服を作った。",
+     false
+    ]
+   ],
+   "answers": [
+    "slave"
+   ],
+   "clause": "A slave made clothes without pay",
+   "choice": "奴隷",
+   "wrong": [
+    "波",
+    "商人",
+    "王"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "wave"
     },
     {
      "type": "文脈",
@@ -3943,6 +5407,436 @@ var DECK = {
    ]
   },
   {
+   "id": "S5-14",
+   "lesson": 5,
+   "scene": "L5",
+   "word": "define",
+   "kind": "word",
+   "pos": "動",
+   "meaning": "定義する・意味を定める",
+   "phrases": "",
+   "example": [
+    [
+     "Doctors ",
+     false
+    ],
+    [
+     "define",
+     true
+    ],
+    [
+     " a drug by its effects.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "医師は薬をその作用によって",
+     false
+    ],
+    [
+     "定義する",
+     true
+    ],
+    [
+     "。",
+     false
+    ]
+   ],
+   "answers": [
+    "define"
+   ],
+   "clause": "Doctors define a drug by its effects",
+   "choice": "定義する",
+   "wrong": [
+    "精製する",
+    "選ぶ",
+    "作る"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "refine"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S5-15",
+   "lesson": 5,
+   "scene": "L5",
+   "word": "formula",
+   "kind": "word",
+   "pos": "名",
+   "meaning": "式；製法",
+   "phrases": "",
+   "example": [
+    [
+     "This ",
+     false
+    ],
+    [
+     "formula",
+     true
+    ],
+    [
+     " shows the drug's chemical parts.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "この",
+     false
+    ],
+    [
+     "式",
+     true
+    ],
+    [
+     "は薬の化学的な成分を示す。",
+     false
+    ]
+   ],
+   "answers": [
+    "formula"
+   ],
+   "clause": "This formula shows the drug's chemical parts",
+   "choice": "式",
+   "wrong": [
+    "形式",
+    "材料",
+    "名前"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "form"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S5-16",
+   "lesson": 5,
+   "scene": "L5",
+   "word": "divide",
+   "kind": "word",
+   "pos": "動",
+   "meaning": "分ける・分割する",
+   "phrases": "",
+   "example": [
+    [
+     "Scientists ",
+     false
+    ],
+    [
+     "divide",
+     true
+    ],
+    [
+     " drugs into several groups.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "科学者は薬をいくつかのグループに",
+     false
+    ],
+    [
+     "分ける",
+     true
+    ],
+    [
+     "。",
+     false
+    ]
+   ],
+   "answers": [
+    "divide"
+   ],
+   "clause": "Scientists divide drugs into several groups",
+   "choice": "分ける",
+   "wrong": [
+    "与える",
+    "数える",
+    "合わせる"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "provide"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S5-17",
+   "lesson": 5,
+   "scene": "L5",
+   "word": "split",
+   "kind": "word",
+   "pos": "動",
+   "meaning": "割る・分ける",
+   "phrases": "",
+   "example": [
+    [
+     "They ",
+     false
+    ],
+    [
+     "split",
+     true
+    ],
+    [
+     " the tablet into two pieces.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "彼らは錠剤を二つに",
+     false
+    ],
+    [
+     "割った",
+     true
+    ],
+    [
+     "。",
+     false
+    ]
+   ],
+   "answers": [
+    "split"
+   ],
+   "clause": "They split the tablet into two pieces",
+   "choice": "割る",
+   "wrong": [
+    "こぼす",
+    "戻す",
+    "測る"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "spill"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S5-18",
+   "lesson": 5,
+   "scene": "L5",
+   "word": "alone",
+   "kind": "word",
+   "pos": "副",
+   "meaning": "一人で・単独で",
+   "phrases": "",
+   "example": [
+    [
+     "He stayed home ",
+     false
+    ],
+    [
+     "alone",
+     true
+    ],
+    [
+     " after taking medicine.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "彼は薬を飲んだ後、家に",
+     false
+    ],
+    [
+     "一人で",
+     true
+    ],
+    [
+     "いた。",
+     false
+    ]
+   ],
+   "answers": [
+    "alone"
+   ],
+   "clause": "He stayed home alone after taking medicine",
+   "choice": "一人で",
+   "wrong": [
+    "沿って",
+    "一緒に",
+    "いつも"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "along"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S5-19",
+   "lesson": 5,
+   "scene": "L5",
+   "word": "addict",
+   "kind": "word",
+   "pos": "名",
+   "meaning": "依存者・中毒者",
+   "phrases": "",
+   "example": [
+    [
+     "An ",
+     false
+    ],
+    [
+     "addict",
+     true
+    ],
+    [
+     " may need medical help.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "依存者",
+     true
+    ],
+    [
+     "は医療の助けを必要とすることがある。",
+     false
+    ]
+   ],
+   "answers": [
+    "addict"
+   ],
+   "clause": "An addict may need medical help",
+   "choice": "依存者",
+   "wrong": [
+    "追加",
+    "薬剤師",
+    "医師"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "addition"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S5-20",
+   "lesson": 5,
+   "scene": "L5",
+   "word": "independent",
+   "kind": "word",
+   "pos": "形",
+   "meaning": "独立した・自立した",
+   "phrases": "",
+   "example": [
+    [
+     "The study was ",
+     false
+    ],
+    [
+     "independent",
+     true
+    ],
+    [
+     " of drug companies.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "その研究は製薬会社から",
+     false
+    ],
+    [
+     "独立していた",
+     true
+    ],
+    [
+     "。",
+     false
+    ]
+   ],
+   "answers": [
+    "independent"
+   ],
+   "clause": "The study was independent of drug companies",
+   "choice": "独立した",
+   "wrong": [
+    "私的な",
+    "不便な",
+    "公的な"
+   ],
+   "wrongTypes": [
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "形",
+     "note": "inconvenient"
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
    "id": "S6-01",
    "lesson": 6,
    "scene": "L6",
@@ -4230,7 +6124,7 @@ var DECK = {
    "choice": "取り囲む",
    "wrong": [
     "驚かす",
-    "引っぱる",
+    "運ぶ",
     "隠す"
    ],
    "wrongTypes": [
@@ -4683,6 +6577,254 @@ var DECK = {
    ]
   },
   {
+   "id": "S6-13",
+   "lesson": 6,
+   "scene": "L6",
+   "word": "efficient",
+   "kind": "word",
+   "pos": "形",
+   "meaning": "効率的な・能率のよい",
+   "phrases": "",
+   "example": [
+    [
+     "A smile is ",
+     false
+    ],
+    [
+     "efficient",
+     true
+    ],
+    [
+     " because it needs no words.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "ほほえみは言葉がいらないので",
+     false
+    ],
+    [
+     "効率的",
+     true
+    ],
+    [
+     "だ。",
+     false
+    ]
+   ],
+   "answers": [
+    "efficient"
+   ],
+   "clause": "A smile is efficient because it needs no words",
+   "choice": "効率的な",
+   "wrong": [
+    "十分な",
+    "明るい",
+    "静かな"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "sufficient"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S6-14",
+   "lesson": 6,
+   "scene": "L6",
+   "word": "demand",
+   "kind": "word",
+   "pos": "動",
+   "meaning": "要求する・求める",
+   "phrases": "",
+   "example": [
+    [
+     "Some jobs ",
+     false
+    ],
+    [
+     "demand",
+     true
+    ],
+    [
+     " a constant smile.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "一部の仕事は絶え間ないほほえみを",
+     false
+    ],
+    [
+     "要求する",
+     true
+    ],
+    [
+     "。",
+     false
+    ]
+   ],
+   "answers": [
+    "demand"
+   ],
+   "clause": "Some jobs demand a constant smile",
+   "choice": "要求する",
+   "wrong": [
+    "指揮する",
+    "示す",
+    "禁じる"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "command"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S6-15",
+   "lesson": 6,
+   "scene": "L6",
+   "word": "supply",
+   "kind": "word",
+   "pos": "動",
+   "meaning": "供給する・与える",
+   "phrases": "",
+   "example": [
+    [
+     "Muscles ",
+     false
+    ],
+    [
+     "supply",
+     true
+    ],
+    [
+     " power for a smile.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "筋肉はほほえみに力を",
+     false
+    ],
+    [
+     "供給する",
+     true
+    ],
+    [
+     "。",
+     false
+    ]
+   ],
+   "answers": [
+    "supply"
+   ],
+   "clause": "Muscles supply power for a smile",
+   "choice": "供給する",
+   "wrong": [
+    "簡単にする",
+    "使う",
+    "止める"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "simplify"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S6-16",
+   "lesson": 6,
+   "scene": "L6",
+   "word": "fault",
+   "kind": "word",
+   "pos": "名",
+   "meaning": "落ち度・欠点",
+   "phrases": "",
+   "example": [
+    [
+     "A forced smile is not a personal ",
+     false
+    ],
+    [
+     "fault",
+     true
+    ],
+    [
+     ".",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "作り笑いは個人の",
+     false
+    ],
+    [
+     "落ち度",
+     true
+    ],
+    [
+     "ではない。",
+     false
+    ]
+   ],
+   "answers": [
+    "fault"
+   ],
+   "clause": "A forced smile is not a personal fault",
+   "choice": "落ち度",
+   "wrong": [
+    "金庫",
+    "理由",
+    "長所"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "vault"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
    "id": "S7-01",
    "lesson": 7,
    "scene": "L7",
@@ -4722,7 +6864,7 @@ var DECK = {
    "choice": "遺伝子",
    "wrong": [
     "場面",
-    "細胞",
+    "血管",
     "血液"
    ],
    "wrongTypes": [
@@ -4785,7 +6927,7 @@ var DECK = {
    "wrong": [
     "古典的な",
     "新しい",
-    "特別な"
+    "高度な"
    ],
    "wrongTypes": [
     {
@@ -5667,6 +7809,552 @@ var DECK = {
    ]
   },
   {
+   "id": "S7-17",
+   "lesson": 7,
+   "scene": "L7",
+   "word": "premise",
+   "kind": "word",
+   "pos": "名",
+   "meaning": "前提・仮定",
+   "phrases": "",
+   "example": [
+    [
+     "The study begins with a simple ",
+     false
+    ],
+    [
+     "premise",
+     true
+    ],
+    [
+     ".",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "その研究は単純な",
+     false
+    ],
+    [
+     "前提",
+     true
+    ],
+    [
+     "から始まる。",
+     false
+    ]
+   ],
+   "answers": [
+    "premise"
+   ],
+   "clause": "The study begins with a simple premise",
+   "choice": "前提",
+   "wrong": [
+    "約束",
+    "理由",
+    "例"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "promise"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S7-18",
+   "lesson": 7,
+   "scene": "L7",
+   "word": "dislike",
+   "kind": "word",
+   "pos": "動",
+   "meaning": "嫌う・好まない",
+   "phrases": "",
+   "example": [
+    [
+     "Some animals ",
+     false
+    ],
+    [
+     "dislike",
+     true
+    ],
+    [
+     " loud sounds.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "一部の動物は大きな音を",
+     false
+    ],
+    [
+     "嫌う",
+     true
+    ],
+    [
+     "。",
+     false
+    ]
+   ],
+   "answers": [
+    "dislike"
+   ],
+   "clause": "Some animals dislike loud sounds",
+   "choice": "嫌う",
+   "wrong": [
+    "移す",
+    "恐れる",
+    "探す"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "displace"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S7-19",
+   "lesson": 7,
+   "scene": "L7",
+   "word": "research",
+   "kind": "word",
+   "pos": "名",
+   "meaning": "研究・調査",
+   "phrases": "",
+   "example": [
+    [
+     "Research",
+     true
+    ],
+    [
+     " links genes with some behavior.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "研究",
+     true
+    ],
+    [
+     "は遺伝子と一部の行動を結びつけている。",
+     false
+    ]
+   ],
+   "answers": [
+    "Research"
+   ],
+   "clause": "Research links genes with some behavior",
+   "choice": "研究",
+   "wrong": [
+    "捜索",
+    "記録",
+    "学校"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "search"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S7-20",
+   "lesson": 7,
+   "scene": "L7",
+   "word": "survey",
+   "kind": "word",
+   "pos": "名",
+   "meaning": "調査・アンケート",
+   "phrases": "",
+   "example": [
+    [
+     "A ",
+     false
+    ],
+    [
+     "survey",
+     true
+    ],
+    [
+     " asked twins about their habits.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "調査",
+     true
+    ],
+    [
+     "では双子に習慣について尋ねた。",
+     false
+    ]
+   ],
+   "answers": [
+    "survey"
+   ],
+   "clause": "A survey asked twins about their habits",
+   "choice": "調査",
+   "wrong": [
+    "手術",
+    "回答",
+    "数字"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "surgery"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S7-21",
+   "lesson": 7,
+   "scene": "L7",
+   "word": "vary",
+   "kind": "word",
+   "pos": "動",
+   "meaning": "異なる・変わる",
+   "phrases": "",
+   "example": [
+    [
+     "Behavior can ",
+     false
+    ],
+    [
+     "vary",
+     true
+    ],
+    [
+     " between twin brothers.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "行動は双子の兄弟の間でも",
+     false
+    ],
+    [
+     "異なる",
+     true
+    ],
+    [
+     "ことがある。",
+     false
+    ]
+   ],
+   "answers": [
+    "vary"
+   ],
+   "clause": "Behavior can vary between twin brothers",
+   "choice": "異なる",
+   "wrong": [
+    "運ぶ",
+    "続く",
+    "決まる"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "carry"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S7-22",
+   "lesson": 7,
+   "scene": "L7",
+   "word": "differ",
+   "kind": "word",
+   "pos": "動",
+   "meaning": "違う・異なる",
+   "phrases": "",
+   "example": [
+    [
+     "Twins may ",
+     false
+    ],
+    [
+     "differ",
+     true
+    ],
+    [
+     " in their daily habits.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "双子でも日常の習慣が",
+     false
+    ],
+    [
+     "違う",
+     true
+    ],
+    [
+     "ことがある。",
+     false
+    ]
+   ],
+   "answers": [
+    "differ"
+   ],
+   "clause": "Twins may differ in their daily habits",
+   "choice": "違う",
+   "wrong": [
+    "差し出す",
+    "似る",
+    "集まる"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "offer"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S7-23",
+   "lesson": 7,
+   "scene": "L7",
+   "word": "partly",
+   "kind": "word",
+   "pos": "副",
+   "meaning": "部分的に・一部は",
+   "phrases": "",
+   "example": [
+    [
+     "Behavior is ",
+     false
+    ],
+    [
+     "partly",
+     true
+    ],
+    [
+     " shaped by genes.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "行動は",
+     false
+    ],
+    [
+     "部分的に",
+     true
+    ],
+    [
+     "遺伝子によって形作られる。",
+     false
+    ]
+   ],
+   "answers": [
+    "partly"
+   ],
+   "clause": "Behavior is partly shaped by genes",
+   "choice": "部分的に",
+   "wrong": [
+    "明らかに",
+    "完全に",
+    "まれに"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "plainly"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S7-24",
+   "lesson": 7,
+   "scene": "L7",
+   "word": "partially",
+   "kind": "word",
+   "pos": "副",
+   "meaning": "部分的に・一部だけ",
+   "phrases": "",
+   "example": [
+    [
+     "The gene ",
+     false
+    ],
+    [
+     "partially",
+     true
+    ],
+    [
+     " explains the difference.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "その遺伝子は違いを",
+     false
+    ],
+    [
+     "部分的に",
+     true
+    ],
+    [
+     "説明する。",
+     false
+    ]
+   ],
+   "answers": [
+    "partially"
+   ],
+   "clause": "The gene partially explains the difference",
+   "choice": "部分的に",
+   "wrong": [
+    "正式に",
+    "全体的に",
+    "決して"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "formally"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S7-25",
+   "lesson": 7,
+   "scene": "L7",
+   "word": "narrative",
+   "kind": "word",
+   "pos": "名",
+   "meaning": "物語・話の流れ",
+   "phrases": "",
+   "example": [
+    [
+     "A simple ",
+     false
+    ],
+    [
+     "narrative",
+     true
+    ],
+    [
+     " can hide complex causes.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "単純な",
+     false
+    ],
+    [
+     "物語",
+     true
+    ],
+    [
+     "は複雑な原因を隠すことがある。",
+     false
+    ]
+   ],
+   "answers": [
+    "narrative"
+   ],
+   "clause": "A simple narrative can hide complex causes",
+   "choice": "物語",
+   "wrong": [
+    "代表",
+    "手紙",
+    "日記"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "representative"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
    "id": "S8-01",
    "lesson": 8,
    "scene": "L8",
@@ -6446,7 +9134,7 @@ var DECK = {
    "choice": "認識",
    "wrong": [
     "受付",
-    "偏見",
+    "誤解",
     "事実"
    ],
    "wrongTypes": [
@@ -6631,14 +9319,14 @@ var DECK = {
    "clause": "On a special occasion",
    "choice": "機会",
    "wrong": [
-    "職業",
+    "海",
     "練習",
     "毎日"
    ],
    "wrongTypes": [
     {
      "type": "形",
-     "note": "occupation"
+     "note": "ocean"
     },
     {
      "type": "文脈",
@@ -7011,6 +9699,1210 @@ var DECK = {
     {
      "type": "形",
      "note": "curious"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S8-23",
+   "lesson": 8,
+   "scene": "L8",
+   "word": "sex",
+   "kind": "word",
+   "pos": "名",
+   "meaning": "性別・性",
+   "phrases": "",
+   "example": [
+    [
+     "Sex",
+     true
+    ],
+    [
+     " should not decide a person's job.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "性別",
+     true
+    ],
+    [
+     "が人の仕事を決めるべきではない。",
+     false
+    ]
+   ],
+   "answers": [
+    "Sex"
+   ],
+   "clause": "Sex should not decide a person's job",
+   "choice": "性別",
+   "wrong": [
+    "六つ",
+    "身長",
+    "名前"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "six"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S8-24",
+   "lesson": 8,
+   "scene": "L8",
+   "word": "prejudice",
+   "kind": "word",
+   "pos": "名",
+   "meaning": "偏見・先入観",
+   "phrases": "",
+   "example": [
+    [
+     "Prejudice",
+     true
+    ],
+    [
+     " can limit girls' choices at school.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "偏見",
+     true
+    ],
+    [
+     "は学校で女子の選択肢を狭めることがある。",
+     false
+    ]
+   ],
+   "answers": [
+    "Prejudice"
+   ],
+   "clause": "Prejudice can limit girls' choices at school",
+   "choice": "偏見",
+   "wrong": [
+    "優先",
+    "感情",
+    "制度"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "preference"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S8-25",
+   "lesson": 8,
+   "scene": "L8",
+   "word": "stereotype",
+   "kind": "word",
+   "pos": "名",
+   "meaning": "固定観念・決めつけ",
+   "phrases": "",
+   "example": [
+    [
+     "A ",
+     false
+    ],
+    [
+     "stereotype",
+     true
+    ],
+    [
+     " says boys must be strong.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "固定観念",
+     true
+    ],
+    [
+     "は男子は強くなければならないと言う。",
+     false
+    ]
+   ],
+   "answers": [
+    "stereotype"
+   ],
+   "clause": "A stereotype says boys must be strong",
+   "choice": "固定観念",
+   "wrong": [
+    "ステレオ",
+    "決まり",
+    "名声"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "stereo"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S8-26",
+   "lesson": 8,
+   "scene": "L8",
+   "word": "shallow",
+   "kind": "word",
+   "pos": "形",
+   "meaning": "浅い・浅はかな",
+   "phrases": "",
+   "example": [
+    [
+     "A ",
+     false
+    ],
+    [
+     "shallow",
+     true
+    ],
+    [
+     " view ignores each person's ability.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "浅い",
+     true
+    ],
+    [
+     "見方は一人ひとりの能力を無視する。",
+     false
+    ]
+   ],
+   "answers": [
+    "shallow"
+   ],
+   "clause": "A shallow view ignores each person's ability",
+   "choice": "浅い",
+   "wrong": [
+    "暗い",
+    "固い",
+    "深い"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "shadowy"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S8-27",
+   "lesson": 8,
+   "scene": "L8",
+   "word": "stem",
+   "kind": "word",
+   "pos": "名",
+   "meaning": "茎・幹",
+   "phrases": "",
+   "example": [
+    [
+     "The ",
+     false
+    ],
+    [
+     "stem",
+     true
+    ],
+    [
+     " supports the flower in wind.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "茎",
+     true
+    ],
+    [
+     "は風の中で花を支える。",
+     false
+    ]
+   ],
+   "answers": [
+    "stem"
+   ],
+   "clause": "The stem supports the flower in wind",
+   "choice": "茎",
+   "wrong": [
+    "一歩",
+    "花",
+    "葉"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "step"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S8-28",
+   "lesson": 8,
+   "scene": "L8",
+   "word": "startle",
+   "kind": "word",
+   "pos": "動",
+   "meaning": "驚かせる・びっくりさせる",
+   "phrases": "",
+   "example": [
+    [
+     "The result may ",
+     false
+    ],
+    [
+     "startle",
+     true
+    ],
+    [
+     " people with old views.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "その結果は古い見方を持つ人々を",
+     false
+    ],
+    [
+     "驚かせる",
+     true
+    ],
+    [
+     "かもしれない。",
+     false
+    ]
+   ],
+   "answers": [
+    "startle"
+   ],
+   "clause": "The result may startle people with old views",
+   "choice": "驚かせる",
+   "wrong": [
+    "始める",
+    "笑わせる",
+    "怒らせる"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "start"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S8-29",
+   "lesson": 8,
+   "scene": "L8",
+   "word": "pin",
+   "kind": "word",
+   "pos": "名",
+   "meaning": "ピン・留め具",
+   "phrases": "",
+   "example": [
+    [
+     "She wore a small ",
+     false
+    ],
+    [
+     "pin",
+     true
+    ],
+    [
+     " on her jacket.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "彼女は上着に小さな",
+     false
+    ],
+    [
+     "ピン",
+     true
+    ],
+    [
+     "をつけていた。",
+     false
+    ]
+   ],
+   "answers": [
+    "pin"
+   ],
+   "clause": "She wore a small pin on her jacket",
+   "choice": "ピン",
+   "wrong": [
+    "ペン",
+    "ボタン",
+    "帽子"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "pen"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S8-30",
+   "lesson": 8,
+   "scene": "L8",
+   "word": "incline",
+   "kind": "word",
+   "pos": "動",
+   "meaning": "傾く・〜しがちだ",
+   "phrases": "",
+   "example": [
+    [
+     "People may ",
+     false
+    ],
+    [
+     "incline",
+     true
+    ],
+    [
+     " toward familiar roles.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "人々は慣れた役割へ",
+     false
+    ],
+    [
+     "傾きがち",
+     true
+    ],
+    [
+     "だ。",
+     false
+    ]
+   ],
+   "answers": [
+    "incline"
+   ],
+   "clause": "People may incline toward familiar roles",
+   "choice": "傾く",
+   "wrong": [
+    "含む",
+    "進む",
+    "止まる"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "include"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S8-31",
+   "lesson": 8,
+   "scene": "L8",
+   "word": "occupy",
+   "kind": "word",
+   "pos": "動",
+   "meaning": "占める・占有する",
+   "phrases": "",
+   "example": [
+    [
+     "Women now ",
+     false
+    ],
+    [
+     "occupy",
+     true
+    ],
+    [
+     " many leading positions.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "女性は今や多くの指導的地位を",
+     false
+    ],
+    [
+     "占めている",
+     true
+    ],
+    [
+     "。",
+     false
+    ]
+   ],
+   "answers": [
+    "occupy"
+   ],
+   "clause": "Women now occupy many leading positions",
+   "choice": "占める",
+   "wrong": [
+    "起こる",
+    "働く",
+    "離れる"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "occur"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S8-32",
+   "lesson": 8,
+   "scene": "L8",
+   "word": "alike",
+   "kind": "word",
+   "pos": "形",
+   "meaning": "似ている・同様の",
+   "phrases": "",
+   "example": [
+    [
+     "Brothers and sisters are often ",
+     false
+    ],
+    [
+     "alike",
+     true
+    ],
+    [
+     " in ability.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "兄弟姉妹は能力においてしばしば",
+     false
+    ],
+    [
+     "似ている",
+     true
+    ],
+    [
+     "。",
+     false
+    ]
+   ],
+   "answers": [
+    "alike"
+   ],
+   "clause": "Brothers and sisters are often alike in ability",
+   "choice": "似ている",
+   "wrong": [
+    "生きている",
+    "若い",
+    "別々の"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "alive"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S8-33",
+   "lesson": 8,
+   "scene": "L8",
+   "word": "resemble",
+   "kind": "word",
+   "pos": "動",
+   "meaning": "似ている・似る",
+   "phrases": "",
+   "example": [
+    [
+     "Her career may ",
+     false
+    ],
+    [
+     "resemble",
+     true
+    ],
+    [
+     " her father's.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "彼女の経歴は父親のものに",
+     false
+    ],
+    [
+     "似ている",
+     true
+    ],
+    [
+     "かもしれない。",
+     false
+    ]
+   ],
+   "answers": [
+    "resemble"
+   ],
+   "clause": "Her career may resemble her father's",
+   "choice": "似ている",
+   "wrong": [
+    "組み立てる",
+    "比べる",
+    "異なる"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "assemble"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S8-34",
+   "lesson": 8,
+   "scene": "L8",
+   "word": "recognize",
+   "kind": "word",
+   "pos": "動",
+   "meaning": "認める；気づく",
+   "phrases": "",
+   "example": [
+    [
+     "Schools should ",
+     false
+    ],
+    [
+     "recognize",
+     true
+    ],
+    [
+     " every student's talent.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "学校はすべての生徒の才能を",
+     false
+    ],
+    [
+     "認める",
+     true
+    ],
+    [
+     "べきだ。",
+     false
+    ]
+   ],
+   "answers": [
+    "recognize"
+   ],
+   "clause": "Schools should recognize every student's talent",
+   "choice": "認める",
+   "wrong": [
+    "整理する",
+    "教える",
+    "無視する"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "organize"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S8-35",
+   "lesson": 8,
+   "scene": "L8",
+   "word": "dare",
+   "kind": "word",
+   "pos": "動",
+   "meaning": "あえて〜する・挑む",
+   "phrases": "",
+   "example": [
+    [
+     "She ",
+     false
+    ],
+    [
+     "dared",
+     true
+    ],
+    [
+     " to choose a difficult path.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "彼女は",
+     false
+    ],
+    [
+     "あえて",
+     true
+    ],
+    [
+     "難しい道を選んだ。",
+     false
+    ]
+   ],
+   "answers": [
+    "dared"
+   ],
+   "clause": "She dared to choose a difficult path",
+   "choice": "あえて〜する",
+   "wrong": [
+    "大切にする",
+    "決意する",
+    "待ち続ける"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "care"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S8-36",
+   "lesson": 8,
+   "scene": "L8",
+   "word": "reserve",
+   "kind": "word",
+   "pos": "動",
+   "meaning": "予約する・取っておく",
+   "phrases": "",
+   "example": [
+    [
+     "The school ",
+     false
+    ],
+    [
+     "reserved",
+     true
+    ],
+    [
+     " seats for all parents.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "学校はすべての保護者のために席を",
+     false
+    ],
+    [
+     "予約した",
+     true
+    ],
+    [
+     "。",
+     false
+    ]
+   ],
+   "answers": [
+    "reserved"
+   ],
+   "clause": "The school reserved seats for all parents",
+   "choice": "予約する",
+   "wrong": [
+    "観察する",
+    "並べる",
+    "開け放つ"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "observe"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S8-37",
+   "lesson": 8,
+   "scene": "L8",
+   "word": "cancel",
+   "kind": "word",
+   "pos": "動",
+   "meaning": "取り消す・中止する",
+   "phrases": "",
+   "example": [
+    [
+     "They ",
+     false
+    ],
+    [
+     "canceled",
+     true
+    ],
+    [
+     " the rule that limited girls.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "彼らは女子を制限する規則を",
+     false
+    ],
+    [
+     "取り消した",
+     true
+    ],
+    [
+     "。",
+     false
+    ]
+   ],
+   "answers": [
+    "canceled"
+   ],
+   "clause": "They canceled the rule that limited girls",
+   "choice": "取り消す",
+   "wrong": [
+    "助言する",
+    "延ばす",
+    "続ける"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "counsel"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S8-38",
+   "lesson": 8,
+   "scene": "L8",
+   "word": "astonish",
+   "kind": "word",
+   "pos": "動",
+   "meaning": "驚かせる・びっくりさせる",
+   "phrases": "",
+   "example": [
+    [
+     "Her success ",
+     false
+    ],
+    [
+     "astonished",
+     true
+    ],
+    [
+     " the whole school.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "彼女の成功は学校全体を",
+     false
+    ],
+    [
+     "驚かせた",
+     true
+    ],
+    [
+     "。",
+     false
+    ]
+   ],
+   "answers": [
+    "astonished"
+   ],
+   "clause": "Her success astonished the whole school",
+   "choice": "驚かせる",
+   "wrong": [
+    "罰する",
+    "悲しませる",
+    "疲れさせる"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "punish"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S8-39",
+   "lesson": 8,
+   "scene": "L8",
+   "word": "somewhat",
+   "kind": "word",
+   "pos": "副",
+   "meaning": "いくらか・多少",
+   "phrases": "",
+   "example": [
+    [
+     "Attitudes have changed ",
+     false
+    ],
+    [
+     "somewhat",
+     true
+    ],
+    [
+     " in ten years.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "態度は10年で",
+     false
+    ],
+    [
+     "いくらか",
+     true
+    ],
+    [
+     "変わった。",
+     false
+    ]
+   ],
+   "answers": [
+    "somewhat"
+   ],
+   "clause": "Attitudes have changed somewhat in ten years",
+   "choice": "いくらか",
+   "wrong": [
+    "どこかで",
+    "大きく",
+    "少しも"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "somewhere"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S8-40",
+   "lesson": 8,
+   "scene": "L8",
+   "word": "lean",
+   "kind": "word",
+   "pos": "形",
+   "meaning": "細い・引き締まった",
+   "phrases": "",
+   "example": [
+    [
+     "The dancer had a ",
+     false
+    ],
+    [
+     "lean",
+     true
+    ],
+    [
+     " and strong body.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "その踊り手は",
+     false
+    ],
+    [
+     "細く",
+     true
+    ],
+    [
+     "強い体をしていた。",
+     false
+    ]
+   ],
+   "answers": [
+    "lean"
+   ],
+   "clause": "The dancer had a lean and strong body",
+   "choice": "細い",
+   "wrong": [
+    "清潔な",
+    "弱い",
+    "四角い"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "clean"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S8-41",
+   "lesson": 8,
+   "scene": "L8",
+   "word": "thin",
+   "kind": "word",
+   "pos": "形",
+   "meaning": "薄い・細い",
+   "phrases": "",
+   "example": [
+    [
+     "A ",
+     false
+    ],
+    [
+     "thin",
+     true
+    ],
+    [
+     " curtain covered the stage window.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "薄い",
+     true
+    ],
+    [
+     "カーテンが舞台の窓を覆っていた。",
+     false
+    ]
+   ],
+   "answers": [
+    "thin"
+   ],
+   "clause": "A thin curtain covered the stage window",
+   "choice": "薄い",
+   "wrong": [
+    "厚い",
+    "軽い",
+    "丸い"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "thick"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S8-42",
+   "lesson": 8,
+   "scene": "L8",
+   "word": "bold",
+   "kind": "word",
+   "pos": "形",
+   "meaning": "大胆な・勇敢な",
+   "phrases": "",
+   "example": [
+    [
+     "A ",
+     false
+    ],
+    [
+     "bold",
+     true
+    ],
+    [
+     " student questioned the old rule.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "大胆な",
+     true
+    ],
+    [
+     "生徒が古い規則に疑問を投げかけた。",
+     false
+    ]
+   ],
+   "answers": [
+    "bold"
+   ],
+   "clause": "A bold student questioned the old rule",
+   "choice": "大胆な",
+   "wrong": [
+    "冷たい",
+    "明るい",
+    "静かな"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "cold"
     },
     {
      "type": "文脈",
@@ -8189,6 +12081,1482 @@ var DECK = {
    ]
   },
   {
+   "id": "S9-20",
+   "lesson": 9,
+   "scene": "L9",
+   "word": "awkward",
+   "kind": "word",
+   "pos": "形",
+   "meaning": "気まずい・ぎこちない",
+   "phrases": "",
+   "example": [
+    [
+     "The question made the room feel ",
+     false
+    ],
+    [
+     "awkward",
+     true
+    ],
+    [
+     ".",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "その質問で部屋の雰囲気が",
+     false
+    ],
+    [
+     "気まずく",
+     true
+    ],
+    [
+     "なった。",
+     false
+    ]
+   ],
+   "answers": [
+    "awkward"
+   ],
+   "clause": "The question made the room feel awkward",
+   "choice": "気まずい",
+   "wrong": [
+    "後ろ向きの",
+    "静かな",
+    "楽しい"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "backward"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S9-21",
+   "lesson": 9,
+   "scene": "L9",
+   "word": "crack",
+   "kind": "word",
+   "pos": "名",
+   "meaning": "ひび・割れ目",
+   "phrases": "",
+   "example": [
+    [
+     "A ",
+     false
+    ],
+    [
+     "crack",
+     true
+    ],
+    [
+     " appeared in the old glass ceiling.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "古いガラスの天井に",
+     false
+    ],
+    [
+     "ひび",
+     true
+    ],
+    [
+     "が入った。",
+     false
+    ]
+   ],
+   "answers": [
+    "crack"
+   ],
+   "clause": "A crack appeared in the old glass ceiling",
+   "choice": "ひび",
+   "wrong": [
+    "追跡",
+    "傷",
+    "穴"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "track"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S9-22",
+   "lesson": 9,
+   "scene": "L9",
+   "word": "hardship",
+   "kind": "word",
+   "pos": "名",
+   "meaning": "苦難・つらさ",
+   "phrases": "",
+   "example": [
+    [
+     "She faced ",
+     false
+    ],
+    [
+     "hardship",
+     true
+    ],
+    [
+     " while raising two children.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "彼女は二人の子を育てながら",
+     false
+    ],
+    [
+     "苦難",
+     true
+    ],
+    [
+     "に直面した。",
+     false
+    ]
+   ],
+   "answers": [
+    "hardship"
+   ],
+   "clause": "She faced hardship while raising two children",
+   "choice": "苦難",
+   "wrong": [
+    "友情",
+    "貧しさ",
+    "喜び"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "friendship"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S9-23",
+   "lesson": 9,
+   "scene": "L9",
+   "word": "unless",
+   "kind": "word",
+   "pos": "接",
+   "meaning": "〜でない限り・〜しなければ",
+   "phrases": "",
+   "example": [
+    [
+     "Change will not come ",
+     false
+    ],
+    [
+     "unless",
+     true
+    ],
+    [
+     " rules are fair.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "規則が公正",
+     false
+    ],
+    [
+     "でない限り",
+     true
+    ],
+    [
+     "変化は来ない。",
+     false
+    ]
+   ],
+   "answers": [
+    "unless"
+   ],
+   "clause": "Change will not come unless rules are fair",
+   "choice": "〜でない限り",
+   "wrong": [
+    "〜と違って",
+    "〜だから",
+    "〜のとき"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "unlike"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S9-24",
+   "lesson": 9,
+   "scene": "L9",
+   "word": "pose",
+   "kind": "word",
+   "pos": "動",
+   "meaning": "姿勢をとる；引き起こす",
+   "phrases": "",
+   "example": [
+    [
+     "She ",
+     false
+    ],
+    [
+     "posed",
+     true
+    ],
+    [
+     " for a magazine photo at work.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "彼女は職場で雑誌の写真のために",
+     false
+    ],
+    [
+     "姿勢をとった",
+     true
+    ],
+    [
+     "。",
+     false
+    ]
+   ],
+   "answers": [
+    "posed"
+   ],
+   "clause": "She posed for a magazine photo at work",
+   "choice": "姿勢をとる",
+   "wrong": [
+    "置く",
+    "座る",
+    "解く"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "place"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S9-25",
+   "lesson": 9,
+   "scene": "L9",
+   "word": "condition",
+   "kind": "word",
+   "pos": "名",
+   "meaning": "状態；条件",
+   "phrases": "",
+   "example": [
+    [
+     "Her health ",
+     false
+    ],
+    [
+     "condition",
+     true
+    ],
+    [
+     " improved after the reform.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "改革後、彼女の健康",
+     false
+    ],
+    [
+     "状態",
+     true
+    ],
+    [
+     "は改善した。",
+     false
+    ]
+   ],
+   "answers": [
+    "condition"
+   ],
+   "clause": "Her health condition improved after the reform",
+   "choice": "状態",
+   "wrong": [
+    "伝統",
+    "環境",
+    "未来"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "tradition"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S9-26",
+   "lesson": 9,
+   "scene": "L9",
+   "word": "rank",
+   "kind": "word",
+   "pos": "名",
+   "meaning": "地位・順位",
+   "phrases": "",
+   "example": [
+    [
+     "Her ",
+     false
+    ],
+    [
+     "rank",
+     true
+    ],
+    [
+     " rose after years of work.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "何年もの仕事の後、彼女の",
+     false
+    ],
+    [
+     "地位",
+     true
+    ],
+    [
+     "は上がった。",
+     false
+    ]
+   ],
+   "answers": [
+    "rank"
+   ],
+   "clause": "Her rank rose after years of work",
+   "choice": "地位",
+   "wrong": [
+    "銀行",
+    "評価",
+    "年齢"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "bank"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S9-27",
+   "lesson": 9,
+   "scene": "L9",
+   "word": "reform",
+   "kind": "word",
+   "pos": "動",
+   "meaning": "改革する・改善する",
+   "phrases": "",
+   "example": [
+    [
+     "The city ",
+     false
+    ],
+    [
+     "reformed",
+     true
+    ],
+    [
+     " its hiring rules.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "市は採用規則を",
+     false
+    ],
+    [
+     "改革した",
+     true
+    ],
+    [
+     "。",
+     false
+    ]
+   ],
+   "answers": [
+    "reformed"
+   ],
+   "clause": "The city reformed its hiring rules",
+   "choice": "改革する",
+   "wrong": [
+    "演じる",
+    "守る",
+    "進める"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "perform"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S9-28",
+   "lesson": 9,
+   "scene": "L9",
+   "word": "structure",
+   "kind": "word",
+   "pos": "名",
+   "meaning": "構造・仕組み",
+   "phrases": "",
+   "example": [
+    [
+     "The ",
+     false
+    ],
+    [
+     "structure",
+     true
+    ],
+    [
+     " of work still favors men.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "仕事の",
+     false
+    ],
+    [
+     "構造",
+     true
+    ],
+    [
+     "は今も男性に有利だ。",
+     false
+    ]
+   ],
+   "answers": [
+    "structure"
+   ],
+   "clause": "The structure of work still favors men",
+   "choice": "構造",
+   "wrong": [
+    "文化",
+    "歴史",
+    "習慣"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "culture"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S9-29",
+   "lesson": 9,
+   "scene": "L9",
+   "word": "thoroughly",
+   "kind": "word",
+   "pos": "副",
+   "meaning": "徹底的に・十分に",
+   "phrases": "",
+   "example": [
+    [
+     "They ",
+     false
+    ],
+    [
+     "thoroughly",
+     true
+    ],
+    [
+     " checked the hiring process.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "彼らは採用過程を",
+     false
+    ],
+    [
+     "徹底的に",
+     true
+    ],
+    [
+     "調べた。",
+     false
+    ]
+   ],
+   "answers": [
+    "thoroughly"
+   ],
+   "clause": "They thoroughly checked the hiring process",
+   "choice": "徹底的に",
+   "wrong": [
+    "思慮深く",
+    "早く",
+    "急いで"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "thoughtfully"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S9-30",
+   "lesson": 9,
+   "scene": "L9",
+   "word": "altogether",
+   "kind": "word",
+   "pos": "副",
+   "meaning": "全部で・全体として",
+   "phrases": "",
+   "example": [
+    [
+     "Altogether",
+     true
+    ],
+    [
+     ", women held half the seats.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "全部で",
+     true
+    ],
+    [
+     "、女性が席の半分を占めた。",
+     false
+    ]
+   ],
+   "answers": [
+    "Altogether"
+   ],
+   "clause": "Altogether, women held half the seats",
+   "choice": "全部で",
+   "wrong": [
+    "一緒に",
+    "最終的に",
+    "最初に"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "together"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S9-31",
+   "lesson": 9,
+   "scene": "L9",
+   "word": "compensate",
+   "kind": "word",
+   "pos": "動",
+   "meaning": "補う・償う",
+   "phrases": "",
+   "example": [
+    [
+     "Extra pay cannot ",
+     false
+    ],
+    [
+     "compensate",
+     true
+    ],
+    [
+     " for unfair rules.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "追加の給料では不公正な規則を",
+     false
+    ],
+    [
+     "補えない",
+     true
+    ],
+    [
+     "。",
+     false
+    ]
+   ],
+   "answers": [
+    "compensate"
+   ],
+   "clause": "Extra pay cannot compensate for unfair rules",
+   "choice": "補う",
+   "wrong": [
+    "集中する",
+    "消す",
+    "罰する"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "concentrate"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S9-32",
+   "lesson": 9,
+   "scene": "L9",
+   "word": "supplement",
+   "kind": "word",
+   "pos": "動",
+   "meaning": "補う・追加する",
+   "phrases": "",
+   "example": [
+    [
+     "Training can ",
+     false
+    ],
+    [
+     "supplement",
+     true
+    ],
+    [
+     " formal education.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "訓練は正式な教育を",
+     false
+    ],
+    [
+     "補う",
+     true
+    ],
+    [
+     "ことができる。",
+     false
+    ]
+   ],
+   "answers": [
+    "supplement"
+   ],
+   "clause": "Training can supplement formal education",
+   "choice": "補う",
+   "wrong": [
+    "実行する",
+    "強める",
+    "減らす"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "implement"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S9-33",
+   "lesson": 9,
+   "scene": "L9",
+   "word": "protest",
+   "kind": "word",
+   "pos": "動",
+   "meaning": "抗議する・反対する",
+   "phrases": "",
+   "example": [
+    [
+     "Workers ",
+     false
+    ],
+    [
+     "protested",
+     true
+    ],
+    [
+     " against unequal pay.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "労働者たちは不平等な給料に",
+     false
+    ],
+    [
+     "抗議した",
+     true
+    ],
+    [
+     "。",
+     false
+    ]
+   ],
+   "answers": [
+    "protested"
+   ],
+   "clause": "Workers protested against unequal pay",
+   "choice": "抗議する",
+   "wrong": [
+    "支える",
+    "集まる",
+    "賛成する"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "protect"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S9-34",
+   "lesson": 9,
+   "scene": "L9",
+   "word": "resist",
+   "kind": "word",
+   "pos": "動",
+   "meaning": "抵抗する・逆らう",
+   "phrases": "",
+   "example": [
+    [
+     "She ",
+     false
+    ],
+    [
+     "resisted",
+     true
+    ],
+    [
+     " pressure to quit her job.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "彼女は仕事を辞める圧力に",
+     false
+    ],
+    [
+     "抵抗した",
+     true
+    ],
+    [
+     "。",
+     false
+    ]
+   ],
+   "answers": [
+    "resisted"
+   ],
+   "clause": "She resisted pressure to quit her job",
+   "choice": "抵抗する",
+   "wrong": [
+    "存在する",
+    "隠れる",
+    "従う"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "exist"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S9-35",
+   "lesson": 9,
+   "scene": "L9",
+   "word": "hostile",
+   "kind": "word",
+   "pos": "形",
+   "meaning": "敵意のある・厳しい",
+   "phrases": "",
+   "example": [
+    [
+     "A ",
+     false
+    ],
+    [
+     "hostile",
+     true
+    ],
+    [
+     " workplace drives people away.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "敵意のある",
+     true
+    ],
+    [
+     "職場は人々を遠ざける。",
+     false
+    ]
+   ],
+   "answers": [
+    "hostile"
+   ],
+   "clause": "A hostile workplace drives people away",
+   "choice": "敵意のある",
+   "wrong": [
+    "親切な",
+    "忙しい",
+    "冷たい"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "hospitable"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S9-36",
+   "lesson": 9,
+   "scene": "L9",
+   "word": "enable",
+   "kind": "word",
+   "pos": "動",
+   "meaning": "可能にする・できるようにする",
+   "phrases": "",
+   "example": [
+    [
+     "Childcare can ",
+     false
+    ],
+    [
+     "enable",
+     true
+    ],
+    [
+     " parents to work.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "保育は親が働くことを",
+     false
+    ],
+    [
+     "可能にする",
+     true
+    ],
+    [
+     "。",
+     false
+    ]
+   ],
+   "answers": [
+    "enable"
+   ],
+   "clause": "Childcare can enable parents to work",
+   "choice": "可能にする",
+   "wrong": [
+    "高貴にする",
+    "雇う",
+    "止める"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "ennoble"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S9-37",
+   "lesson": 9,
+   "scene": "L9",
+   "word": "trace",
+   "kind": "word",
+   "pos": "動",
+   "meaning": "たどる・追跡する",
+   "phrases": "",
+   "example": [
+    [
+     "Historians ",
+     false
+    ],
+    [
+     "trace",
+     true
+    ],
+    [
+     " the roots of inequality.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "歴史家は不平等の根源を",
+     false
+    ],
+    [
+     "たどる",
+     true
+    ],
+    [
+     "。",
+     false
+    ]
+   ],
+   "answers": [
+    "trace"
+   ],
+   "clause": "Historians trace the roots of inequality",
+   "choice": "たどる",
+   "wrong": [
+    "競走する",
+    "記録する",
+    "隠す"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "race"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S9-38",
+   "lesson": 9,
+   "scene": "L9",
+   "word": "chase",
+   "kind": "word",
+   "pos": "動",
+   "meaning": "追いかける・追う",
+   "phrases": "",
+   "example": [
+    [
+     "She ",
+     false
+    ],
+    [
+     "chased",
+     true
+    ],
+    [
+     " her dream despite criticism.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "彼女は批判にもかかわらず夢を",
+     false
+    ],
+    [
+     "追いかけた",
+     true
+    ],
+    [
+     "。",
+     false
+    ]
+   ],
+   "answers": [
+    "chased"
+   ],
+   "clause": "She chased her dream despite criticism",
+   "choice": "追いかける",
+   "wrong": [
+    "選ぶ",
+    "見る",
+    "捕まえる"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "choose"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S9-39",
+   "lesson": 9,
+   "scene": "L9",
+   "word": "trail",
+   "kind": "word",
+   "pos": "名",
+   "meaning": "跡；小道",
+   "phrases": "",
+   "example": [
+    [
+     "Her work left a ",
+     false
+    ],
+    [
+     "trail",
+     true
+    ],
+    [
+     " for younger women.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "彼女の仕事は若い女性たちに",
+     false
+    ],
+    [
+     "跡",
+     true
+    ],
+    [
+     "を残した。",
+     false
+    ]
+   ],
+   "answers": [
+    "trail"
+   ],
+   "clause": "Her work left a trail for younger women",
+   "choice": "跡",
+   "wrong": [
+    "列車",
+    "記録",
+    "地図"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "train"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S9-40",
+   "lesson": 9,
+   "scene": "L9",
+   "word": "footprint",
+   "kind": "word",
+   "pos": "名",
+   "meaning": "足跡",
+   "phrases": "",
+   "example": [
+    [
+     "A ",
+     false
+    ],
+    [
+     "footprint",
+     true
+    ],
+    [
+     " remained in the wet sand.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "濡れた砂に",
+     false
+    ],
+    [
+     "足跡",
+     true
+    ],
+    [
+     "が残っていた。",
+     false
+    ]
+   ],
+   "answers": [
+    "footprint"
+   ],
+   "clause": "A footprint remained in the wet sand",
+   "choice": "足跡",
+   "wrong": [
+    "指紋",
+    "影",
+    "靴"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "fingerprint"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S9-41",
+   "lesson": 9,
+   "scene": "L9",
+   "word": "overwhelm",
+   "kind": "word",
+   "pos": "動",
+   "meaning": "圧倒する・打ちのめす",
+   "phrases": "",
+   "example": [
+    [
+     "Too much work can ",
+     false
+    ],
+    [
+     "overwhelm",
+     true
+    ],
+    [
+     " new parents.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "多すぎる仕事は新しい親を",
+     false
+    ],
+    [
+     "圧倒する",
+     true
+    ],
+    [
+     "ことがある。",
+     false
+    ]
+   ],
+   "answers": [
+    "overwhelm"
+   ],
+   "clause": "Too much work can overwhelm new parents",
+   "choice": "圧倒する",
+   "wrong": [
+    "倒す",
+    "助ける",
+    "励ます"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "overthrow"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S9-42",
+   "lesson": 9,
+   "scene": "L9",
+   "word": "overtake",
+   "kind": "word",
+   "pos": "動",
+   "meaning": "追い越す・上回る",
+   "phrases": "",
+   "example": [
+    [
+     "Women may ",
+     false
+    ],
+    [
+     "overtake",
+     true
+    ],
+    [
+     " men in this field.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "女性がこの分野で男性を",
+     false
+    ],
+    [
+     "追い越す",
+     true
+    ],
+    [
+     "かもしれない。",
+     false
+    ]
+   ],
+   "answers": [
+    "overtake"
+   ],
+   "clause": "Women may overtake men in this field",
+   "choice": "追い越す",
+   "wrong": [
+    "誇張する",
+    "並ぶ",
+    "遅れる"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "overstate"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S9-43",
+   "lesson": 9,
+   "scene": "L9",
+   "word": "undertake",
+   "kind": "word",
+   "pos": "動",
+   "meaning": "引き受ける・着手する",
+   "phrases": "",
+   "example": [
+    [
+     "She ",
+     false
+    ],
+    [
+     "undertook",
+     true
+    ],
+    [
+     " a difficult reform project.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "彼女は難しい改革事業を",
+     false
+    ],
+    [
+     "引き受けた",
+     true
+    ],
+    [
+     "。",
+     false
+    ]
+   ],
+   "answers": [
+    "undertook"
+   ],
+   "clause": "She undertook a difficult reform project",
+   "choice": "引き受ける",
+   "wrong": [
+    "理解する",
+    "終える",
+    "断る"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "understand"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
    "id": "S10-01",
    "lesson": 10,
    "scene": "L10",
@@ -8878,7 +14246,7 @@ var DECK = {
    "choice": "ウイルス",
    "wrong": [
     "アイリス",
-    "バクテリア",
+    "花粉",
     "ワクチン"
    ],
    "wrongTypes": [
@@ -9117,6 +14485,664 @@ var DECK = {
     {
      "type": "形",
      "note": "early"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S10-17",
+   "lesson": 10,
+   "scene": "L10",
+   "word": "exclusive",
+   "kind": "word",
+   "pos": "形",
+   "meaning": "排他的な・独占的な",
+   "phrases": "",
+   "example": [
+    [
+     "The club is ",
+     false
+    ],
+    [
+     "exclusive",
+     true
+    ],
+    [
+     " and hard to join.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "そのクラブは",
+     false
+    ],
+    [
+     "排他的",
+     true
+    ],
+    [
+     "で入りにくい。",
+     false
+    ]
+   ],
+   "answers": [
+    "exclusive"
+   ],
+   "clause": "The club is exclusive and hard to join",
+   "choice": "排他的な",
+   "wrong": [
+    "高価な",
+    "有名な",
+    "開かれた"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "expensive"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S10-18",
+   "lesson": 10,
+   "scene": "L10",
+   "word": "rid",
+   "kind": "word",
+   "pos": "動",
+   "meaning": "取り除く・なくす",
+   "phrases": "",
+   "example": [
+    [
+     "Rest helps the body ",
+     false
+    ],
+    [
+     "rid",
+     true
+    ],
+    [
+     " itself of viruses.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "休息は体がウイルスを",
+     false
+    ],
+    [
+     "取り除く",
+     true
+    ],
+    [
+     "助けになる。",
+     false
+    ]
+   ],
+   "answers": [
+    "rid"
+   ],
+   "clause": "Rest helps the body rid itself of viruses",
+   "choice": "取り除く",
+   "wrong": [
+    "乗る",
+    "集める",
+    "増やす"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "ride"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S10-19",
+   "lesson": 10,
+   "scene": "L10",
+   "word": "expertise",
+   "kind": "word",
+   "pos": "名",
+   "meaning": "専門知識・技能",
+   "phrases": "",
+   "example": [
+    [
+     "Her ",
+     false
+    ],
+    [
+     "expertise",
+     true
+    ],
+    [
+     " is in winter illnesses.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "彼女の",
+     false
+    ],
+    [
+     "専門知識",
+     true
+    ],
+    [
+     "は冬の病気にある。",
+     false
+    ]
+   ],
+   "answers": [
+    "expertise"
+   ],
+   "clause": "Her expertise is in winter illnesses",
+   "choice": "専門知識",
+   "wrong": [
+    "経験",
+    "資格",
+    "地位"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "experience"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S10-20",
+   "lesson": 10,
+   "scene": "L10",
+   "word": "ordinary",
+   "kind": "word",
+   "pos": "形",
+   "meaning": "普通の・通常の",
+   "phrases": "",
+   "example": [
+    [
+     "An ",
+     false
+    ],
+    [
+     "ordinary",
+     true
+    ],
+    [
+     " cold usually ends in a week.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "普通の",
+     true
+    ],
+    [
+     "風邪はたいてい1週間で終わる。",
+     false
+    ]
+   ],
+   "answers": [
+    "ordinary"
+   ],
+   "clause": "An ordinary cold usually ends in a week",
+   "choice": "普通の",
+   "wrong": [
+    "整った",
+    "安い",
+    "新しい"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "orderly"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S10-21",
+   "lesson": 10,
+   "scene": "L10",
+   "word": "adolescent",
+   "kind": "word",
+   "pos": "名",
+   "meaning": "青年・思春期の若者",
+   "phrases": "",
+   "example": [
+    [
+     "An ",
+     false
+    ],
+    [
+     "adolescent",
+     true
+    ],
+    [
+     " needs enough sleep each night.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "青年",
+     true
+    ],
+    [
+     "は毎晩十分な睡眠を必要とする。",
+     false
+    ]
+   ],
+   "answers": [
+    "adolescent"
+   ],
+   "clause": "An adolescent needs enough sleep each night",
+   "choice": "青年",
+   "wrong": [
+    "養子縁組",
+    "学生",
+    "教師"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "adoption"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S10-22",
+   "lesson": 10,
+   "scene": "L10",
+   "word": "proportion",
+   "kind": "word",
+   "pos": "名",
+   "meaning": "割合・比率",
+   "phrases": "",
+   "example": [
+    [
+     "A large ",
+     false
+    ],
+    [
+     "proportion",
+     true
+    ],
+    [
+     " of colds spread indoors.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "風邪の大きな",
+     false
+    ],
+    [
+     "割合",
+     true
+    ],
+    [
+     "は屋内で広がる。",
+     false
+    ]
+   ],
+   "answers": [
+    "proportion"
+   ],
+   "clause": "A large proportion of colds spread indoors",
+   "choice": "割合",
+   "wrong": [
+    "提案",
+    "数量",
+    "合計"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "proposition"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S10-23",
+   "lesson": 10,
+   "scene": "L10",
+   "word": "vague",
+   "kind": "word",
+   "pos": "形",
+   "meaning": "あいまいな・ぼんやりした",
+   "phrases": "",
+   "example": [
+    [
+     "His symptoms were ",
+     false
+    ],
+    [
+     "vague",
+     true
+    ],
+    [
+     " at first.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "彼の症状は最初",
+     false
+    ],
+    [
+     "あいまい",
+     true
+    ],
+    [
+     "だった。",
+     false
+    ]
+   ],
+   "answers": [
+    "vague"
+   ],
+   "clause": "His symptoms were vague at first",
+   "choice": "あいまいな",
+   "wrong": [
+    "波のような",
+    "小さい",
+    "正確な"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "wavy"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S10-24",
+   "lesson": 10,
+   "scene": "L10",
+   "word": "religion",
+   "kind": "word",
+   "pos": "名",
+   "meaning": "宗教",
+   "phrases": "",
+   "example": [
+    [
+     "Religion",
+     true
+    ],
+    [
+     " shapes some people's health habits.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "宗教",
+     true
+    ],
+    [
+     "は一部の人々の健康習慣を形作る。",
+     false
+    ]
+   ],
+   "answers": [
+    "Religion"
+   ],
+   "clause": "Religion shapes some people's health habits",
+   "choice": "宗教",
+   "wrong": [
+    "地域",
+    "文化",
+    "科学"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "region"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S10-25",
+   "lesson": 10,
+   "scene": "L10",
+   "word": "credit",
+   "kind": "word",
+   "pos": "名",
+   "meaning": "信用；功績",
+   "phrases": "",
+   "example": [
+    [
+     "Good ",
+     false
+    ],
+    [
+     "credit",
+     true
+    ],
+    [
+     " helps clinics buy medicine.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "よい",
+     false
+    ],
+    [
+     "信用",
+     true
+    ],
+    [
+     "は診療所が薬を買う助けになる。",
+     false
+    ]
+   ],
+   "answers": [
+    "credit"
+   ],
+   "clause": "Good credit helps clinics buy medicine",
+   "choice": "信用",
+   "wrong": [
+    "信条",
+    "資金",
+    "責任"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "credo"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S10-26",
+   "lesson": 10,
+   "scene": "L10",
+   "word": "bacteria",
+   "kind": "word",
+   "pos": "名",
+   "meaning": "細菌・バクテリア",
+   "phrases": "",
+   "example": [
+    [
+     "Some ",
+     false
+    ],
+    [
+     "bacteria",
+     true
+    ],
+    [
+     " live in the human mouth.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "一部の",
+     false
+    ],
+    [
+     "細菌",
+     true
+    ],
+    [
+     "は人の口の中に住む。",
+     false
+    ]
+   ],
+   "answers": [
+    "bacteria"
+   ],
+   "clause": "Some bacteria live in the human mouth",
+   "choice": "細菌",
+   "wrong": [
+    "電池",
+    "病気",
+    "細胞"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "battery"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S10-27",
+   "lesson": 10,
+   "scene": "L10",
+   "word": "minute",
+   "kind": "word",
+   "pos": "形",
+   "meaning": "ごく小さい・微細な",
+   "phrases": "",
+   "example": [
+    [
+     "Minute",
+     true
+    ],
+    [
+     " drops can carry cold viruses.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "ごく小さい",
+     true
+    ],
+    [
+     "しずくが風邪のウイルスを運ぶことがある。",
+     false
+    ]
+   ],
+   "answers": [
+    "Minute"
+   ],
+   "clause": "Minute drops can carry cold viruses",
+   "choice": "ごく小さい",
+   "wrong": [
+    "静かな",
+    "明るい",
+    "大きな"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "mute"
     },
     {
      "type": "文脈",
@@ -9483,7 +15509,7 @@ var DECK = {
    "wrong": [
     "害虫",
     "殺菌剤",
-    "肥料"
+    "農具"
    ],
    "wrongTypes": [
     {
@@ -10175,6 +16201,784 @@ var DECK = {
    ]
   },
   {
+   "id": "S11-18",
+   "lesson": 11,
+   "scene": "L11",
+   "word": "population",
+   "kind": "word",
+   "pos": "名",
+   "meaning": "人口・住民数",
+   "phrases": "",
+   "example": [
+    [
+     "The town's ",
+     false
+    ],
+    [
+     "population",
+     true
+    ],
+    [
+     " grew after new farms opened.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "その町の",
+     false
+    ],
+    [
+     "人口",
+     true
+    ],
+    [
+     "は新しい農場が開いてから増えた。",
+     false
+    ]
+   ],
+   "answers": [
+    "population"
+   ],
+   "clause": "The town's population grew after new farms opened",
+   "choice": "人口",
+   "wrong": [
+    "食料",
+    "汚染",
+    "都市"
+   ],
+   "wrongTypes": [
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "形",
+     "note": "pollution"
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S11-19",
+   "lesson": 11,
+   "scene": "L11",
+   "word": "organize",
+   "kind": "word",
+   "pos": "動",
+   "meaning": "組織する・結成する",
+   "phrases": "",
+   "example": [
+    [
+     "Farmers ",
+     false
+    ],
+    [
+     "organized",
+     true
+    ],
+    [
+     " a group to sell local food.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "農家の人々は地元の食べ物を売る団体を",
+     false
+    ],
+    [
+     "結成した",
+     true
+    ],
+    [
+     "。",
+     false
+    ]
+   ],
+   "answers": [
+    "organized"
+   ],
+   "clause": "Farmers organized a group to sell local food",
+   "choice": "組織する",
+   "wrong": [
+    "認める",
+    "開く",
+    "閉じる"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "recognize"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S11-20",
+   "lesson": 11,
+   "scene": "L11",
+   "word": "arrange",
+   "kind": "word",
+   "pos": "動",
+   "meaning": "手配する；並べる",
+   "phrases": "",
+   "example": [
+    [
+     "She ",
+     false
+    ],
+    [
+     "arranged",
+     true
+    ],
+    [
+     " a meeting with local farmers.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "彼女は地元の農家の人々との会議を",
+     false
+    ],
+    [
+     "手配した",
+     true
+    ],
+    [
+     "。",
+     false
+    ]
+   ],
+   "answers": [
+    "arranged"
+   ],
+   "clause": "She arranged a meeting with local farmers",
+   "choice": "手配する",
+   "wrong": [
+    "平均する",
+    "運ぶ",
+    "買う"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "average"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S11-21",
+   "lesson": 11,
+   "scene": "L11",
+   "word": "fertile",
+   "kind": "word",
+   "pos": "形",
+   "meaning": "肥えた・豊かな",
+   "phrases": "",
+   "example": [
+    [
+     "Fertile",
+     true
+    ],
+    [
+     " soil helps organic crops grow well.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "肥えた",
+     true
+    ],
+    [
+     "土は有機作物の生育を助ける。",
+     false
+    ]
+   ],
+   "answers": [
+    "Fertile"
+   ],
+   "clause": "Fertile soil helps organic crops grow well",
+   "choice": "肥えた",
+   "wrong": [
+    "湿った",
+    "壊れやすい",
+    "乾いた"
+   ],
+   "wrongTypes": [
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "形",
+     "note": "fragile"
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S11-22",
+   "lesson": 11,
+   "scene": "L11",
+   "word": "preserve",
+   "kind": "word",
+   "pos": "動",
+   "meaning": "保存する；守る",
+   "phrases": "",
+   "example": [
+    [
+     "Cool rooms ",
+     false
+    ],
+    [
+     "preserve",
+     true
+    ],
+    [
+     " vegetables without chemicals.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "涼しい部屋は化学物質なしで野菜を",
+     false
+    ],
+    [
+     "保存する",
+     true
+    ],
+    [
+     "。",
+     false
+    ]
+   ],
+   "answers": [
+    "preserve"
+   ],
+   "clause": "Cool rooms preserve vegetables without chemicals",
+   "choice": "保存する",
+   "wrong": [
+    "予約する",
+    "洗う",
+    "捨てる"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "reserve"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S11-23",
+   "lesson": 11,
+   "scene": "L11",
+   "word": "minister",
+   "kind": "word",
+   "pos": "名",
+   "meaning": "大臣・閣僚",
+   "phrases": "",
+   "example": [
+    [
+     "The ",
+     false
+    ],
+    [
+     "minister",
+     true
+    ],
+    [
+     " spoke about food safety rules.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "大臣",
+     true
+    ],
+    [
+     "は食の安全規則について話した。",
+     false
+    ]
+   ],
+   "answers": [
+    "minister"
+   ],
+   "clause": "The minister spoke about food safety rules",
+   "choice": "大臣",
+   "wrong": [
+    "監視役",
+    "市長",
+    "市民"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "monitor"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S11-24",
+   "lesson": 11,
+   "scene": "L11",
+   "word": "ministry",
+   "kind": "word",
+   "pos": "名",
+   "meaning": "省庁・省",
+   "phrases": "",
+   "example": [
+    [
+     "The ",
+     false
+    ],
+    [
+     "ministry",
+     true
+    ],
+    [
+     " checks farms every year.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "省庁",
+     true
+    ],
+    [
+     "は毎年農場を調べる。",
+     false
+    ]
+   ],
+   "answers": [
+    "ministry"
+   ],
+   "clause": "The ministry checks farms every year",
+   "choice": "省庁",
+   "wrong": [
+    "神秘",
+    "学校",
+    "市場"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "mystery"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S11-25",
+   "lesson": 11,
+   "scene": "L11",
+   "word": "official",
+   "kind": "word",
+   "pos": "形",
+   "meaning": "公式の・公認の",
+   "phrases": "",
+   "example": [
+    [
+     "An ",
+     false
+    ],
+    [
+     "official",
+     true
+    ],
+    [
+     " label shows the food is organic.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "公式の",
+     true
+    ],
+    [
+     "ラベルはその食品が有機だと示す。",
+     false
+    ]
+   ],
+   "answers": [
+    "official"
+   ],
+   "clause": "An official label shows the food is organic",
+   "choice": "公式の",
+   "wrong": [
+    "人工的な",
+    "高価な",
+    "私的な"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "artificial"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S11-26",
+   "lesson": 11,
+   "scene": "L11",
+   "word": "patent",
+   "kind": "word",
+   "pos": "名",
+   "meaning": "特許",
+   "phrases": "",
+   "example": [
+    [
+     "The company holds a ",
+     false
+    ],
+    [
+     "patent",
+     true
+    ],
+    [
+     " for the seed.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "その会社は種子の",
+     false
+    ],
+    [
+     "特許",
+     true
+    ],
+    [
+     "を持っている。",
+     false
+    ]
+   ],
+   "answers": [
+    "patent"
+   ],
+   "clause": "The company holds a patent for the seed",
+   "choice": "特許",
+   "wrong": [
+    "患者",
+    "発明",
+    "商標"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "patient"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S11-27",
+   "lesson": 11,
+   "scene": "L11",
+   "word": "estate",
+   "kind": "word",
+   "pos": "名",
+   "meaning": "土地・地所",
+   "phrases": "",
+   "example": [
+    [
+     "The ",
+     false
+    ],
+    [
+     "estate",
+     true
+    ],
+    [
+     " includes fields and a barn.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "その",
+     false
+    ],
+    [
+     "土地",
+     true
+    ],
+    [
+     "には畑と納屋が含まれる。",
+     false
+    ]
+   ],
+   "answers": [
+    "estate"
+   ],
+   "clause": "The estate includes fields and a barn",
+   "choice": "土地",
+   "wrong": [
+    "状態",
+    "村落",
+    "家"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "state"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S11-28",
+   "lesson": 11,
+   "scene": "L11",
+   "word": "property",
+   "kind": "word",
+   "pos": "名",
+   "meaning": "財産・所有物",
+   "phrases": "",
+   "example": [
+    [
+     "The land is private ",
+     false
+    ],
+    [
+     "property",
+     true
+    ],
+    [
+     ".",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "その土地は私有",
+     false
+    ],
+    [
+     "財産",
+     true
+    ],
+    [
+     "だ。",
+     false
+    ]
+   ],
+   "answers": [
+    "property"
+   ],
+   "clause": "The land is private property",
+   "choice": "財産",
+   "wrong": [
+    "適切さ",
+    "価格",
+    "道路"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "propriety"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S11-29",
+   "lesson": 11,
+   "scene": "L11",
+   "word": "barn",
+   "kind": "word",
+   "pos": "名",
+   "meaning": "納屋；畜舎",
+   "phrases": "",
+   "example": [
+    [
+     "Hay is stored in the ",
+     false
+    ],
+    [
+     "barn",
+     true
+    ],
+    [
+     ".",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "干し草は",
+     false
+    ],
+    [
+     "納屋",
+     true
+    ],
+    [
+     "に保管されている。",
+     false
+    ]
+   ],
+   "answers": [
+    "barn"
+   ],
+   "clause": "Hay is stored in the barn",
+   "choice": "納屋",
+   "wrong": [
+    "木の棒",
+    "作業場",
+    "畑"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "bar"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S11-30",
+   "lesson": 11,
+   "scene": "L11",
+   "word": "livestock",
+   "kind": "word",
+   "pos": "名",
+   "meaning": "家畜",
+   "phrases": "",
+   "example": [
+    [
+     "Livestock",
+     true
+    ],
+    [
+     " need clean water every day.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "家畜",
+     true
+    ],
+    [
+     "は毎日きれいな水を必要とする。",
+     false
+    ]
+   ],
+   "answers": [
+    "Livestock"
+   ],
+   "clause": "Livestock need clean water every day",
+   "choice": "家畜",
+   "wrong": [
+    "命",
+    "魚類",
+    "作物"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "life"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
    "id": "S12-01",
    "lesson": 12,
    "scene": "L12",
@@ -10462,7 +17266,7 @@ var DECK = {
    "choice": "量",
    "wrong": [
     "質",
-    "値段",
+    "長さ",
     "種類"
    ],
    "wrongTypes": [
@@ -10977,6 +17781,684 @@ var DECK = {
    ]
   },
   {
+   "id": "S12-14",
+   "lesson": 12,
+   "scene": "L12",
+   "word": "compete",
+   "kind": "word",
+   "pos": "動",
+   "meaning": "競争する・競う",
+   "phrases": "",
+   "example": [
+    [
+     "Small farms ",
+     false
+    ],
+    [
+     "compete",
+     true
+    ],
+    [
+     " with large companies.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "小さな農場は大きな会社と",
+     false
+    ],
+    [
+     "競争する",
+     true
+    ],
+    [
+     "。",
+     false
+    ]
+   ],
+   "answers": [
+    "compete"
+   ],
+   "clause": "Small farms compete with large companies",
+   "choice": "競争する",
+   "wrong": [
+    "完成する",
+    "売る",
+    "協力する"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "complete"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S12-15",
+   "lesson": 12,
+   "scene": "L12",
+   "word": "rival",
+   "kind": "word",
+   "pos": "名",
+   "meaning": "競争相手・ライバル",
+   "phrases": "",
+   "example": [
+    [
+     "The neighboring farm is a ",
+     false
+    ],
+    [
+     "rival",
+     true
+    ],
+    [
+     " of ours.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "近くの農場は私たちの",
+     false
+    ],
+    [
+     "競争相手",
+     true
+    ],
+    [
+     "だ。",
+     false
+    ]
+   ],
+   "answers": [
+    "rival"
+   ],
+   "clause": "The neighboring farm is a rival of ours",
+   "choice": "競争相手",
+   "wrong": [
+    "大きな川",
+    "大切な客",
+    "仕事の仲間"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "river"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S12-16",
+   "lesson": 12,
+   "scene": "L12",
+   "word": "comparable",
+   "kind": "word",
+   "pos": "形",
+   "meaning": "比較できる；同程度の",
+   "phrases": "",
+   "example": [
+    [
+     "The two kinds of rice are ",
+     false
+    ],
+    [
+     "comparable",
+     true
+    ],
+    [
+     " in taste.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "2種類の米は味の点で",
+     false
+    ],
+    [
+     "比較できる",
+     true
+    ],
+    [
+     "。",
+     false
+    ]
+   ],
+   "answers": [
+    "comparable"
+   ],
+   "clause": "The two kinds of rice are comparable in taste",
+   "choice": "比較できる",
+   "wrong": [
+    "とても快適な",
+    "かなり高価な",
+    "明らかに劣った"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "comfortable"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S12-17",
+   "lesson": 12,
+   "scene": "L12",
+   "word": "conservation",
+   "kind": "word",
+   "pos": "名",
+   "meaning": "保全・保護",
+   "phrases": "",
+   "example": [
+    [
+     "Soil ",
+     false
+    ],
+    [
+     "conservation",
+     true
+    ],
+    [
+     " protects future farms.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "土の",
+     false
+    ],
+    [
+     "保全",
+     true
+    ],
+    [
+     "は将来の農場を守る。",
+     false
+    ]
+   ],
+   "answers": [
+    "conservation"
+   ],
+   "clause": "Soil conservation protects future farms",
+   "choice": "保全",
+   "wrong": [
+    "会話",
+    "資源",
+    "開発"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "conversation"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S12-18",
+   "lesson": 12,
+   "scene": "L12",
+   "word": "budget",
+   "kind": "word",
+   "pos": "名",
+   "meaning": "予算",
+   "phrases": "",
+   "example": [
+    [
+     "Our ",
+     false
+    ],
+    [
+     "budget",
+     true
+    ],
+    [
+     " limits spending on new machines.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "私たちの",
+     false
+    ],
+    [
+     "予算",
+     true
+    ],
+    [
+     "は新しい機械への支出を制限する。",
+     false
+    ]
+   ],
+   "answers": [
+    "budget"
+   ],
+   "clause": "Our budget limits spending on new machines",
+   "choice": "予算",
+   "wrong": [
+    "バケツ",
+    "計画",
+    "貯金"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "bucket"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S12-19",
+   "lesson": 12,
+   "scene": "L12",
+   "word": "suppose",
+   "kind": "word",
+   "pos": "動",
+   "meaning": "思う；仮定する",
+   "phrases": "",
+   "example": [
+    [
+     "I ",
+     false
+    ],
+    [
+     "suppose",
+     true
+    ],
+    [
+     " organic food costs more.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "有機食品はもっと高いと",
+     false
+    ],
+    [
+     "思う",
+     true
+    ],
+    [
+     "。",
+     false
+    ]
+   ],
+   "answers": [
+    "suppose"
+   ],
+   "clause": "I suppose organic food costs more",
+   "choice": "思う",
+   "wrong": [
+    "支える",
+    "話す",
+    "知る"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "support"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S12-20",
+   "lesson": 12,
+   "scene": "L12",
+   "word": "consent",
+   "kind": "word",
+   "pos": "名",
+   "meaning": "同意・承諾",
+   "phrases": "",
+   "example": [
+    [
+     "Farmers gave ",
+     false
+    ],
+    [
+     "consent",
+     true
+    ],
+    [
+     " to the new plan.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "農家の人々は新しい計画に",
+     false
+    ],
+    [
+     "同意",
+     true
+    ],
+    [
+     "した。",
+     false
+    ]
+   ],
+   "answers": [
+    "consent"
+   ],
+   "clause": "Farmers gave consent to the new plan",
+   "choice": "同意",
+   "wrong": [
+    "内容",
+    "意見",
+    "反対"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "content"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S12-21",
+   "lesson": 12,
+   "scene": "L12",
+   "word": "refund",
+   "kind": "word",
+   "pos": "名",
+   "meaning": "返金・払い戻し",
+   "phrases": "",
+   "example": [
+    [
+     "She asked for a ",
+     false
+    ],
+    [
+     "refund",
+     true
+    ],
+    [
+     " for bad rice.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "彼女は悪い米の",
+     false
+    ],
+    [
+     "返金",
+     true
+    ],
+    [
+     "を求めた。",
+     false
+    ]
+   ],
+   "answers": [
+    "refund"
+   ],
+   "clause": "She asked for a refund for bad rice",
+   "choice": "返金",
+   "wrong": [
+    "基金",
+    "商品",
+    "割引"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "fund"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S12-22",
+   "lesson": 12,
+   "scene": "L12",
+   "word": "owe",
+   "kind": "word",
+   "pos": "動",
+   "meaning": "借りている・負っている",
+   "phrases": "",
+   "example": [
+    [
+     "The farm ",
+     false
+    ],
+    [
+     "owes",
+     true
+    ],
+    [
+     " money to the bank.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "その農場は銀行に金を",
+     false
+    ],
+    [
+     "借りている",
+     true
+    ],
+    [
+     "。",
+     false
+    ]
+   ],
+   "answers": [
+    "owes"
+   ],
+   "clause": "The farm owes money to the bank",
+   "choice": "借りている",
+   "wrong": [
+    "所有する",
+    "金を数える",
+    "金を貸す"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "own"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S12-23",
+   "lesson": 12,
+   "scene": "L12",
+   "word": "loan",
+   "kind": "word",
+   "pos": "名",
+   "meaning": "貸付・ローン",
+   "phrases": "",
+   "example": [
+    [
+     "A ",
+     false
+    ],
+    [
+     "loan",
+     true
+    ],
+    [
+     " helped them buy seeds.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "貸付",
+     true
+    ],
+    [
+     "が彼らの種子購入を助けた。",
+     false
+    ]
+   ],
+   "answers": [
+    "loan"
+   ],
+   "clause": "A loan helped them buy seeds",
+   "choice": "貸付",
+   "wrong": [
+    "芝生",
+    "現金",
+    "金庫"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "lawn"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S12-24",
+   "lesson": 12,
+   "scene": "L12",
+   "word": "debt",
+   "kind": "word",
+   "pos": "名",
+   "meaning": "借金・負債",
+   "phrases": "",
+   "example": [
+    [
+     "The farm reduced its ",
+     false
+    ],
+    [
+     "debt",
+     true
+    ],
+    [
+     " last year.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "その農場は昨年",
+     false
+    ],
+    [
+     "借金",
+     true
+    ],
+    [
+     "を減らした。",
+     false
+    ]
+   ],
+   "answers": [
+    "debt"
+   ],
+   "clause": "The farm reduced its debt last year",
+   "choice": "借金",
+   "wrong": [
+    "死",
+    "利息",
+    "利益額"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "death"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
    "id": "S13-01",
    "lesson": 13,
    "scene": "L13",
@@ -11082,7 +18564,7 @@ var DECK = {
    "choice": "身体の",
    "wrong": [
     "典型的な",
-    "精神の",
+    "化学の",
     "屋外の"
    ],
    "wrongTypes": [
@@ -11826,7 +19308,7 @@ var DECK = {
    "choice": "心の",
    "wrong": [
     "金属の",
-    "体の",
+    "経済的な",
     "社会的な"
    ],
    "wrongTypes": [
@@ -11895,6 +19377,796 @@ var DECK = {
     {
      "type": "形",
      "note": "sell"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S13-16",
+   "lesson": 13,
+   "scene": "L13",
+   "word": "bound",
+   "kind": "word",
+   "pos": "動",
+   "meaning": "跳ねる・跳ぶ",
+   "phrases": "",
+   "example": [
+    [
+     "The ball ",
+     false
+    ],
+    [
+     "bounded",
+     true
+    ],
+    [
+     " across the playground.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "ボールは遊び場を",
+     false
+    ],
+    [
+     "跳ねて",
+     true
+    ],
+    [
+     "進んだ。",
+     false
+    ]
+   ],
+   "answers": [
+    "bounded"
+   ],
+   "clause": "The ball bounded across the playground",
+   "choice": "跳ねる",
+   "wrong": [
+    "見つける",
+    "転がる",
+    "止まる"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "found"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S13-17",
+   "lesson": 13,
+   "scene": "L13",
+   "word": "obstacle",
+   "kind": "word",
+   "pos": "名",
+   "meaning": "障害・妨げ",
+   "phrases": "",
+   "example": [
+    [
+     "A low wall was an ",
+     false
+    ],
+    [
+     "obstacle",
+     true
+    ],
+    [
+     " in the game.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "低い壁がゲームの",
+     false
+    ],
+    [
+     "障害",
+     true
+    ],
+    [
+     "だった。",
+     false
+    ]
+   ],
+   "answers": [
+    "obstacle"
+   ],
+   "clause": "A low wall was an obstacle in the game",
+   "choice": "障害",
+   "wrong": [
+    "観察者",
+    "門扉",
+    "道具箱"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "observer"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S13-18",
+   "lesson": 13,
+   "scene": "L13",
+   "word": "transaction",
+   "kind": "word",
+   "pos": "名",
+   "meaning": "取引；やり取り",
+   "phrases": "",
+   "example": [
+    [
+     "Children practice numbers through a shop ",
+     false
+    ],
+    [
+     "transaction",
+     true
+    ],
+    [
+     ".",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "子どもたちは店の",
+     false
+    ],
+    [
+     "取引",
+     true
+    ],
+    [
+     "を通して数を練習する。",
+     false
+    ]
+   ],
+   "answers": [
+    "transaction"
+   ],
+   "clause": "Children practice numbers through a shop transaction",
+   "choice": "取引",
+   "wrong": [
+    "翻訳",
+    "品物",
+    "試合"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "translation"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S13-19",
+   "lesson": 13,
+   "scene": "L13",
+   "word": "irritate",
+   "kind": "word",
+   "pos": "動",
+   "meaning": "いら立たせる；刺激する",
+   "phrases": "",
+   "example": [
+    [
+     "Loud voices can ",
+     false
+    ],
+    [
+     "irritate",
+     true
+    ],
+    [
+     " young players.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "大きな声は若い選手を",
+     false
+    ],
+    [
+     "いら立たせる",
+     true
+    ],
+    [
+     "ことがある。",
+     false
+    ]
+   ],
+   "answers": [
+    "irritate"
+   ],
+   "clause": "Loud voices can irritate young players",
+   "choice": "いら立たせる",
+   "wrong": [
+    "すぐにまねる",
+    "黙らせる",
+    "喜ばせる"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "imitate"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S13-20",
+   "lesson": 13,
+   "scene": "L13",
+   "word": "disorder",
+   "kind": "word",
+   "pos": "名",
+   "meaning": "混乱；障害",
+   "phrases": "",
+   "example": [
+    [
+     "Too many toys caused ",
+     false
+    ],
+    [
+     "disorder",
+     true
+    ],
+    [
+     " in class.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "多すぎるおもちゃが教室に",
+     false
+    ],
+    [
+     "混乱",
+     true
+    ],
+    [
+     "を起こした。",
+     false
+    ]
+   ],
+   "answers": [
+    "disorder"
+   ],
+   "clause": "Too many toys caused disorder in class",
+   "choice": "混乱",
+   "wrong": [
+    "距離",
+    "けが",
+    "静けさ"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "distance"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S13-21",
+   "lesson": 13,
+   "scene": "L13",
+   "word": "namely",
+   "kind": "word",
+   "pos": "副",
+   "meaning": "すなわち・つまり",
+   "phrases": "",
+   "example": [
+    [
+     "One skill matters, ",
+     false
+    ],
+    [
+     "namely",
+     true
+    ],
+    [
+     " sharing with others.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "一つの技能、",
+     false
+    ],
+    [
+     "すなわち",
+     true
+    ],
+    [
+     "他者と分け合うことが大切だ。",
+     false
+    ]
+   ],
+   "answers": [
+    "namely"
+   ],
+   "clause": "namely sharing with others",
+   "choice": "すなわち",
+   "wrong": [
+    "ほとんど",
+    "本当に",
+    "最初に"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "nearly"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S13-22",
+   "lesson": 13,
+   "scene": "L13",
+   "word": "gravity",
+   "kind": "word",
+   "pos": "名",
+   "meaning": "重力・引力",
+   "phrases": "",
+   "example": [
+    [
+     "Gravity",
+     true
+    ],
+    [
+     " pulls the ball back down.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "重力",
+     true
+    ],
+    [
+     "はボールを下へ引く。",
+     false
+    ]
+   ],
+   "answers": [
+    "Gravity"
+   ],
+   "clause": "Gravity pulls the ball back down",
+   "choice": "重力",
+   "wrong": [
+    "墓",
+    "速度",
+    "宇宙"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "grave"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S13-23",
+   "lesson": 13,
+   "scene": "L13",
+   "word": "emission",
+   "kind": "word",
+   "pos": "名",
+   "meaning": "排出・放出",
+   "phrases": "",
+   "example": [
+    [
+     "Gas ",
+     false
+    ],
+    [
+     "emission",
+     true
+    ],
+    [
+     " from the toy car is zero.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "おもちゃの車からのガス",
+     false
+    ],
+    [
+     "排出",
+     true
+    ],
+    [
+     "はゼロだ。",
+     false
+    ]
+   ],
+   "answers": [
+    "emission"
+   ],
+   "clause": "Gas emission from the toy car is zero",
+   "choice": "排出",
+   "wrong": [
+    "任務",
+    "音",
+    "熱"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "mission"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S13-24",
+   "lesson": 13,
+   "scene": "L13",
+   "word": "quit",
+   "kind": "word",
+   "pos": "動",
+   "meaning": "やめる・辞める",
+   "phrases": "",
+   "example": [
+    [
+     "He ",
+     false
+    ],
+    [
+     "quit",
+     true
+    ],
+    [
+     " the game before lunch.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "彼は昼食前にゲームを",
+     false
+    ],
+    [
+     "やめた",
+     true
+    ],
+    [
+     "。",
+     false
+    ]
+   ],
+   "answers": [
+    "quit"
+   ],
+   "clause": "He quit the game before lunch",
+   "choice": "やめる",
+   "wrong": [
+    "静かにする",
+    "遊ぶ",
+    "続ける"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "quiet"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S13-25",
+   "lesson": 13,
+   "scene": "L13",
+   "word": "retire",
+   "kind": "word",
+   "pos": "動",
+   "meaning": "引退する；退職する",
+   "phrases": "",
+   "example": [
+    [
+     "The coach will ",
+     false
+    ],
+    [
+     "retire",
+     true
+    ],
+    [
+     " this spring.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "コーチはこの春",
+     false
+    ],
+    [
+     "引退する",
+     true
+    ],
+    [
+     "。",
+     false
+    ]
+   ],
+   "answers": [
+    "retire"
+   ],
+   "clause": "The coach will retire this spring",
+   "choice": "引退する",
+   "wrong": [
+    "疲れる",
+    "眠る",
+    "働く"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "tire"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S13-26",
+   "lesson": 13,
+   "scene": "L13",
+   "word": "resign",
+   "kind": "word",
+   "pos": "動",
+   "meaning": "辞任する・辞める",
+   "phrases": "",
+   "example": [
+    [
+     "She ",
+     false
+    ],
+    [
+     "resigned",
+     true
+    ],
+    [
+     " as club leader yesterday.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "彼女は昨日クラブのリーダーを",
+     false
+    ],
+    [
+     "辞任した",
+     true
+    ],
+    [
+     "。",
+     false
+    ]
+   ],
+   "answers": [
+    "resigned"
+   ],
+   "clause": "She resigned as club leader yesterday",
+   "choice": "辞任する",
+   "wrong": [
+    "設計する",
+    "選ぶ",
+    "残る"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "design"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S13-27",
+   "lesson": 13,
+   "scene": "L13",
+   "word": "dismiss",
+   "kind": "word",
+   "pos": "動",
+   "meaning": "解雇する；退ける",
+   "phrases": "",
+   "example": [
+    [
+     "The school ",
+     false
+    ],
+    [
+     "dismissed",
+     true
+    ],
+    [
+     " the coach after the game.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "学校は試合の後コーチを",
+     false
+    ],
+    [
+     "解雇した",
+     true
+    ],
+    [
+     "。",
+     false
+    ]
+   ],
+   "answers": [
+    "dismissed"
+   ],
+   "clause": "The school dismissed the coach after the game",
+   "choice": "解雇する",
+   "wrong": [
+    "見逃す",
+    "ほめる",
+    "呼ぶ"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "miss"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S13-28",
+   "lesson": 13,
+   "scene": "L13",
+   "word": "electricity",
+   "kind": "word",
+   "pos": "名",
+   "meaning": "電気",
+   "phrases": "",
+   "example": [
+    [
+     "Electricity",
+     true
+    ],
+    [
+     " powers the classroom lights.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "電気",
+     true
+    ],
+    [
+     "は教室の明かりに力を与える。",
+     false
+    ]
+   ],
+   "answers": [
+    "Electricity"
+   ],
+   "clause": "Electricity powers the classroom lights",
+   "choice": "電気",
+   "wrong": [
+    "電子",
+    "電池",
+    "熱量"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "electron"
     },
     {
      "type": "文脈",
@@ -12519,6 +20791,254 @@ var DECK = {
    ]
   },
   {
+   "id": "S14-11",
+   "lesson": 14,
+   "scene": "L14",
+   "word": "doubt",
+   "kind": "word",
+   "pos": "名",
+   "meaning": "疑い・疑問",
+   "phrases": "",
+   "example": [
+    [
+     "She had a ",
+     false
+    ],
+    [
+     "doubt",
+     true
+    ],
+    [
+     " about the game rule.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "彼女はゲームの規則に",
+     false
+    ],
+    [
+     "疑い",
+     true
+    ],
+    [
+     "を持っていた。",
+     false
+    ]
+   ],
+   "answers": [
+    "doubt"
+   ],
+   "clause": "She had a doubt about the game rule",
+   "choice": "疑い",
+   "wrong": [
+    "二重",
+    "理由",
+    "確信"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "double"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S14-12",
+   "lesson": 14,
+   "scene": "L14",
+   "word": "anxious",
+   "kind": "word",
+   "pos": "形",
+   "meaning": "心配な・不安な",
+   "phrases": "",
+   "example": [
+    [
+     "The child felt ",
+     false
+    ],
+    [
+     "anxious",
+     true
+    ],
+    [
+     " before the game.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "子どもはゲームの前に",
+     false
+    ],
+    [
+     "不安だった",
+     true
+    ],
+    [
+     "。",
+     false
+    ]
+   ],
+   "answers": [
+    "anxious"
+   ],
+   "clause": "The child felt anxious before the game",
+   "choice": "心配な",
+   "wrong": [
+    "古代の",
+    "かなり弱い",
+    "落ち着いた"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "ancient"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S14-13",
+   "lesson": 14,
+   "scene": "L14",
+   "word": "correct",
+   "kind": "word",
+   "pos": "形",
+   "meaning": "正しい・正確な",
+   "phrases": "",
+   "example": [
+    [
+     "Choose the ",
+     false
+    ],
+    [
+     "correct",
+     true
+    ],
+    [
+     " card for the game.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "ゲームに",
+     false
+    ],
+    [
+     "正しい",
+     true
+    ],
+    [
+     "カードを選んでください。",
+     false
+    ]
+   ],
+   "answers": [
+    "correct"
+   ],
+   "clause": "Choose the correct card for the game",
+   "choice": "正しい",
+   "wrong": [
+    "直接の",
+    "楽しい",
+    "間違った"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "direct"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S14-14",
+   "lesson": 14,
+   "scene": "L14",
+   "word": "appropriate",
+   "kind": "word",
+   "pos": "形",
+   "meaning": "適切な・ふさわしい",
+   "phrases": "",
+   "example": [
+    [
+     "Use ",
+     false
+    ],
+    [
+     "appropriate",
+     true
+    ],
+    [
+     " words during play.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "遊びの間は",
+     false
+    ],
+    [
+     "適切な",
+     true
+    ],
+    [
+     "言葉を使いなさい。",
+     false
+    ]
+   ],
+   "answers": [
+    "appropriate"
+   ],
+   "clause": "Use appropriate words during play",
+   "choice": "適切な",
+   "wrong": [
+    "反対の",
+    "難しい",
+    "不適切な"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "opposite"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
    "id": "S15-01",
    "lesson": 15,
    "scene": "L15",
@@ -12737,7 +21257,7 @@ var DECK = {
    "wrong": [
     "カーテン",
     "全ての",
-    "珍しい"
+    "古い"
    ],
    "wrongTypes": [
     {
@@ -12985,7 +21505,7 @@ var DECK = {
    "wrong": [
     "多数",
     "若さ",
-    "種類"
+    "速さ"
    ],
    "wrongTypes": [
     {
@@ -13414,7 +21934,7 @@ var DECK = {
    "choice": "間隔",
    "wrong": [
     "内部",
-    "時期",
+    "回数",
     "終わり"
    ],
    "wrongTypes": [
@@ -13619,6 +22139,626 @@ var DECK = {
    ]
   },
   {
+   "id": "S15-19",
+   "lesson": 15,
+   "scene": "L15",
+   "word": "soil",
+   "kind": "word",
+   "pos": "名",
+   "meaning": "土・土壌",
+   "phrases": "",
+   "example": [
+    [
+     "Bamboo grows fast in rich ",
+     false
+    ],
+    [
+     "soil",
+     true
+    ],
+    [
+     ".",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "竹は豊かな",
+     false
+    ],
+    [
+     "土",
+     true
+    ],
+    [
+     "で速く育つ。",
+     false
+    ]
+   ],
+   "answers": [
+    "soil"
+   ],
+   "clause": "Bamboo grows fast in rich soil",
+   "choice": "土",
+   "wrong": [
+    "油",
+    "根",
+    "砂"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "oil"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S15-20",
+   "lesson": 15,
+   "scene": "L15",
+   "word": "usual",
+   "kind": "word",
+   "pos": "形",
+   "meaning": "いつもの・通常の",
+   "phrases": "",
+   "example": [
+    [
+     "The ",
+     false
+    ],
+    [
+     "usual",
+     true
+    ],
+    [
+     " height of bamboo is surprising.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "竹の",
+     false
+    ],
+    [
+     "いつもの",
+     true
+    ],
+    [
+     "高さは驚くほどだ。",
+     false
+    ]
+   ],
+   "answers": [
+    "usual"
+   ],
+   "clause": "The usual height of bamboo is surprising",
+   "choice": "いつもの",
+   "wrong": [
+    "役立つ",
+    "大きな",
+    "新しい"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "useful"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S15-21",
+   "lesson": 15,
+   "scene": "L15",
+   "word": "uncertain",
+   "kind": "word",
+   "pos": "形",
+   "meaning": "不確かな・はっきりしない",
+   "phrases": "",
+   "example": [
+    [
+     "The flowering year is still ",
+     false
+    ],
+    [
+     "uncertain",
+     true
+    ],
+    [
+     ".",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "花の咲く年はまだ",
+     false
+    ],
+    [
+     "不確か",
+     true
+    ],
+    [
+     "だ。",
+     false
+    ]
+   ],
+   "answers": [
+    "uncertain"
+   ],
+   "clause": "The flowering year is still uncertain",
+   "choice": "不確かな",
+   "wrong": [
+    "まだ遠い",
+    "不安定な",
+    "明らかな"
+   ],
+   "wrongTypes": [
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "形",
+     "note": "unstable"
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S15-22",
+   "lesson": 15,
+   "scene": "L15",
+   "word": "guarantee",
+   "kind": "word",
+   "pos": "動",
+   "meaning": "保証する・請け合う",
+   "phrases": "",
+   "example": [
+    [
+     "No one can ",
+     false
+    ],
+    [
+     "guarantee",
+     true
+    ],
+    [
+     " yearly bamboo flowering.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "竹の毎年の開花を",
+     false
+    ],
+    [
+     "保証する",
+     true
+    ],
+    [
+     "ことは誰にもできない。",
+     false
+    ]
+   ],
+   "answers": [
+    "guarantee"
+   ],
+   "clause": "No one can guarantee yearly bamboo flowering",
+   "choice": "保証する",
+   "wrong": [
+    "番人",
+    "予想する",
+    "疑う"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "guardian"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S15-23",
+   "lesson": 15,
+   "scene": "L15",
+   "word": "confirm",
+   "kind": "word",
+   "pos": "動",
+   "meaning": "確認する・確かめる",
+   "phrases": "",
+   "example": [
+    [
+     "Scientists ",
+     false
+    ],
+    [
+     "confirmed",
+     true
+    ],
+    [
+     " the bamboo age.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "科学者は竹の年齢を",
+     false
+    ],
+    [
+     "確認した",
+     true
+    ],
+    [
+     "。",
+     false
+    ]
+   ],
+   "answers": [
+    "confirmed"
+   ],
+   "clause": "Scientists confirmed the bamboo age",
+   "choice": "確認する",
+   "wrong": [
+    "形作る",
+    "記録する",
+    "否定する"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "form"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S15-24",
+   "lesson": 15,
+   "scene": "L15",
+   "word": "convince",
+   "kind": "word",
+   "pos": "動",
+   "meaning": "納得させる・確信させる",
+   "phrases": "",
+   "example": [
+    [
+     "The data ",
+     false
+    ],
+    [
+     "convinced",
+     true
+    ],
+    [
+     " us bamboo is special.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "データは竹が特別だと私たちを",
+     false
+    ],
+    [
+     "納得させた",
+     true
+    ],
+    [
+     "。",
+     false
+    ]
+   ],
+   "answers": [
+    "convinced"
+   ],
+   "clause": "The data convinced us bamboo is special",
+   "choice": "納得させる",
+   "wrong": [
+    "運ぶ",
+    "示す",
+    "疑わせる"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "convey"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S15-25",
+   "lesson": 15,
+   "scene": "L15",
+   "word": "persuade",
+   "kind": "word",
+   "pos": "動",
+   "meaning": "説得する；促す",
+   "phrases": "",
+   "example": [
+    [
+     "She ",
+     false
+    ],
+    [
+     "persuaded",
+     true
+    ],
+    [
+     " us to plant bamboo.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "彼女は私たちに竹を植えるよう",
+     false
+    ],
+    [
+     "説得した",
+     true
+    ],
+    [
+     "。",
+     false
+    ]
+   ],
+   "answers": [
+    "persuaded"
+   ],
+   "clause": "She persuaded us to plant bamboo",
+   "choice": "説得する",
+   "wrong": [
+    "追い求める",
+    "伝える",
+    "止める"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "pursue"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S15-26",
+   "lesson": 15,
+   "scene": "L15",
+   "word": "classify",
+   "kind": "word",
+   "pos": "動",
+   "meaning": "分類する・分ける",
+   "phrases": "",
+   "example": [
+    [
+     "Scientists ",
+     false
+    ],
+    [
+     "classify",
+     true
+    ],
+    [
+     " bamboo by its flowers.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "科学者は竹を花によって",
+     false
+    ],
+    [
+     "分類する",
+     true
+    ],
+    [
+     "。",
+     false
+    ]
+   ],
+   "answers": [
+    "classify"
+   ],
+   "clause": "Scientists classify bamboo by its flowers",
+   "choice": "分類する",
+   "wrong": [
+    "明らかにする",
+    "名前をつける",
+    "集める"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "clarify"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S15-27",
+   "lesson": 15,
+   "scene": "L15",
+   "word": "phase",
+   "kind": "word",
+   "pos": "名",
+   "meaning": "段階・局面",
+   "phrases": "",
+   "example": [
+    [
+     "Flowering is a rare ",
+     false
+    ],
+    [
+     "phase",
+     true
+    ],
+    [
+     " for bamboo.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "開花は竹にとってまれな",
+     false
+    ],
+    [
+     "段階",
+     true
+    ],
+    [
+     "だ。",
+     false
+    ]
+   ],
+   "answers": [
+    "phase"
+   ],
+   "clause": "Flowering is a rare phase for bamboo",
+   "choice": "段階",
+   "wrong": [
+    "顔",
+    "姿",
+    "色"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "face"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S15-28",
+   "lesson": 15,
+   "scene": "L15",
+   "word": "strike",
+   "kind": "word",
+   "pos": "動",
+   "meaning": "打つ；襲う",
+   "phrases": "",
+   "example": [
+    [
+     "Lightning may ",
+     false
+    ],
+    [
+     "strike",
+     true
+    ],
+    [
+     " tall bamboo.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "雷が高い竹を",
+     false
+    ],
+    [
+     "打つ",
+     true
+    ],
+    [
+     "ことがある。",
+     false
+    ]
+   ],
+   "answers": [
+    "strike"
+   ],
+   "clause": "Lightning may strike tall bamboo",
+   "choice": "打つ",
+   "wrong": [
+    "伸ばす",
+    "倒す",
+    "守る"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "stretch"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
    "id": "S16-01",
    "lesson": 16,
    "scene": "L16",
@@ -13786,7 +22926,7 @@ var DECK = {
    "choice": "場所",
    "wrong": [
     "休暇",
-    "気候",
+    "季節",
     "大きさ"
    ],
    "wrongTypes": [
@@ -14279,7 +23419,7 @@ var DECK = {
    "wrong": [
     "攻撃する",
     "追い払う",
-    "食べる"
+    "壊す"
    ],
    "wrongTypes": [
     {
@@ -14697,7 +23837,7 @@ var DECK = {
    "wrong": [
     "感じる",
     "育てる",
-    "守る"
+    "洗う"
    ],
    "wrongTypes": [
     {
@@ -14883,7 +24023,7 @@ var DECK = {
    "wrong": [
     "仮定する",
     "生産する",
-    "保存する"
+    "輸送する"
    ],
    "wrongTypes": [
     {
@@ -15181,7 +24321,7 @@ var DECK = {
    "wrong": [
     "減少",
     "けが",
-    "死"
+    "薬"
    ],
    "wrongTypes": [
     {
@@ -15483,7 +24623,7 @@ var DECK = {
    "wrong": [
     "占める",
     "終わる",
-    "続く"
+    "止まる"
    ],
    "wrongTypes": [
     {
@@ -15551,6 +24691,738 @@ var DECK = {
     {
      "type": "形",
      "note": "boom"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S16-33",
+   "lesson": 16,
+   "scene": "L16",
+   "word": "numerous",
+   "kind": "word",
+   "pos": "形",
+   "meaning": "多数の・数多くの",
+   "phrases": "",
+   "example": [
+    [
+     "Numerous",
+     true
+    ],
+    [
+     " bamboo shoots appeared in spring.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "春に",
+     false
+    ],
+    [
+     "多数の",
+     true
+    ],
+    [
+     "竹の子が現れた。",
+     false
+    ]
+   ],
+   "answers": [
+    "Numerous"
+   ],
+   "clause": "Numerous bamboo shoots appeared in spring",
+   "choice": "多数の",
+   "wrong": [
+    "数字の",
+    "重い",
+    "少数の"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "numeral"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S16-34",
+   "lesson": 16,
+   "scene": "L16",
+   "word": "available",
+   "kind": "word",
+   "pos": "形",
+   "meaning": "利用できる・入手できる",
+   "phrases": "",
+   "example": [
+    [
+     "Bamboo fiber is ",
+     false
+    ],
+    [
+     "available",
+     true
+    ],
+    [
+     " for making cloth.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "竹繊維は布作りに",
+     false
+    ],
+    [
+     "利用できる",
+     true
+    ],
+    [
+     "。",
+     false
+    ]
+   ],
+   "answers": [
+    "available"
+   ],
+   "clause": "Bamboo fiber is available for making cloth",
+   "choice": "利用できる",
+   "wrong": [
+    "価値のある",
+    "安く買える",
+    "不足した"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "valuable"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S16-35",
+   "lesson": 16,
+   "scene": "L16",
+   "word": "deforestation",
+   "kind": "word",
+   "pos": "名",
+   "meaning": "森林破壊・伐採",
+   "phrases": "",
+   "example": [
+    [
+     "Deforestation",
+     true
+    ],
+    [
+     " threatens bamboo forests too.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "森林破壊",
+     true
+    ],
+    [
+     "は竹林も脅かす。",
+     false
+    ]
+   ],
+   "answers": [
+    "Deforestation"
+   ],
+   "clause": "Deforestation threatens bamboo forests too",
+   "choice": "森林破壊",
+   "wrong": [
+    "装飾",
+    "開発",
+    "植林"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "decoration"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S16-36",
+   "lesson": 16,
+   "scene": "L16",
+   "word": "starve",
+   "kind": "word",
+   "pos": "動",
+   "meaning": "飢える・餓死する",
+   "phrases": "",
+   "example": [
+    [
+     "Animals may ",
+     false
+    ],
+    [
+     "starve",
+     true
+    ],
+    [
+     " after bamboo dies.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "竹が枯れた後、動物は",
+     false
+    ],
+    [
+     "飢える",
+     true
+    ],
+    [
+     "ことがある。",
+     false
+    ]
+   ],
+   "answers": [
+    "starve"
+   ],
+   "clause": "Animals may starve after bamboo dies",
+   "choice": "飢える",
+   "wrong": [
+    "始める",
+    "弱る",
+    "飲む"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "start"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S16-37",
+   "lesson": 16,
+   "scene": "L16",
+   "word": "estimate",
+   "kind": "word",
+   "pos": "動",
+   "meaning": "推定する・見積もる",
+   "phrases": "",
+   "example": [
+    [
+     "We ",
+     false
+    ],
+    [
+     "estimate",
+     true
+    ],
+    [
+     " the bamboo height from this photo.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "私たちはこの写真から竹の高さを",
+     false
+    ],
+    [
+     "推定する",
+     true
+    ],
+    [
+     "。",
+     false
+    ]
+   ],
+   "answers": [
+    "estimate"
+   ],
+   "clause": "We estimate the bamboo height from this photo",
+   "choice": "推定する",
+   "wrong": [
+    "述べる",
+    "数える",
+    "決める"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "state"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S16-38",
+   "lesson": 16,
+   "scene": "L16",
+   "word": "underestimate",
+   "kind": "word",
+   "pos": "動",
+   "meaning": "過小評価する・低く見る",
+   "phrases": "",
+   "example": [
+    [
+     "Do not ",
+     false
+    ],
+    [
+     "underestimate",
+     true
+    ],
+    [
+     " bamboo growth speed.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "竹の成長速度を",
+     false
+    ],
+    [
+     "過小評価する",
+     true
+    ],
+    [
+     "な。",
+     false
+    ]
+   ],
+   "answers": [
+    "underestimate"
+   ],
+   "clause": "Do not underestimate bamboo growth speed",
+   "choice": "過小評価する",
+   "wrong": [
+    "理解する",
+    "無視する",
+    "高く見る"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "understand"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S16-39",
+   "lesson": 16,
+   "scene": "L16",
+   "word": "store",
+   "kind": "word",
+   "pos": "動",
+   "meaning": "蓄える・保存する",
+   "phrases": "",
+   "example": [
+    [
+     "Bamboo roots ",
+     false
+    ],
+    [
+     "store",
+     true
+    ],
+    [
+     " water underground.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "竹の根は地下に水を",
+     false
+    ],
+    [
+     "蓄える",
+     true
+    ],
+    [
+     "。",
+     false
+    ]
+   ],
+   "answers": [
+    "store"
+   ],
+   "clause": "Bamboo roots store water underground",
+   "choice": "蓄える",
+   "wrong": [
+    "売る",
+    "止める",
+    "使う"
+   ],
+   "wrongTypes": [
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "形",
+     "note": "stop"
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S16-40",
+   "lesson": 16,
+   "scene": "L16",
+   "word": "obey",
+   "kind": "word",
+   "pos": "動",
+   "meaning": "従う・守る",
+   "phrases": "",
+   "example": [
+    [
+     "Workers ",
+     false
+    ],
+    [
+     "obey",
+     true
+    ],
+    [
+     " forest safety rules.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "労働者は森の安全規則を",
+     false
+    ],
+    [
+     "守る",
+     true
+    ],
+    [
+     "。",
+     false
+    ]
+   ],
+   "answers": [
+    "obey"
+   ],
+   "clause": "Workers obey forest safety rules",
+   "choice": "従う",
+   "wrong": [
+    "観察する",
+    "従わせる",
+    "破る"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "observe"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S16-41",
+   "lesson": 16,
+   "scene": "L16",
+   "word": "drought",
+   "kind": "word",
+   "pos": "名",
+   "meaning": "干ばつ・日照り",
+   "phrases": "",
+   "example": [
+    [
+     "A long ",
+     false
+    ],
+    [
+     "drought",
+     true
+    ],
+    [
+     " dried the bamboo grove.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "長い",
+     false
+    ],
+    [
+     "干ばつ",
+     true
+    ],
+    [
+     "が竹林を乾かした。",
+     false
+    ]
+   ],
+   "answers": [
+    "drought"
+   ],
+   "clause": "A long drought dried the bamboo grove",
+   "choice": "干ばつ",
+   "wrong": [
+    "疑い",
+    "火事",
+    "雨"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "doubt"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S16-42",
+   "lesson": 16,
+   "scene": "L16",
+   "word": "illness",
+   "kind": "word",
+   "pos": "名",
+   "meaning": "病気・疾患",
+   "phrases": "",
+   "example": [
+    [
+     "Poor food can cause ",
+     false
+    ],
+    [
+     "illness",
+     true
+    ],
+    [
+     " in animals.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "悪い食べ物は動物に",
+     false
+    ],
+    [
+     "病気",
+     true
+    ],
+    [
+     "を引き起こすことがある。",
+     false
+    ]
+   ],
+   "answers": [
+    "illness"
+   ],
+   "clause": "Poor food can cause illness in animals",
+   "choice": "病気",
+   "wrong": [
+    "静けさ",
+    "熱",
+    "健康"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "stillness"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S16-43",
+   "lesson": 16,
+   "scene": "L16",
+   "word": "frighten",
+   "kind": "word",
+   "pos": "動",
+   "meaning": "怖がらせる・驚かす",
+   "phrases": "",
+   "example": [
+    [
+     "Loud cutting sounds may ",
+     false
+    ],
+    [
+     "frighten",
+     true
+    ],
+    [
+     " forest animals.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "大きな伐採音は森の動物を",
+     false
+    ],
+    [
+     "怖がらせる",
+     true
+    ],
+    [
+     "ことがある。",
+     false
+    ]
+   ],
+   "answers": [
+    "frighten"
+   ],
+   "clause": "Loud cutting sounds may frighten forest animals",
+   "choice": "怖がらせる",
+   "wrong": [
+    "明るくする",
+    "逃がす",
+    "安心させる"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "brighten"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S16-44",
+   "lesson": 16,
+   "scene": "L16",
+   "word": "terrify",
+   "kind": "word",
+   "pos": "動",
+   "meaning": "ひどく怖がらせる",
+   "phrases": "",
+   "example": [
+    [
+     "Fire can ",
+     false
+    ],
+    [
+     "terrify",
+     true
+    ],
+    [
+     " animals in bamboo forests.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "火は竹林の動物を",
+     false
+    ],
+    [
+     "ひどく怖がらせる",
+     true
+    ],
+    [
+     "ことがある。",
+     false
+    ]
+   ],
+   "answers": [
+    "terrify"
+   ],
+   "clause": "Fire can terrify animals in bamboo forests",
+   "choice": "ひどく怖がらせる",
+   "wrong": [
+    "しっかり確かめる",
+    "ひどく傷つける",
+    "すっかり安心させる"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "verify"
     },
     {
      "type": "文脈",
@@ -15785,7 +25657,7 @@ var DECK = {
    "wrong": [
     "重い",
     "全ての",
-    "甘い"
+    "大きな"
    ],
    "wrongTypes": [
     {
@@ -16465,6 +26337,626 @@ var DECK = {
     {
      "type": "形",
      "note": "snowy"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S17-16",
+   "lesson": 17,
+   "scene": "L17",
+   "word": "disturb",
+   "kind": "word",
+   "pos": "動",
+   "meaning": "邪魔する；乱す",
+   "phrases": "",
+   "example": [
+    [
+     "Noise may ",
+     false
+    ],
+    [
+     "disturb",
+     true
+    ],
+    [
+     " your sleep after meals.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "騒音は食後の睡眠を",
+     false
+    ],
+    [
+     "邪魔する",
+     true
+    ],
+    [
+     "ことがある。",
+     false
+    ]
+   ],
+   "answers": [
+    "disturb"
+   ],
+   "clause": "Noise may disturb your sleep after meals",
+   "choice": "邪魔する",
+   "wrong": [
+    "配る",
+    "止める",
+    "支える"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "distribute"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S17-17",
+   "lesson": 17,
+   "scene": "L17",
+   "word": "interfere",
+   "kind": "word",
+   "pos": "動",
+   "meaning": "干渉する・妨げる",
+   "phrases": "",
+   "example": [
+    [
+     "Stress can ",
+     false
+    ],
+    [
+     "interfere",
+     true
+    ],
+    [
+     " with digestion.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "ストレスは消化を",
+     false
+    ],
+    [
+     "妨げる",
+     true
+    ],
+    [
+     "ことがある。",
+     false
+    ]
+   ],
+   "answers": [
+    "interfere"
+   ],
+   "clause": "Stress can interfere with digestion",
+   "choice": "干渉する",
+   "wrong": [
+    "接続する",
+    "変える",
+    "助ける"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "interface"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S17-18",
+   "lesson": 17,
+   "scene": "L17",
+   "word": "interrupt",
+   "kind": "word",
+   "pos": "動",
+   "meaning": "中断する・遮る",
+   "phrases": "",
+   "example": [
+    [
+     "Pain ",
+     false
+    ],
+    [
+     "interrupted",
+     true
+    ],
+    [
+     " his sleep last night.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "痛みが昨夜彼の睡眠を",
+     false
+    ],
+    [
+     "中断した",
+     true
+    ],
+    [
+     "。",
+     false
+    ]
+   ],
+   "answers": [
+    "interrupted"
+   ],
+   "clause": "Pain interrupted his sleep last night",
+   "choice": "中断する",
+   "wrong": [
+    "解釈する",
+    "話す",
+    "続ける"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "interpret"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S17-19",
+   "lesson": 17,
+   "scene": "L17",
+   "word": "digest",
+   "kind": "word",
+   "pos": "動",
+   "meaning": "消化する",
+   "phrases": "",
+   "example": [
+    [
+     "The stomach ",
+     false
+    ],
+    [
+     "digests",
+     true
+    ],
+    [
+     " food with acid.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "胃は酸で食べ物を",
+     false
+    ],
+    [
+     "消化する",
+     true
+    ],
+    [
+     "。",
+     false
+    ]
+   ],
+   "answers": [
+    "digests"
+   ],
+   "clause": "The stomach digests food with acid",
+   "choice": "消化する",
+   "wrong": [
+    "提案する",
+    "運ぶ",
+    "吐く"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "suggest"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S17-20",
+   "lesson": 17,
+   "scene": "L17",
+   "word": "appetite",
+   "kind": "word",
+   "pos": "名",
+   "meaning": "食欲",
+   "phrases": "",
+   "example": [
+    [
+     "Lemon water may improve your ",
+     false
+    ],
+    [
+     "appetite",
+     true
+    ],
+    [
+     ".",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "レモン水は",
+     false
+    ],
+    [
+     "食欲",
+     true
+    ],
+    [
+     "を改善することがある。",
+     false
+    ]
+   ],
+   "answers": [
+    "appetite"
+   ],
+   "clause": "Lemon water may improve your appetite",
+   "choice": "食欲",
+   "wrong": [
+    "りんご",
+    "体重",
+    "味"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "apple"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S17-21",
+   "lesson": 17,
+   "scene": "L17",
+   "word": "thrill",
+   "kind": "word",
+   "pos": "名",
+   "meaning": "興奮・ぞくぞく感",
+   "phrases": "",
+   "example": [
+    [
+     "The sour taste gave a small ",
+     false
+    ],
+    [
+     "thrill",
+     true
+    ],
+    [
+     ".",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "酸っぱい味が小さな",
+     false
+    ],
+    [
+     "興奮",
+     true
+    ],
+    [
+     "を与えた。",
+     false
+    ]
+   ],
+   "answers": [
+    "thrill"
+   ],
+   "clause": "The sour taste gave a small thrill",
+   "choice": "興奮",
+   "wrong": [
+    "糸",
+    "驚き",
+    "喜び"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "thread"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S17-22",
+   "lesson": 17,
+   "scene": "L17",
+   "word": "sharp",
+   "kind": "word",
+   "pos": "形",
+   "meaning": "鋭い；強い",
+   "phrases": "",
+   "example": [
+    [
+     "Use a ",
+     false
+    ],
+    [
+     "sharp",
+     true
+    ],
+    [
+     " knife to cut lemons.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "レモンを切るのに",
+     false
+    ],
+    [
+     "鋭い",
+     true
+    ],
+    [
+     "ナイフを使いなさい。",
+     false
+    ]
+   ],
+   "answers": [
+    "sharp"
+   ],
+   "clause": "Use a sharp knife to cut lemons",
+   "choice": "鋭い",
+   "wrong": [
+    "短い",
+    "大きい",
+    "丸い"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "short"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S17-23",
+   "lesson": 17,
+   "scene": "L17",
+   "word": "sore",
+   "kind": "word",
+   "pos": "形",
+   "meaning": "痛い・ひりひりする",
+   "phrases": "",
+   "example": [
+    [
+     "His throat felt ",
+     false
+    ],
+    [
+     "sore",
+     true
+    ],
+    [
+     " after coughing.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "咳の後、彼の喉は",
+     false
+    ],
+    [
+     "痛く",
+     true
+    ],
+    [
+     "感じた。",
+     false
+    ]
+   ],
+   "answers": [
+    "sore"
+   ],
+   "clause": "His throat felt sore after coughing",
+   "choice": "痛い",
+   "wrong": [
+    "確かな",
+    "弱い",
+    "楽な"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "sure"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S17-24",
+   "lesson": 17,
+   "scene": "L17",
+   "word": "distress",
+   "kind": "word",
+   "pos": "名",
+   "meaning": "苦痛；悩み",
+   "phrases": "",
+   "example": [
+    [
+     "Stomach ",
+     false
+    ],
+    [
+     "distress",
+     true
+    ],
+    [
+     " kept her awake.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "胃の",
+     false
+    ],
+    [
+     "苦痛",
+     true
+    ],
+    [
+     "で彼女は眠れなかった。",
+     false
+    ]
+   ],
+   "answers": [
+    "distress"
+   ],
+   "clause": "Stomach distress kept her awake",
+   "choice": "苦痛",
+   "wrong": [
+    "ドレス",
+    "希望",
+    "安心"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "dress"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S17-25",
+   "lesson": 17,
+   "scene": "L17",
+   "word": "yawn",
+   "kind": "word",
+   "pos": "動",
+   "meaning": "あくびをする",
+   "phrases": "",
+   "example": [
+    [
+     "He ",
+     false
+    ],
+    [
+     "yawned",
+     true
+    ],
+    [
+     " after a sleepless night.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "彼は眠れない夜の後",
+     false
+    ],
+    [
+     "あくびをした",
+     true
+    ],
+    [
+     "。",
+     false
+    ]
+   ],
+   "answers": [
+    "yawned"
+   ],
+   "clause": "He yawned after a sleepless night",
+   "choice": "あくびをする",
+   "wrong": [
+    "切望する",
+    "ゆっくり歩く",
+    "すぐに起きる"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "yearn"
     },
     {
      "type": "文脈",
@@ -17251,14 +27743,14 @@ var DECK = {
    "clause": "The digestive system works all day",
    "choice": "仕組み",
    "wrong": [
-    "症状",
+    "交響曲",
     "器官",
     "全体"
    ],
    "wrongTypes": [
     {
      "type": "形",
-     "note": "symptom"
+     "note": "symphony"
     },
     {
      "type": "文脈",
@@ -17321,6 +27813,726 @@ var DECK = {
     {
      "type": "形",
      "note": "advertise"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S18-15",
+   "lesson": 18,
+   "scene": "L18",
+   "word": "antibiotic",
+   "kind": "word",
+   "pos": "名",
+   "meaning": "抗生物質",
+   "phrases": "",
+   "example": [
+    [
+     "An ",
+     false
+    ],
+    [
+     "antibiotic",
+     true
+    ],
+    [
+     " does not cure every illness.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "抗生物質",
+     true
+    ],
+    [
+     "はすべての病気を治すわけではない。",
+     false
+    ]
+   ],
+   "answers": [
+    "antibiotic"
+   ],
+   "clause": "An antibiotic does not cure every illness",
+   "choice": "抗生物質",
+   "wrong": [
+    "抗体",
+    "注射薬",
+    "ワクチン"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "antibody"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S18-16",
+   "lesson": 18,
+   "scene": "L18",
+   "word": "prescription",
+   "kind": "word",
+   "pos": "名",
+   "meaning": "処方箋・処方",
+   "phrases": "",
+   "example": [
+    [
+     "The ",
+     false
+    ],
+    [
+     "prescription",
+     true
+    ],
+    [
+     " says take one tablet daily.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "処方箋",
+     true
+    ],
+    [
+     "には1日1錠と書いてある。",
+     false
+    ]
+   ],
+   "answers": [
+    "prescription"
+   ],
+   "clause": "The prescription says take one tablet daily",
+   "choice": "処方箋",
+   "wrong": [
+    "説明",
+    "薬品",
+    "医師"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "description"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S18-17",
+   "lesson": 18,
+   "scene": "L18",
+   "word": "folk",
+   "kind": "word",
+   "pos": "形",
+   "meaning": "民間の・民衆の",
+   "phrases": "",
+   "example": [
+    [
+     "A ",
+     false
+    ],
+    [
+     "folk",
+     true
+    ],
+    [
+     " remedy uses lemon and honey.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "民間の",
+     true
+    ],
+    [
+     "治療法はレモンと蜂蜜を使う。",
+     false
+    ]
+   ],
+   "answers": [
+    "folk"
+   ],
+   "clause": "A folk remedy uses lemon and honey",
+   "choice": "民間の",
+   "wrong": [
+    "偽の",
+    "新しい",
+    "科学的な"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "fake"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S18-18",
+   "lesson": 18,
+   "scene": "L18",
+   "word": "fiction",
+   "kind": "word",
+   "pos": "名",
+   "meaning": "フィクション・作り話",
+   "phrases": "",
+   "example": [
+    [
+     "The story is ",
+     false
+    ],
+    [
+     "fiction",
+     true
+    ],
+    [
+     ", not medical advice.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "その話は",
+     false
+    ],
+    [
+     "フィクション",
+     true
+    ],
+    [
+     "で医療助言ではない。",
+     false
+    ]
+   ],
+   "answers": [
+    "fiction"
+   ],
+   "clause": "The story is fiction",
+   "choice": "フィクション",
+   "wrong": [
+    "表面の摩擦",
+    "実際の出来事",
+    "公式の記録"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "friction"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S18-19",
+   "lesson": 18,
+   "scene": "L18",
+   "word": "tale",
+   "kind": "word",
+   "pos": "名",
+   "meaning": "物語・話",
+   "phrases": "",
+   "example": [
+    [
+     "Grandmother told a ",
+     false
+    ],
+    [
+     "tale",
+     true
+    ],
+    [
+     " about lemons.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "祖母はレモンについての",
+     false
+    ],
+    [
+     "物語",
+     true
+    ],
+    [
+     "を話した。",
+     false
+    ]
+   ],
+   "answers": [
+    "tale"
+   ],
+   "clause": "Grandmother told a tale about lemons",
+   "choice": "物語",
+   "wrong": [
+    "尾",
+    "冗談",
+    "歌"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "tail"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S18-20",
+   "lesson": 18,
+   "scene": "L18",
+   "word": "plot",
+   "kind": "word",
+   "pos": "名",
+   "meaning": "筋・あらすじ",
+   "phrases": "",
+   "example": [
+    [
+     "The ",
+     false
+    ],
+    [
+     "plot",
+     true
+    ],
+    [
+     " turns on a lost recipe.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "筋",
+     true
+    ],
+    [
+     "は失われたレシピを中心に展開する。",
+     false
+    ]
+   ],
+   "answers": [
+    "plot"
+   ],
+   "clause": "The plot turns on a lost recipe",
+   "choice": "筋",
+   "wrong": [
+    "土地",
+    "結末",
+    "題名"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "lot"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S18-21",
+   "lesson": 18,
+   "scene": "L18",
+   "word": "decline",
+   "kind": "word",
+   "pos": "動",
+   "meaning": "減る；断る",
+   "phrases": "",
+   "example": [
+    [
+     "Pain may ",
+     false
+    ],
+    [
+     "decline",
+     true
+    ],
+    [
+     " after a light meal.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "軽い食事の後、痛みは",
+     false
+    ],
+    [
+     "減る",
+     true
+    ],
+    [
+     "ことがある。",
+     false
+    ]
+   ],
+   "answers": [
+    "decline"
+   ],
+   "clause": "Pain may decline after a light meal",
+   "choice": "減る",
+   "wrong": [
+    "定義する",
+    "残る",
+    "増える"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "define"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S18-22",
+   "lesson": 18,
+   "scene": "L18",
+   "word": "reassure",
+   "kind": "word",
+   "pos": "動",
+   "meaning": "安心させる；保証する",
+   "phrases": "",
+   "example": [
+    [
+     "The doctor ",
+     false
+    ],
+    [
+     "reassured",
+     true
+    ],
+    [
+     " the worried patient.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "医師は心配した患者を",
+     false
+    ],
+    [
+     "安心させた",
+     true
+    ],
+    [
+     "。",
+     false
+    ]
+   ],
+   "answers": [
+    "reassured"
+   ],
+   "clause": "The doctor reassured the worried patient",
+   "choice": "安心させる",
+   "wrong": [
+    "測る",
+    "診察する",
+    "脅かす"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "measure"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S18-23",
+   "lesson": 18,
+   "scene": "L18",
+   "word": "closet",
+   "kind": "word",
+   "pos": "名",
+   "meaning": "物入れ・クローゼット",
+   "phrases": "",
+   "example": [
+    [
+     "Medicine is kept in a locked ",
+     false
+    ],
+    [
+     "closet",
+     true
+    ],
+    [
+     ".",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "薬は鍵のかかった",
+     false
+    ],
+    [
+     "物入れ",
+     true
+    ],
+    [
+     "に保管されている。",
+     false
+    ]
+   ],
+   "answers": [
+    "closet"
+   ],
+   "clause": "Medicine is kept in a locked closet",
+   "choice": "物入れ",
+   "wrong": [
+    "衣類",
+    "引き出し",
+    "部屋"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "clothes"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S18-24",
+   "lesson": 18,
+   "scene": "L18",
+   "word": "cabinet",
+   "kind": "word",
+   "pos": "名",
+   "meaning": "戸棚・キャビネット",
+   "phrases": "",
+   "example": [
+    [
+     "The ",
+     false
+    ],
+    [
+     "cabinet",
+     true
+    ],
+    [
+     " holds cups and medicine.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "戸棚",
+     true
+    ],
+    [
+     "にはカップと薬が入っている。",
+     false
+    ]
+   ],
+   "answers": [
+    "cabinet"
+   ],
+   "clause": "The cabinet holds cups and medicine",
+   "choice": "戸棚",
+   "wrong": [
+    "小屋",
+    "椅子",
+    "箱"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "cabin"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S18-25",
+   "lesson": 18,
+   "scene": "L18",
+   "word": "pack",
+   "kind": "word",
+   "pos": "動",
+   "meaning": "詰める；包む",
+   "phrases": "",
+   "example": [
+    [
+     "She ",
+     false
+    ],
+    [
+     "packed",
+     true
+    ],
+    [
+     " lemons into a small bag.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "彼女はレモンを小さい袋に",
+     false
+    ],
+    [
+     "詰めた",
+     true
+    ],
+    [
+     "。",
+     false
+    ]
+   ],
+   "answers": [
+    "packed"
+   ],
+   "clause": "She packed lemons into a small bag",
+   "choice": "詰める",
+   "wrong": [
+    "選ぶ",
+    "洗う",
+    "開ける"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "pick"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S18-26",
+   "lesson": 18,
+   "scene": "L18",
+   "word": "somehow",
+   "kind": "word",
+   "pos": "副",
+   "meaning": "どうにか；なぜか",
+   "phrases": "",
+   "example": [
+    [
+     "Somehow",
+     true
+    ],
+    [
+     ", she opened the locked closet.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "彼女は",
+     false
+    ],
+    [
+     "どうにか",
+     true
+    ],
+    [
+     "鍵のかかった物入れを開けた。",
+     false
+    ]
+   ],
+   "answers": [
+    "Somehow"
+   ],
+   "clause": "Somehow, she opened the locked closet",
+   "choice": "どうにか",
+   "wrong": [
+    "時々",
+    "きっと",
+    "決して"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "sometimes"
     },
     {
      "type": "文脈",
@@ -17687,7 +28899,7 @@ var DECK = {
    "wrong": [
     "すぐに",
     "ゆっくり",
-    "後ろへ"
+    "外へ"
    ],
    "wrongTypes": [
     {
@@ -18546,7 +29758,7 @@ var DECK = {
    "choice": "ロボットの",
    "wrong": [
     "ロマンチックな",
-    "正確な",
+    "自動の",
     "重い"
    ],
    "wrongTypes": [
@@ -18859,6 +30071,1136 @@ var DECK = {
     {
      "type": "形",
      "note": "mind"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S19-26",
+   "lesson": 19,
+   "scene": "L19",
+   "word": "announce",
+   "kind": "word",
+   "pos": "動",
+   "meaning": "発表する・知らせる",
+   "phrases": "",
+   "example": [
+    [
+     "Scientists ",
+     false
+    ],
+    [
+     "announced",
+     true
+    ],
+    [
+     " a new fly study.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "科学者は新しいハエの研究を",
+     false
+    ],
+    [
+     "発表した",
+     true
+    ],
+    [
+     "。",
+     false
+    ]
+   ],
+   "answers": [
+    "announced"
+   ],
+   "clause": "Scientists announced a new fly study",
+   "choice": "発表する",
+   "wrong": [
+    "怒らせる",
+    "記録する",
+    "隠す"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "annoy"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S19-27",
+   "lesson": 19,
+   "scene": "L19",
+   "word": "frank",
+   "kind": "word",
+   "pos": "形",
+   "meaning": "率直な・正直な",
+   "phrases": "",
+   "example": [
+    [
+     "Be ",
+     false
+    ],
+    [
+     "frank",
+     true
+    ],
+    [
+     " about what flies can do.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "ハエにできることについて",
+     false
+    ],
+    [
+     "率直",
+     true
+    ],
+    [
+     "でありなさい。",
+     false
+    ]
+   ],
+   "answers": [
+    "frank"
+   ],
+   "clause": "Be frank about what flies can do",
+   "choice": "率直な",
+   "wrong": [
+    "空白の",
+    "慎重な",
+    "曖昧な"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "blank"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S19-28",
+   "lesson": 19,
+   "scene": "L19",
+   "word": "conduct",
+   "kind": "word",
+   "pos": "動",
+   "meaning": "行う・実施する",
+   "phrases": "",
+   "example": [
+    [
+     "They ",
+     false
+    ],
+    [
+     "conducted",
+     true
+    ],
+    [
+     " tests on fly wings.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "彼らはハエの羽について試験を",
+     false
+    ],
+    [
+     "行った",
+     true
+    ],
+    [
+     "。",
+     false
+    ]
+   ],
+   "answers": [
+    "conducted"
+   ],
+   "clause": "They conducted tests on fly wings",
+   "choice": "行う",
+   "wrong": [
+    "含む",
+    "計画する",
+    "止める"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "contain"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S19-29",
+   "lesson": 19,
+   "scene": "L19",
+   "word": "aviation",
+   "kind": "word",
+   "pos": "名",
+   "meaning": "航空・飛行",
+   "phrases": "",
+   "example": [
+    [
+     "Fly wings may inspire ",
+     false
+    ],
+    [
+     "aviation",
+     true
+    ],
+    [
+     " design.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "ハエの羽は",
+     false
+    ],
+    [
+     "航空",
+     true
+    ],
+    [
+     "設計に刺激を与えるかもしれない。",
+     false
+    ]
+   ],
+   "answers": [
+    "aviation"
+   ],
+   "clause": "Fly wings may inspire aviation design",
+   "choice": "航空",
+   "wrong": [
+    "行動",
+    "宇宙",
+    "空港"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "action"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S19-30",
+   "lesson": 19,
+   "scene": "L19",
+   "word": "institution",
+   "kind": "word",
+   "pos": "名",
+   "meaning": "機関；制度",
+   "phrases": "",
+   "example": [
+    [
+     "The ",
+     false
+    ],
+    [
+     "institution",
+     true
+    ],
+    [
+     " studies insects and robots.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "その",
+     false
+    ],
+    [
+     "機関",
+     true
+    ],
+    [
+     "は昆虫とロボットを研究する。",
+     false
+    ]
+   ],
+   "answers": [
+    "institution"
+   ],
+   "clause": "The institution studies insects and robots",
+   "choice": "機関",
+   "wrong": [
+    "指示",
+    "病院",
+    "規則"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "instruction"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S19-31",
+   "lesson": 19,
+   "scene": "L19",
+   "word": "ethnic",
+   "kind": "word",
+   "pos": "形",
+   "meaning": "民族の・民族的な",
+   "phrases": "",
+   "example": [
+    [
+     "Ethnic",
+     true
+    ],
+    [
+     " traditions shape views of insects.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "民族の",
+     true
+    ],
+    [
+     "伝統は昆虫への見方を形作る。",
+     false
+    ]
+   ],
+   "answers": [
+    "Ethnic"
+   ],
+   "clause": "Ethnic traditions shape views of insects",
+   "choice": "民族の",
+   "wrong": [
+    "倫理的な",
+    "国内の",
+    "国際的な"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "ethical"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S19-32",
+   "lesson": 19,
+   "scene": "L19",
+   "word": "native",
+   "kind": "word",
+   "pos": "形",
+   "meaning": "原産の；生まれつきの",
+   "phrases": "",
+   "example": [
+    [
+     "This fly is ",
+     false
+    ],
+    [
+     "native",
+     true
+    ],
+    [
+     " to warm islands.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "このハエは暖かい島に",
+     false
+    ],
+    [
+     "原産",
+     true
+    ],
+    [
+     "だ。",
+     false
+    ]
+   ],
+   "answers": [
+    "native"
+   ],
+   "clause": "This fly is native to warm islands",
+   "choice": "原産の",
+   "wrong": [
+    "否定的な",
+    "若い",
+    "外来の"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "negative"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S19-33",
+   "lesson": 19,
+   "scene": "L19",
+   "word": "tribe",
+   "kind": "word",
+   "pos": "名",
+   "meaning": "部族・種族",
+   "phrases": "",
+   "example": [
+    [
+     "The ",
+     false
+    ],
+    [
+     "tribe",
+     true
+    ],
+    [
+     " protected the forest insects.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "部族",
+     true
+    ],
+    [
+     "は森の昆虫を守った。",
+     false
+    ]
+   ],
+   "answers": [
+    "tribe"
+   ],
+   "clause": "The tribe protected the forest insects",
+   "choice": "部族",
+   "wrong": [
+    "賄賂",
+    "村落",
+    "家族"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "bribe"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S19-34",
+   "lesson": 19,
+   "scene": "L19",
+   "word": "exact",
+   "kind": "word",
+   "pos": "形",
+   "meaning": "正確な・ぴったりの",
+   "phrases": "",
+   "example": [
+    [
+     "The ",
+     false
+    ],
+    [
+     "exact",
+     true
+    ],
+    [
+     " wing angle matters in flight.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "正確な",
+     true
+    ],
+    [
+     "羽の角度は飛行で重要だ。",
+     false
+    ]
+   ],
+   "answers": [
+    "exact"
+   ],
+   "clause": "The exact wing angle matters in flight",
+   "choice": "正確な",
+   "wrong": [
+    "余分な",
+    "難しい",
+    "大まかな"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "extra"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S19-35",
+   "lesson": 19,
+   "scene": "L19",
+   "word": "accurate",
+   "kind": "word",
+   "pos": "形",
+   "meaning": "正確な・精密な",
+   "phrases": "",
+   "example": [
+    [
+     "Accurate",
+     true
+    ],
+    [
+     " sensors track fly movement.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "正確な",
+     true
+    ],
+    [
+     "センサーはハエの動きを追う。",
+     false
+    ]
+   ],
+   "answers": [
+    "Accurate"
+   ],
+   "clause": "Accurate sensors track fly movement",
+   "choice": "正確な",
+   "wrong": [
+    "急性の",
+    "高価な",
+    "誤った"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "acute"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S19-36",
+   "lesson": 19,
+   "scene": "L19",
+   "word": "army",
+   "kind": "word",
+   "pos": "名",
+   "meaning": "軍隊・陸軍",
+   "phrases": "",
+   "example": [
+    [
+     "The ",
+     false
+    ],
+    [
+     "army",
+     true
+    ],
+    [
+     " tested small flying robots.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "軍隊",
+     true
+    ],
+    [
+     "は小さい飛行ロボットを試験した。",
+     false
+    ]
+   ],
+   "answers": [
+    "army"
+   ],
+   "clause": "The army tested small flying robots",
+   "choice": "軍隊",
+   "wrong": [
+    "腕",
+    "兵士",
+    "警察"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "arm"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S19-37",
+   "lesson": 19,
+   "scene": "L19",
+   "word": "marine",
+   "kind": "word",
+   "pos": "形",
+   "meaning": "海の・海洋の",
+   "phrases": "",
+   "example": [
+    [
+     "Marine",
+     true
+    ],
+    [
+     " flies live near salty water.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "海の",
+     true
+    ],
+    [
+     "ハエは塩水の近くに住む。",
+     false
+    ]
+   ],
+   "answers": [
+    "Marine"
+   ],
+   "clause": "Marine flies live near salty water",
+   "choice": "海の",
+   "wrong": [
+    "主要な",
+    "静かな",
+    "陸の"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "main"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S19-38",
+   "lesson": 19,
+   "scene": "L19",
+   "word": "devise",
+   "kind": "word",
+   "pos": "動",
+   "meaning": "考案する・工夫する",
+   "phrases": "",
+   "example": [
+    [
+     "Engineers ",
+     false
+    ],
+    [
+     "devised",
+     true
+    ],
+    [
+     " a tiny wing sensor.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "技術者は小さい羽センサーを",
+     false
+    ],
+    [
+     "考案した",
+     true
+    ],
+    [
+     "。",
+     false
+    ]
+   ],
+   "answers": [
+    "devised"
+   ],
+   "clause": "Engineers devised a tiny wing sensor",
+   "choice": "考案する",
+   "wrong": [
+    "組み立てる",
+    "分ける",
+    "壊す"
+   ],
+   "wrongTypes": [
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "形",
+     "note": "divide"
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S19-39",
+   "lesson": 19,
+   "scene": "L19",
+   "word": "endanger",
+   "kind": "word",
+   "pos": "動",
+   "meaning": "危険にさらす",
+   "phrases": "",
+   "example": [
+    [
+     "Pesticides can ",
+     false
+    ],
+    [
+     "endanger",
+     true
+    ],
+    [
+     " useful insects.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "殺虫剤は役立つ昆虫を",
+     false
+    ],
+    [
+     "危険にさらす",
+     true
+    ],
+    [
+     "ことがある。",
+     false
+    ]
+   ],
+   "answers": [
+    "endanger"
+   ],
+   "clause": "Pesticides can endanger useful insects",
+   "choice": "危険にさらす",
+   "wrong": [
+    "婚約する",
+    "完全に壊す",
+    "しっかり守る"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "engage"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S19-40",
+   "lesson": 19,
+   "scene": "L19",
+   "word": "fierce",
+   "kind": "word",
+   "pos": "形",
+   "meaning": "激しい；どう猛な",
+   "phrases": "",
+   "example": [
+    [
+     "A ",
+     false
+    ],
+    [
+     "fierce",
+     true
+    ],
+    [
+     " wind pushed the fly backward.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "激しい",
+     true
+    ],
+    [
+     "風がハエを後ろへ押した。",
+     false
+    ]
+   ],
+   "answers": [
+    "fierce"
+   ],
+   "clause": "A fierce wind pushed the fly backward",
+   "choice": "激しい",
+   "wrong": [
+    "偽の",
+    "冷たい",
+    "穏やかな"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "false"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S19-41",
+   "lesson": 19,
+   "scene": "L19",
+   "word": "volcano",
+   "kind": "word",
+   "pos": "名",
+   "meaning": "火山",
+   "phrases": "",
+   "example": [
+    [
+     "Flies gathered near the warm ",
+     false
+    ],
+    [
+     "volcano",
+     true
+    ],
+    [
+     ".",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "ハエは暖かい",
+     false
+    ],
+    [
+     "火山",
+     true
+    ],
+    [
+     "の近くに集まった。",
+     false
+    ]
+   ],
+   "answers": [
+    "volcano"
+   ],
+   "clause": "Flies gathered near the warm volcano",
+   "choice": "火山",
+   "wrong": [
+    "音量",
+    "島",
+    "谷"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "volume"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S19-42",
+   "lesson": 19,
+   "scene": "L19",
+   "word": "erupt",
+   "kind": "word",
+   "pos": "動",
+   "meaning": "噴火する・噴出する",
+   "phrases": "",
+   "example": [
+    [
+     "The volcano may ",
+     false
+    ],
+    [
+     "erupt",
+     true
+    ],
+    [
+     " without warning.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "火山は警告なしに",
+     false
+    ],
+    [
+     "噴火する",
+     true
+    ],
+    [
+     "ことがある。",
+     false
+    ]
+   ],
+   "answers": [
+    "erupt"
+   ],
+   "clause": "The volcano may erupt without warning",
+   "choice": "噴火する",
+   "wrong": [
+    "中断する",
+    "流れる",
+    "静まる"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "interrupt"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S19-43",
+   "lesson": 19,
+   "scene": "L19",
+   "word": "extinction",
+   "kind": "word",
+   "pos": "名",
+   "meaning": "絶滅",
+   "phrases": "",
+   "example": [
+    [
+     "Extinction",
+     true
+    ],
+    [
+     " threatens some island insects.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "絶滅",
+     true
+    ],
+    [
+     "は一部の島の昆虫を脅かす。",
+     false
+    ]
+   ],
+   "answers": [
+    "Extinction"
+   ],
+   "clause": "Extinction threatens some island insects",
+   "choice": "絶滅",
+   "wrong": [
+    "延長",
+    "減少",
+    "進化"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "extension"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S19-44",
+   "lesson": 19,
+   "scene": "L19",
+   "word": "explode",
+   "kind": "word",
+   "pos": "動",
+   "meaning": "爆発する・破裂する",
+   "phrases": "",
+   "example": [
+    [
+     "Gas can ",
+     false
+    ],
+    [
+     "explode",
+     true
+    ],
+    [
+     " inside the volcano.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "ガスは火山の中で",
+     false
+    ],
+    [
+     "爆発する",
+     true
+    ],
+    [
+     "ことがある。",
+     false
+    ]
+   ],
+   "answers": [
+    "explode"
+   ],
+   "clause": "Gas can explode inside the volcano",
+   "choice": "爆発する",
+   "wrong": [
+    "探検する",
+    "漏れる",
+    "光る"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "explore"
     },
     {
      "type": "文脈",
@@ -19348,7 +31690,7 @@ var DECK = {
    "choice": "模様",
    "wrong": [
     "特許",
-    "動き",
+    "音",
     "距離"
    ],
    "wrongTypes": [
@@ -19906,7 +32248,7 @@ var DECK = {
    "choice": "許可する",
    "wrong": [
     "提出する",
-    "禁止する",
+    "延期する",
     "記録する"
    ],
    "wrongTypes": [
@@ -20030,7 +32372,7 @@ var DECK = {
    "choice": "感知する",
    "wrong": [
     "守る",
-    "避ける",
+    "作る",
     "逃げる"
    ],
    "wrongTypes": [
@@ -20395,7 +32737,7 @@ var DECK = {
    "wrong": [
     "世紀の",
     "人工の",
-    "神経の"
+    "筋肉の"
    ],
    "wrongTypes": [
     {
@@ -20525,6 +32867,1056 @@ var DECK = {
     {
      "type": "文脈",
      "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S20-28",
+   "lesson": 20,
+   "scene": "L20",
+   "word": "cabin",
+   "kind": "word",
+   "pos": "名",
+   "meaning": "小屋；客室",
+   "phrases": "",
+   "example": [
+    [
+     "Flies entered the ",
+     false
+    ],
+    [
+     "cabin",
+     true
+    ],
+    [
+     " through a small window.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "ハエは小さい窓から",
+     false
+    ],
+    [
+     "小屋",
+     true
+    ],
+    [
+     "に入った。",
+     false
+    ]
+   ],
+   "answers": [
+    "cabin"
+   ],
+   "clause": "Flies entered the cabin through a small window",
+   "choice": "小屋",
+   "wrong": [
+    "戸棚",
+    "庭園",
+    "道路"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "cabinet"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S20-29",
+   "lesson": 20,
+   "scene": "L20",
+   "word": "movement",
+   "kind": "word",
+   "pos": "名",
+   "meaning": "動き・運動",
+   "phrases": "",
+   "example": [
+    [
+     "Wing ",
+     false
+    ],
+    [
+     "movement",
+     true
+    ],
+    [
+     " helps flies turn quickly.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "羽の",
+     false
+    ],
+    [
+     "動き",
+     true
+    ],
+    [
+     "はハエが速く曲がる助けになる。",
+     false
+    ]
+   ],
+   "answers": [
+    "movement"
+   ],
+   "clause": "Wing movement helps flies turn quickly",
+   "choice": "動き",
+   "wrong": [
+    "瞬間",
+    "目",
+    "口"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "moment"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S20-30",
+   "lesson": 20,
+   "scene": "L20",
+   "word": "refrain",
+   "kind": "word",
+   "pos": "動",
+   "meaning": "控える・やめる",
+   "phrases": "",
+   "example": [
+    [
+     "Please ",
+     false
+    ],
+    [
+     "refrain",
+     true
+    ],
+    [
+     " from touching the flies.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "ハエに触れることを",
+     false
+    ],
+    [
+     "控えて",
+     true
+    ],
+    [
+     "ください。",
+     false
+    ]
+   ],
+   "answers": [
+    "refrain"
+   ],
+   "clause": "Please refrain from touching the flies",
+   "choice": "控える",
+   "wrong": [
+    "残る",
+    "急ぐ",
+    "続ける"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "remain"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S20-31",
+   "lesson": 20,
+   "scene": "L20",
+   "word": "crash",
+   "kind": "word",
+   "pos": "動",
+   "meaning": "衝突する；墜落する",
+   "phrases": "",
+   "example": [
+    [
+     "The robot may ",
+     false
+    ],
+    [
+     "crash",
+     true
+    ],
+    [
+     " into glass.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "ロボットはガラスに",
+     false
+    ],
+    [
+     "衝突する",
+     true
+    ],
+    [
+     "ことがある。",
+     false
+    ]
+   ],
+   "answers": [
+    "crash"
+   ],
+   "clause": "The robot may crash into glass",
+   "choice": "衝突する",
+   "wrong": [
+    "現金化する",
+    "落ちる",
+    "戻る"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "cash"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S20-32",
+   "lesson": 20,
+   "scene": "L20",
+   "word": "bump",
+   "kind": "word",
+   "pos": "動",
+   "meaning": "ぶつかる・当たる",
+   "phrases": "",
+   "example": [
+    [
+     "Flies ",
+     false
+    ],
+    [
+     "bump",
+     true
+    ],
+    [
+     " into windows by mistake.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "ハエは間違えて窓に",
+     false
+    ],
+    [
+     "ぶつかる",
+     true
+    ],
+    [
+     "。",
+     false
+    ]
+   ],
+   "answers": [
+    "bump"
+   ],
+   "clause": "Flies bump into windows by mistake",
+   "choice": "ぶつかる",
+   "wrong": [
+    "集まる",
+    "跳ぶ",
+    "近づく"
+   ],
+   "wrongTypes": [
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "形",
+     "note": "jump"
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S20-33",
+   "lesson": 20,
+   "scene": "L20",
+   "word": "clue",
+   "kind": "word",
+   "pos": "名",
+   "meaning": "手がかり・ヒント",
+   "phrases": "",
+   "example": [
+    [
+     "Wing shape is a ",
+     false
+    ],
+    [
+     "clue",
+     true
+    ],
+    [
+     " to flight.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "羽の形は飛行への",
+     false
+    ],
+    [
+     "手がかり",
+     true
+    ],
+    [
+     "だ。",
+     false
+    ]
+   ],
+   "answers": [
+    "clue"
+   ],
+   "clause": "Wing shape is a clue to flight",
+   "choice": "手がかり",
+   "wrong": [
+    "青色",
+    "地図",
+    "答え"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "blue"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S20-34",
+   "lesson": 20,
+   "scene": "L20",
+   "word": "signal",
+   "kind": "word",
+   "pos": "名",
+   "meaning": "信号・合図",
+   "phrases": "",
+   "example": [
+    [
+     "A light ",
+     false
+    ],
+    [
+     "signal",
+     true
+    ],
+    [
+     " guides the robot.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "光の",
+     false
+    ],
+    [
+     "信号",
+     true
+    ],
+    [
+     "がロボットを導く。",
+     false
+    ]
+   ],
+   "answers": [
+    "signal"
+   ],
+   "clause": "A light signal guides the robot",
+   "choice": "信号",
+   "wrong": [
+    "独身者",
+    "機械",
+    "色"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "single"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S20-35",
+   "lesson": 20,
+   "scene": "L20",
+   "word": "tissue",
+   "kind": "word",
+   "pos": "名",
+   "meaning": "組織；ティッシュ",
+   "phrases": "",
+   "example": [
+    [
+     "Wing ",
+     false
+    ],
+    [
+     "tissue",
+     true
+    ],
+    [
+     " is thin and strong.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "羽の",
+     false
+    ],
+    [
+     "組織",
+     true
+    ],
+    [
+     "は薄く強い。",
+     false
+    ]
+   ],
+   "answers": [
+    "tissue"
+   ],
+   "clause": "Wing tissue is thin and strong",
+   "choice": "組織",
+   "wrong": [
+    "問題",
+    "細胞",
+    "骨"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "issue"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S20-36",
+   "lesson": 20,
+   "scene": "L20",
+   "word": "transplant",
+   "kind": "word",
+   "pos": "動",
+   "meaning": "移植する；植え替える",
+   "phrases": "",
+   "example": [
+    [
+     "Scientists ",
+     false
+    ],
+    [
+     "transplanted",
+     true
+    ],
+    [
+     " wing tissue into another fly.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "科学者は羽の組織を別のハエに",
+     false
+    ],
+    [
+     "移植した",
+     true
+    ],
+    [
+     "。",
+     false
+    ]
+   ],
+   "answers": [
+    "transplanted"
+   ],
+   "clause": "Scientists transplanted wing tissue into another fly",
+   "choice": "移植する",
+   "wrong": [
+    "輸送する",
+    "育てる",
+    "取り除く"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "transport"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S20-37",
+   "lesson": 20,
+   "scene": "L20",
+   "word": "hybrid",
+   "kind": "word",
+   "pos": "名",
+   "meaning": "雑種；混合物",
+   "phrases": "",
+   "example": [
+    [
+     "The ",
+     false
+    ],
+    [
+     "hybrid",
+     true
+    ],
+    [
+     " fly has mixed traits.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "雑種",
+     true
+    ],
+    [
+     "のハエは混ざった特徴を持つ。",
+     false
+    ]
+   ],
+   "answers": [
+    "hybrid"
+   ],
+   "clause": "The hybrid fly has mixed traits",
+   "choice": "雑種",
+   "wrong": [
+    "標本",
+    "橋",
+    "純種"
+   ],
+   "wrongTypes": [
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "形",
+     "note": "bridge"
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S20-38",
+   "lesson": 20,
+   "scene": "L20",
+   "word": "ban",
+   "kind": "word",
+   "pos": "動",
+   "meaning": "禁止する・禁じる",
+   "phrases": "",
+   "example": [
+    [
+     "The lab ",
+     false
+    ],
+    [
+     "banned",
+     true
+    ],
+    [
+     " food near insects.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "研究室は昆虫の近くでの食べ物を",
+     false
+    ],
+    [
+     "禁止した",
+     true
+    ],
+    [
+     "。",
+     false
+    ]
+   ],
+   "answers": [
+    "banned"
+   ],
+   "clause": "The lab banned food near insects",
+   "choice": "禁止する",
+   "wrong": [
+    "銀行に預ける",
+    "閉じる",
+    "開く"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "bank"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S20-39",
+   "lesson": 20,
+   "scene": "L20",
+   "word": "prohibit",
+   "kind": "word",
+   "pos": "動",
+   "meaning": "禁止する・禁じる",
+   "phrases": "",
+   "example": [
+    [
+     "Rules ",
+     false
+    ],
+    [
+     "prohibit",
+     true
+    ],
+    [
+     " touching the glass case.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "規則はガラスケースに触れることを",
+     false
+    ],
+    [
+     "禁止する",
+     true
+    ],
+    [
+     "。",
+     false
+    ]
+   ],
+   "answers": [
+    "prohibit"
+   ],
+   "clause": "Rules prohibit touching the glass case",
+   "choice": "禁止する",
+   "wrong": [
+    "展示する",
+    "罰する",
+    "数える"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "exhibit"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S20-40",
+   "lesson": 20,
+   "scene": "L20",
+   "word": "expose",
+   "kind": "word",
+   "pos": "動",
+   "meaning": "さらす；暴露する",
+   "phrases": "",
+   "example": [
+    [
+     "Do not ",
+     false
+    ],
+    [
+     "expose",
+     true
+    ],
+    [
+     " the flies to strong light.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "ハエを強い光に",
+     false
+    ],
+    [
+     "さらす",
+     true
+    ],
+    [
+     "な。",
+     false
+    ]
+   ],
+   "answers": [
+    "expose"
+   ],
+   "clause": "Do not expose the flies to strong light",
+   "choice": "さらす",
+   "wrong": [
+    "提案する",
+    "調べる",
+    "隠す"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "propose"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S20-41",
+   "lesson": 20,
+   "scene": "L20",
+   "word": "approximately",
+   "kind": "word",
+   "pos": "副",
+   "meaning": "およそ・約",
+   "phrases": "",
+   "example": [
+    [
+     "Flies beat their wings ",
+     false
+    ],
+    [
+     "approximately",
+     true
+    ],
+    [
+     " 200 times a second.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "ハエは1秒に",
+     false
+    ],
+    [
+     "およそ",
+     true
+    ],
+    [
+     "200回羽を打つ。",
+     false
+    ]
+   ],
+   "answers": [
+    "approximately"
+   ],
+   "clause": "Flies beat their wings approximately 200 times a second",
+   "choice": "およそ",
+   "wrong": [
+    "適切に",
+    "速く",
+    "決して"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "appropriately"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S20-42",
+   "lesson": 20,
+   "scene": "L20",
+   "word": "tense",
+   "kind": "word",
+   "pos": "形",
+   "meaning": "緊張した・張りつめた",
+   "phrases": "",
+   "example": [
+    [
+     "The researcher felt ",
+     false
+    ],
+    [
+     "tense",
+     true
+    ],
+    [
+     " before the flight test.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "研究者は飛行試験の前に",
+     false
+    ],
+    [
+     "緊張していた",
+     true
+    ],
+    [
+     "。",
+     false
+    ]
+   ],
+   "answers": [
+    "tense"
+   ],
+   "clause": "The researcher felt tense before the flight test",
+   "choice": "緊張した",
+   "wrong": [
+    "濃い",
+    "疲れた",
+    "落ち着いた"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "dense"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S20-43",
+   "lesson": 20,
+   "scene": "L20",
+   "word": "procedure",
+   "kind": "word",
+   "pos": "名",
+   "meaning": "手順・手続き",
+   "phrases": "",
+   "example": [
+    [
+     "Follow the ",
+     false
+    ],
+    [
+     "procedure",
+     true
+    ],
+    [
+     " to test wings.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "羽を試験する",
+     false
+    ],
+    [
+     "手順",
+     true
+    ],
+    [
+     "に従いなさい。",
+     false
+    ]
+   ],
+   "answers": [
+    "procedure"
+   ],
+   "clause": "Follow the procedure to test wings",
+   "choice": "手順",
+   "wrong": [
+    "製品",
+    "記録",
+    "計画"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "product"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S20-44",
+   "lesson": 20,
+   "scene": "L20",
+   "word": "output",
+   "kind": "word",
+   "pos": "名",
+   "meaning": "出力；生産量",
+   "phrases": "",
+   "example": [
+    [
+     "The sensor ",
+     false
+    ],
+    [
+     "output",
+     true
+    ],
+    [
+     " changed with speed.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "センサーの",
+     false
+    ],
+    [
+     "出力",
+     true
+    ],
+    [
+     "は速度で変わった。",
+     false
+    ]
+   ],
+   "answers": [
+    "output"
+   ],
+   "clause": "The sensor output changed with speed",
+   "choice": "出力",
+   "wrong": [
+    "入力",
+    "外側",
+    "画面"
+   ],
+   "wrongTypes": [
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "形",
+     "note": "outside"
     },
     {
      "type": "範囲",
@@ -20825,7 +34217,7 @@ var DECK = {
    "wrong": [
     "鍛える",
     "禁止する",
-    "集める"
+    "運ぶ"
    ],
    "wrongTypes": [
     {
@@ -21502,7 +34894,7 @@ var DECK = {
    "choice": "集める",
    "wrong": [
     "正す",
-    "分ける",
+    "借りる",
     "捨てる"
    ],
    "wrongTypes": [
@@ -22125,6 +35517,974 @@ var DECK = {
     {
      "type": "形",
      "note": "suffer"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S21-27",
+   "lesson": 21,
+   "scene": "L21",
+   "word": "reproduce",
+   "kind": "word",
+   "pos": "動",
+   "meaning": "繁殖する；再生産する",
+   "phrases": "",
+   "example": [
+    [
+     "Plants ",
+     false
+    ],
+    [
+     "reproduce",
+     true
+    ],
+    [
+     " by making many seeds.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "植物は多くの種を作って",
+     false
+    ],
+    [
+     "繁殖する",
+     true
+    ],
+    [
+     "。",
+     false
+    ]
+   ],
+   "answers": [
+    "reproduce"
+   ],
+   "clause": "Plants reproduce by making many seeds",
+   "choice": "繁殖する",
+   "wrong": [
+    "紹介する",
+    "育てる",
+    "殺す"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "introduce"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S21-28",
+   "lesson": 21,
+   "scene": "L21",
+   "word": "impose",
+   "kind": "word",
+   "pos": "動",
+   "meaning": "課す・押しつける",
+   "phrases": "",
+   "example": [
+    [
+     "The town ",
+     false
+    ],
+    [
+     "imposed",
+     true
+    ],
+    [
+     " a tax on plastic bags.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "町はプラスチック袋に税を",
+     false
+    ],
+    [
+     "課した",
+     true
+    ],
+    [
+     "。",
+     false
+    ]
+   ],
+   "answers": [
+    "imposed"
+   ],
+   "clause": "The town imposed a tax on plastic bags",
+   "choice": "課す",
+   "wrong": [
+    "提案する",
+    "決める",
+    "許す"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "propose"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S21-29",
+   "lesson": 21,
+   "scene": "L21",
+   "word": "violence",
+   "kind": "word",
+   "pos": "名",
+   "meaning": "暴力",
+   "phrases": "",
+   "example": [
+    [
+     "Violence",
+     true
+    ],
+    [
+     " harms people and the environment.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "暴力",
+     true
+    ],
+    [
+     "は人々と環境を傷つける。",
+     false
+    ]
+   ],
+   "answers": [
+    "Violence"
+   ],
+   "clause": "Violence harms people and the environment",
+   "choice": "暴力",
+   "wrong": [
+    "バイオリン",
+    "怒り",
+    "平和"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "violin"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S21-30",
+   "lesson": 21,
+   "scene": "L21",
+   "word": "mobile",
+   "kind": "word",
+   "pos": "形",
+   "meaning": "移動できる；携帯の",
+   "phrases": "",
+   "example": [
+    [
+     "A ",
+     false
+    ],
+    [
+     "mobile",
+     true
+    ],
+    [
+     " shop collects old clothes.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "移動できる",
+     true
+    ],
+    [
+     "店が古着を集める。",
+     false
+    ]
+   ],
+   "answers": [
+    "mobile"
+   ],
+   "clause": "A mobile shop collects old clothes",
+   "choice": "移動できる",
+   "wrong": [
+    "高貴な",
+    "軽い",
+    "固定した"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "noble"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S21-31",
+   "lesson": 21,
+   "scene": "L21",
+   "word": "portion",
+   "kind": "word",
+   "pos": "名",
+   "meaning": "部分；分け前",
+   "phrases": "",
+   "example": [
+    [
+     "A large ",
+     false
+    ],
+    [
+     "portion",
+     true
+    ],
+    [
+     " of waste is plastic.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "ごみの大きな",
+     false
+    ],
+    [
+     "部分",
+     true
+    ],
+    [
+     "はプラスチックだ。",
+     false
+    ]
+   ],
+   "answers": [
+    "portion"
+   ],
+   "clause": "A large portion of waste is plastic",
+   "choice": "部分",
+   "wrong": [
+    "薬",
+    "重さ",
+    "全体"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "potion"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S21-32",
+   "lesson": 21,
+   "scene": "L21",
+   "word": "fragment",
+   "kind": "word",
+   "pos": "名",
+   "meaning": "破片・かけら",
+   "phrases": "",
+   "example": [
+    [
+     "A glass ",
+     false
+    ],
+    [
+     "fragment",
+     true
+    ],
+    [
+     " lay near the bin.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "ガラスの",
+     false
+    ],
+    [
+     "破片",
+     true
+    ],
+    [
+     "がごみ箱の近くにあった。",
+     false
+    ]
+   ],
+   "answers": [
+    "fragment"
+   ],
+   "clause": "A glass fragment lay near the bin",
+   "choice": "破片",
+   "wrong": [
+    "香り",
+    "砂",
+    "塊"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "fragrance"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S21-33",
+   "lesson": 21,
+   "scene": "L21",
+   "word": "alternative",
+   "kind": "word",
+   "pos": "名",
+   "meaning": "代わり・選択肢",
+   "phrases": "",
+   "example": [
+    [
+     "Paper bags are an ",
+     false
+    ],
+    [
+     "alternative",
+     true
+    ],
+    [
+     " to plastic.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "紙袋はプラスチックの",
+     false
+    ],
+    [
+     "代わり",
+     true
+    ],
+    [
+     "だ。",
+     false
+    ]
+   ],
+   "answers": [
+    "alternative"
+   ],
+   "clause": "Paper bags are an alternative to plastic",
+   "choice": "代わり",
+   "wrong": [
+    "変えること",
+    "原因",
+    "理由"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "alter"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S21-34",
+   "lesson": 21,
+   "scene": "L21",
+   "word": "grateful",
+   "kind": "word",
+   "pos": "形",
+   "meaning": "感謝している・ありがたい",
+   "phrases": "",
+   "example": [
+    [
+     "We are ",
+     false
+    ],
+    [
+     "grateful",
+     true
+    ],
+    [
+     " to the volunteers.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "私たちはボランティアに",
+     false
+    ],
+    [
+     "感謝している",
+     true
+    ],
+    [
+     "。",
+     false
+    ]
+   ],
+   "answers": [
+    "grateful"
+   ],
+   "clause": "We are grateful to the volunteers",
+   "choice": "感謝している",
+   "wrong": [
+    "偉大な",
+    "忙しい",
+    "怒った"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "great"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S21-35",
+   "lesson": 21,
+   "scene": "L21",
+   "word": "household",
+   "kind": "word",
+   "pos": "名",
+   "meaning": "家庭・世帯",
+   "phrases": "",
+   "example": [
+    [
+     "Each ",
+     false
+    ],
+    [
+     "household",
+     true
+    ],
+    [
+     " sorts its waste weekly.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "各",
+     false
+    ],
+    [
+     "家庭",
+     true
+    ],
+    [
+     "は毎週ごみを分別する。",
+     false
+    ]
+   ],
+   "answers": [
+    "household"
+   ],
+   "clause": "Each household sorts its waste weekly",
+   "choice": "家庭",
+   "wrong": [
+    "家主",
+    "近所",
+    "国"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "householder"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S21-36",
+   "lesson": 21,
+   "scene": "L21",
+   "word": "appliance",
+   "kind": "word",
+   "pos": "名",
+   "meaning": "電化製品；器具",
+   "phrases": "",
+   "example": [
+    [
+     "Old ",
+     false
+    ],
+    [
+     "appliances",
+     true
+    ],
+    [
+     " should be recycled safely.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "古い",
+     false
+    ],
+    [
+     "電化製品",
+     true
+    ],
+    [
+     "は安全にリサイクルすべきだ。",
+     false
+    ]
+   ],
+   "answers": [
+    "appliances"
+   ],
+   "clause": "Old appliances should be recycled safely",
+   "choice": "電化製品",
+   "wrong": [
+    "応募",
+    "電気",
+    "車"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "application"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S21-37",
+   "lesson": 21,
+   "scene": "L21",
+   "word": "refrigerator",
+   "kind": "word",
+   "pos": "名",
+   "meaning": "冷蔵庫",
+   "phrases": "",
+   "example": [
+    [
+     "The ",
+     false
+    ],
+    [
+     "refrigerator",
+     true
+    ],
+    [
+     " keeps food fresh longer.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "冷蔵庫",
+     true
+    ],
+    [
+     "は食べ物を長く新鮮に保つ。",
+     false
+    ]
+   ],
+   "answers": [
+    "refrigerator"
+   ],
+   "clause": "The refrigerator keeps food fresh longer",
+   "choice": "冷蔵庫",
+   "wrong": [
+    "冷凍庫",
+    "発電機",
+    "食器棚"
+   ],
+   "wrongTypes": [
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "形",
+     "note": "generator"
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S21-38",
+   "lesson": 21,
+   "scene": "L21",
+   "word": "concrete",
+   "kind": "word",
+   "pos": "形",
+   "meaning": "具体的な；実在する",
+   "phrases": "",
+   "example": [
+    [
+     "We need ",
+     false
+    ],
+    [
+     "concrete",
+     true
+    ],
+    [
+     " plans to cut waste.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "ごみを減らす",
+     false
+    ],
+    [
+     "具体的な",
+     true
+    ],
+    [
+     "計画が必要だ。",
+     false
+    ]
+   ],
+   "answers": [
+    "concrete"
+   ],
+   "clause": "We need concrete plans to cut waste",
+   "choice": "具体的な",
+   "wrong": [
+    "秘密の",
+    "強い",
+    "抽象的な"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "secret"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S21-39",
+   "lesson": 21,
+   "scene": "L21",
+   "word": "stimulate",
+   "kind": "word",
+   "pos": "動",
+   "meaning": "刺激する・促す",
+   "phrases": "",
+   "example": [
+    [
+     "Rewards can ",
+     false
+    ],
+    [
+     "stimulate",
+     true
+    ],
+    [
+     " interest in recycling.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "報酬は再利用への関心を",
+     false
+    ],
+    [
+     "刺激する",
+     true
+    ],
+    [
+     "ことがある。",
+     false
+    ]
+   ],
+   "answers": [
+    "stimulate"
+   ],
+   "clause": "Rewards can stimulate interest in recycling",
+   "choice": "刺激する",
+   "wrong": [
+    "まねる",
+    "測る",
+    "弱める"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "imitate"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S21-40",
+   "lesson": 21,
+   "scene": "L21",
+   "word": "stir",
+   "kind": "word",
+   "pos": "動",
+   "meaning": "かき混ぜる；動かす",
+   "phrases": "",
+   "example": [
+    [
+     "She ",
+     false
+    ],
+    [
+     "stirred",
+     true
+    ],
+    [
+     " compost with a stick.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "彼女は棒で堆肥を",
+     false
+    ],
+    [
+     "かき混ぜた",
+     true
+    ],
+    [
+     "。",
+     false
+    ]
+   ],
+   "answers": [
+    "stirred"
+   ],
+   "clause": "She stirred compost with a stick",
+   "choice": "かき混ぜる",
+   "wrong": [
+    "主演する",
+    "注ぐ",
+    "止める"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "star"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S21-41",
+   "lesson": 21,
+   "scene": "L21",
+   "word": "trade",
+   "kind": "word",
+   "pos": "名",
+   "meaning": "貿易・取引",
+   "phrases": "",
+   "example": [
+    [
+     "Trade",
+     true
+    ],
+    [
+     " in used goods is growing.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "中古品の",
+     false
+    ],
+    [
+     "取引",
+     true
+    ],
+    [
+     "が増えている。",
+     false
+    ]
+   ],
+   "answers": [
+    "Trade"
+   ],
+   "clause": "Trade in used goods is growing",
+   "choice": "貿易",
+   "wrong": [
+    "足跡",
+    "値段",
+    "店"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "trace"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S21-42",
+   "lesson": 21,
+   "scene": "L21",
+   "word": "client",
+   "kind": "word",
+   "pos": "名",
+   "meaning": "顧客；依頼人",
+   "phrases": "",
+   "example": [
+    [
+     "The ",
+     false
+    ],
+    [
+     "client",
+     true
+    ],
+    [
+     " asked for less packaging.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "顧客",
+     true
+    ],
+    [
+     "は包装を減らすよう求めた。",
+     false
+    ]
+   ],
+   "answers": [
+    "client"
+   ],
+   "clause": "The client asked for less packaging",
+   "choice": "顧客",
+   "wrong": [
+    "気候",
+    "店員",
+    "先生"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "climate"
     },
     {
      "type": "文脈",
@@ -23405,7 +37765,7 @@ var DECK = {
    "wrong": [
     "集める",
     "失う",
-    "作る"
+    "貸す"
    ],
    "wrongTypes": [
     {
@@ -23485,6 +37845,424 @@ var DECK = {
    ]
   },
   {
+   "id": "S22-23",
+   "lesson": 22,
+   "scene": "L22",
+   "word": "nowadays",
+   "kind": "word",
+   "pos": "副",
+   "meaning": "今日では・最近は",
+   "phrases": "",
+   "example": [
+    [
+     "Nowadays",
+     true
+    ],
+    [
+     ", many shops avoid plastic bags.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "今日では",
+     true
+    ],
+    [
+     "、多くの店がプラスチック袋を避ける。",
+     false
+    ]
+   ],
+   "answers": [
+    "Nowadays"
+   ],
+   "clause": "Nowadays, many shops avoid plastic bags",
+   "choice": "今日では",
+   "wrong": [
+    "今すぐ",
+    "昔は",
+    "いつも"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "now"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S22-24",
+   "lesson": 22,
+   "scene": "L22",
+   "word": "lately",
+   "kind": "word",
+   "pos": "副",
+   "meaning": "最近・このごろ",
+   "phrases": "",
+   "example": [
+    [
+     "Waste has fallen ",
+     false
+    ],
+    [
+     "lately",
+     true
+    ],
+    [
+     " in our town.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "私たちの町では",
+     false
+    ],
+    [
+     "最近",
+     true
+    ],
+    [
+     "ごみが減った。",
+     false
+    ]
+   ],
+   "answers": [
+    "lately"
+   ],
+   "clause": "Waste has fallen lately in our town",
+   "choice": "最近",
+   "wrong": [
+    "遅く",
+    "昔",
+    "すぐに"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "late"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S22-25",
+   "lesson": 22,
+   "scene": "L22",
+   "word": "construction",
+   "kind": "word",
+   "pos": "名",
+   "meaning": "建設・工事",
+   "phrases": "",
+   "example": [
+    [
+     "Construction",
+     true
+    ],
+    [
+     " waste needs careful sorting.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "建設",
+     true
+    ],
+    [
+     "廃棄物は注意深い分別が必要だ。",
+     false
+    ]
+   ],
+   "answers": [
+    "Construction"
+   ],
+   "clause": "Construction waste needs careful sorting",
+   "choice": "建設",
+   "wrong": [
+    "指示",
+    "設計",
+    "修理"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "instruction"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S22-26",
+   "lesson": 22,
+   "scene": "L22",
+   "word": "architecture",
+   "kind": "word",
+   "pos": "名",
+   "meaning": "建築；建築学",
+   "phrases": "",
+   "example": [
+    [
+     "Green ",
+     false
+    ],
+    [
+     "architecture",
+     true
+    ],
+    [
+     " uses recycled materials.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "環境に優しい",
+     false
+    ],
+    [
+     "建築",
+     true
+    ],
+    [
+     "は再利用材料を使う。",
+     false
+    ]
+   ],
+   "answers": [
+    "architecture"
+   ],
+   "clause": "Green architecture uses recycled materials",
+   "choice": "建築",
+   "wrong": [
+    "冒険",
+    "材料",
+    "歴史"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "adventure"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S22-27",
+   "lesson": 22,
+   "scene": "L22",
+   "word": "complicated",
+   "kind": "word",
+   "pos": "形",
+   "meaning": "複雑な・込み入った",
+   "phrases": "",
+   "example": [
+    [
+     "Sorting rules can be ",
+     false
+    ],
+    [
+     "complicated",
+     true
+    ],
+    [
+     ".",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "分別の規則は",
+     false
+    ],
+    [
+     "複雑",
+     true
+    ],
+    [
+     "なことがある。",
+     false
+    ]
+   ],
+   "answers": [
+    "complicated"
+   ],
+   "clause": "Sorting rules can be complicated",
+   "choice": "複雑な",
+   "wrong": [
+    "完成した",
+    "長い",
+    "単純な"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "completed"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S22-28",
+   "lesson": 22,
+   "scene": "L22",
+   "word": "manage",
+   "kind": "word",
+   "pos": "動",
+   "meaning": "管理する；何とかする",
+   "phrases": "",
+   "example": [
+    [
+     "Volunteers ",
+     false
+    ],
+    [
+     "manage",
+     true
+    ],
+    [
+     " the recycling center.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "ボランティアが再利用センターを",
+     false
+    ],
+    [
+     "管理する",
+     true
+    ],
+    [
+     "。",
+     false
+    ]
+   ],
+   "answers": [
+    "manage"
+   ],
+   "clause": "Volunteers manage the recycling center",
+   "choice": "管理する",
+   "wrong": [
+    "損害を与える",
+    "訪問する",
+    "閉める"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "damage"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S22-29",
+   "lesson": 22,
+   "scene": "L22",
+   "word": "acquire",
+   "kind": "word",
+   "pos": "動",
+   "meaning": "得る・習得する",
+   "phrases": "",
+   "example": [
+    [
+     "Children ",
+     false
+    ],
+    [
+     "acquire",
+     true
+    ],
+    [
+     " sorting habits at school.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "子どもは学校で分別の習慣を",
+     false
+    ],
+    [
+     "習得する",
+     true
+    ],
+    [
+     "。",
+     false
+    ]
+   ],
+   "answers": [
+    "acquire"
+   ],
+   "clause": "Children acquire sorting habits at school",
+   "choice": "得る",
+   "wrong": [
+    "要求する",
+    "教える",
+    "捨てる"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "require"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
    "id": "S23-01",
    "lesson": 23,
    "scene": "L23",
@@ -23528,7 +38306,7 @@ var DECK = {
    "choice": "現れる",
    "wrong": [
     "訴える",
-    "消える",
+    "泣く",
     "遊ぶ"
    ],
    "wrongTypes": [
@@ -24655,6 +39433,618 @@ var DECK = {
    ]
   },
   {
+   "id": "S23-20",
+   "lesson": 23,
+   "scene": "L23",
+   "word": "disappear",
+   "kind": "word",
+   "pos": "動",
+   "meaning": "消える・姿を消す",
+   "phrases": "",
+   "example": [
+    [
+     "The cat ",
+     false
+    ],
+    [
+     "disappeared",
+     true
+    ],
+    [
+     " behind the curtain.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "ネコはカーテンの後ろに",
+     false
+    ],
+    [
+     "消えた",
+     true
+    ],
+    [
+     "。",
+     false
+    ]
+   ],
+   "answers": [
+    "disappeared"
+   ],
+   "clause": "The cat disappeared behind the curtain",
+   "choice": "消える",
+   "wrong": [
+    "がっかりさせる",
+    "鳴く",
+    "歌う"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "disappoint"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S23-21",
+   "lesson": 23,
+   "scene": "L23",
+   "word": "vanish",
+   "kind": "word",
+   "pos": "動",
+   "meaning": "消滅する・姿を消す",
+   "phrases": "",
+   "example": [
+    [
+     "The mouse ",
+     false
+    ],
+    [
+     "vanished",
+     true
+    ],
+    [
+     " into a small hole.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "ネズミは小さい穴へ",
+     false
+    ],
+    [
+     "姿を消した",
+     true
+    ],
+    [
+     "。",
+     false
+    ]
+   ],
+   "answers": [
+    "vanished"
+   ],
+   "clause": "The mouse vanished into a small hole",
+   "choice": "消滅する",
+   "wrong": [
+    "罰する",
+    "歩く",
+    "残る"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "punish"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S23-22",
+   "lesson": 23,
+   "scene": "L23",
+   "word": "remove",
+   "kind": "word",
+   "pos": "動",
+   "meaning": "取り除く・外す",
+   "phrases": "",
+   "example": [
+    [
+     "Please ",
+     false
+    ],
+    [
+     "remove",
+     true
+    ],
+    [
+     " the cat hair from clothes.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "服からネコの毛を",
+     false
+    ],
+    [
+     "取り除いて",
+     true
+    ],
+    [
+     "ください。",
+     false
+    ]
+   ],
+   "answers": [
+    "remove"
+   ],
+   "clause": "Please remove the cat hair from clothes",
+   "choice": "取り除く",
+   "wrong": [
+    "動く",
+    "塗る",
+    "置く"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "move"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S23-23",
+   "lesson": 23,
+   "scene": "L23",
+   "word": "eliminate",
+   "kind": "word",
+   "pos": "動",
+   "meaning": "除去する・なくす",
+   "phrases": "",
+   "example": [
+    [
+     "Good care can ",
+     false
+    ],
+    [
+     "eliminate",
+     true
+    ],
+    [
+     " bad smells.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "よい世話は悪い臭いを",
+     false
+    ],
+    [
+     "なくす",
+     true
+    ],
+    [
+     "ことができる。",
+     false
+    ]
+   ],
+   "answers": [
+    "eliminate"
+   ],
+   "clause": "Good care can eliminate bad smells",
+   "choice": "除去する",
+   "wrong": [
+    "照らす",
+    "残す",
+    "増やす"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "illuminate"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S23-24",
+   "lesson": 23,
+   "scene": "L23",
+   "word": "inherent",
+   "kind": "word",
+   "pos": "形",
+   "meaning": "本来備わった・固有の",
+   "phrases": "",
+   "example": [
+    [
+     "Hunting is ",
+     false
+    ],
+    [
+     "inherent",
+     true
+    ],
+    [
+     " in many cats.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "狩りは多くのネコに",
+     false
+    ],
+    [
+     "本来備わっている",
+     true
+    ],
+    [
+     "。",
+     false
+    ]
+   ],
+   "answers": [
+    "inherent"
+   ],
+   "clause": "Hunting is inherent in many cats",
+   "choice": "本来備わった",
+   "wrong": [
+    "相続した",
+    "とても珍しい",
+    "後で学んだ"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "inherited"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S23-25",
+   "lesson": 23,
+   "scene": "L23",
+   "word": "innate",
+   "kind": "word",
+   "pos": "形",
+   "meaning": "生まれつきの・先天的な",
+   "phrases": "",
+   "example": [
+    [
+     "Cats have an ",
+     false
+    ],
+    [
+     "innate",
+     true
+    ],
+    [
+     " sense of balance.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "ネコには",
+     false
+    ],
+    [
+     "生まれつきの",
+     true
+    ],
+    [
+     "平衡感覚がある。",
+     false
+    ]
+   ],
+   "answers": [
+    "innate"
+   ],
+   "clause": "Cats have an innate sense of balance",
+   "choice": "生まれつきの",
+   "wrong": [
+    "宿屋のような",
+    "とても強い",
+    "とても弱い"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "inn"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S23-26",
+   "lesson": 23,
+   "scene": "L23",
+   "word": "impulse",
+   "kind": "word",
+   "pos": "名",
+   "meaning": "衝動・とっさの気持ち",
+   "phrases": "",
+   "example": [
+    [
+     "The cat felt an ",
+     false
+    ],
+    [
+     "impulse",
+     true
+    ],
+    [
+     " to jump.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "ネコは跳びたい",
+     false
+    ],
+    [
+     "衝動",
+     true
+    ],
+    [
+     "を感じた。",
+     false
+    ]
+   ],
+   "answers": [
+    "impulse"
+   ],
+   "clause": "The cat felt an impulse to jump",
+   "choice": "衝動",
+   "wrong": [
+    "脈",
+    "心",
+    "行動"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "pulse"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S23-27",
+   "lesson": 23,
+   "scene": "L23",
+   "word": "adjust",
+   "kind": "word",
+   "pos": "動",
+   "meaning": "調整する；慣れる",
+   "phrases": "",
+   "example": [
+    [
+     "The owner ",
+     false
+    ],
+    [
+     "adjusted",
+     true
+    ],
+    [
+     " the cat's feeding time.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "飼い主はネコの食事時間を",
+     false
+    ],
+    [
+     "調整した",
+     true
+    ],
+    [
+     "。",
+     false
+    ]
+   ],
+   "answers": [
+    "adjusted"
+   ],
+   "clause": "The owner adjusted the cat's feeding time",
+   "choice": "調整する",
+   "wrong": [
+    "足す",
+    "遅らせる",
+    "忘れる"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "add"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S23-28",
+   "lesson": 23,
+   "scene": "L23",
+   "word": "monopoly",
+   "kind": "word",
+   "pos": "名",
+   "meaning": "独占",
+   "phrases": "",
+   "example": [
+    [
+     "One shop has a ",
+     false
+    ],
+    [
+     "monopoly",
+     true
+    ],
+    [
+     " on cat food.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "一つの店がネコの食べ物を",
+     false
+    ],
+    [
+     "独占",
+     true
+    ],
+    [
+     "している。",
+     false
+    ]
+   ],
+   "answers": [
+    "monopoly"
+   ],
+   "clause": "One shop has a monopoly on cat food",
+   "choice": "独占",
+   "wrong": [
+    "単調さ",
+    "所有者",
+    "競争"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "monotony"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S23-29",
+   "lesson": 23,
+   "scene": "L23",
+   "word": "fatigue",
+   "kind": "word",
+   "pos": "名",
+   "meaning": "疲労・疲れ",
+   "phrases": "",
+   "example": [
+    [
+     "Fatigue",
+     true
+    ],
+    [
+     " made the old cat sleep longer.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "疲労",
+     true
+    ],
+    [
+     "で老ネコは長く眠った。",
+     false
+    ]
+   ],
+   "answers": [
+    "Fatigue"
+   ],
+   "clause": "Fatigue made the old cat sleep longer",
+   "choice": "疲労",
+   "wrong": [
+    "運命",
+    "空腹",
+    "元気"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "fate"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
    "id": "S24-01",
    "lesson": 24,
    "scene": "L24",
@@ -24693,14 +40083,14 @@ var DECK = {
    "clause": "Whenever I see her",
    "choice": "〜するたびに",
    "wrong": [
-    "どこへ〜しても",
+    "しかし",
     "〜する前に",
     "〜したので"
    ],
    "wrongTypes": [
     {
      "type": "形",
-     "note": "wherever"
+     "note": "however"
     },
     {
      "type": "文脈",
@@ -25573,6 +40963,842 @@ var DECK = {
    ]
   },
   {
+   "id": "S24-16",
+   "lesson": 24,
+   "scene": "L24",
+   "word": "wherever",
+   "kind": "word",
+   "pos": "接",
+   "meaning": "どこへ〜しても・どこでも",
+   "phrases": "",
+   "example": [
+    [
+     "Wherever",
+     true
+    ],
+    [
+     " she goes, she smiles politely.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "彼女は",
+     false
+    ],
+    [
+     "どこへ行っても",
+     true
+    ],
+    [
+     "丁寧にほほえむ。",
+     false
+    ]
+   ],
+   "answers": [
+    "Wherever"
+   ],
+   "clause": "Wherever she goes, she smiles politely",
+   "choice": "どこへ〜しても",
+   "wrong": [
+    "いつ〜しても",
+    "〜のあとで",
+    "〜だから"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "whenever"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S24-17",
+   "lesson": 24,
+   "scene": "L24",
+   "word": "sibling",
+   "kind": "word",
+   "pos": "名",
+   "meaning": "兄弟姉妹",
+   "phrases": "",
+   "example": [
+    [
+     "Her ",
+     false
+    ],
+    [
+     "sibling",
+     true
+    ],
+    [
+     " smiles in a different way.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "彼女の",
+     false
+    ],
+    [
+     "兄弟姉妹",
+     true
+    ],
+    [
+     "は異なる笑い方をする。",
+     false
+    ]
+   ],
+   "answers": [
+    "sibling"
+   ],
+   "clause": "Her sibling smiles in a different way",
+   "choice": "兄弟姉妹",
+   "wrong": [
+    "独身者",
+    "友人",
+    "先生"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "single"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S24-18",
+   "lesson": 24,
+   "scene": "L24",
+   "word": "ultimate",
+   "kind": "word",
+   "pos": "形",
+   "meaning": "究極の・最終的な",
+   "phrases": "",
+   "example": [
+    [
+     "The ",
+     false
+    ],
+    [
+     "ultimate",
+     true
+    ],
+    [
+     " goal is mutual understanding.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "究極の",
+     true
+    ],
+    [
+     "目標は相互理解だ。",
+     false
+    ]
+   ],
+   "answers": [
+    "ultimate"
+   ],
+   "clause": "The ultimate goal is mutual understanding",
+   "choice": "究極の",
+   "wrong": [
+    "推定の",
+    "相対的な",
+    "最初の"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "estimate"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S24-19",
+   "lesson": 24,
+   "scene": "L24",
+   "word": "disappoint",
+   "kind": "word",
+   "pos": "動",
+   "meaning": "がっかりさせる",
+   "phrases": "",
+   "example": [
+    [
+     "A cold smile may ",
+     false
+    ],
+    [
+     "disappoint",
+     true
+    ],
+    [
+     " visitors.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "冷たいほほえみは訪問者を",
+     false
+    ],
+    [
+     "がっかりさせる",
+     true
+    ],
+    [
+     "ことがある。",
+     false
+    ]
+   ],
+   "answers": [
+    "disappoint"
+   ],
+   "clause": "A cold smile may disappoint visitors",
+   "choice": "がっかりさせる",
+   "wrong": [
+    "姿を消す",
+    "怒らせる",
+    "眠らせる"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "disappear"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S24-20",
+   "lesson": 24,
+   "scene": "L24",
+   "word": "recession",
+   "kind": "word",
+   "pos": "名",
+   "meaning": "不況・景気後退",
+   "phrases": "",
+   "example": [
+    [
+     "During a ",
+     false
+    ],
+    [
+     "recession",
+     true
+    ],
+    [
+     ", shops hire fewer workers.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "不況",
+     true
+    ],
+    [
+     "の間、店は労働者をあまり雇わない。",
+     false
+    ]
+   ],
+   "answers": [
+    "recession"
+   ],
+   "clause": "During a recession, shops hire fewer workers",
+   "choice": "不況",
+   "wrong": [
+    "休憩",
+    "仕事",
+    "成長"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "recess"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S24-21",
+   "lesson": 24,
+   "scene": "L24",
+   "word": "suppress",
+   "kind": "word",
+   "pos": "動",
+   "meaning": "抑える・鎮める",
+   "phrases": "",
+   "example": [
+    [
+     "She ",
+     false
+    ],
+    [
+     "suppressed",
+     true
+    ],
+    [
+     " a laugh during the ceremony.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "彼女は式の間笑いを",
+     false
+    ],
+    [
+     "抑えた",
+     true
+    ],
+    [
+     "。",
+     false
+    ]
+   ],
+   "answers": [
+    "suppressed"
+   ],
+   "clause": "She suppressed a laugh during the ceremony",
+   "choice": "抑える",
+   "wrong": [
+    "支持する",
+    "始める",
+    "出す"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "support"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S24-22",
+   "lesson": 24,
+   "scene": "L24",
+   "word": "interpret",
+   "kind": "word",
+   "pos": "動",
+   "meaning": "解釈する；通訳する",
+   "phrases": "",
+   "example": [
+    [
+     "People ",
+     false
+    ],
+    [
+     "interpret",
+     true
+    ],
+    [
+     " smiles in different ways.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "人々はほほえみを異なる方法で",
+     false
+    ],
+    [
+     "解釈する",
+     true
+    ],
+    [
+     "。",
+     false
+    ]
+   ],
+   "answers": [
+    "interpret"
+   ],
+   "clause": "People interpret smiles in different ways",
+   "choice": "解釈する",
+   "wrong": [
+    "中断する",
+    "数える",
+    "書く"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "interrupt"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S24-23",
+   "lesson": 24,
+   "scene": "L24",
+   "word": "steep",
+   "kind": "word",
+   "pos": "形",
+   "meaning": "急な・険しい",
+   "phrases": "",
+   "example": [
+    [
+     "A ",
+     false
+    ],
+    [
+     "steep",
+     true
+    ],
+    [
+     " hill stood behind the village.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "急な",
+     true
+    ],
+    [
+     "丘が村の後ろにあった。",
+     false
+    ]
+   ],
+   "answers": [
+    "steep"
+   ],
+   "clause": "A steep hill stood behind the village",
+   "choice": "急な",
+   "wrong": [
+    "深い",
+    "緩やかな",
+    "平らな"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "deep"
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S24-24",
+   "lesson": 24,
+   "scene": "L24",
+   "word": "polite",
+   "kind": "word",
+   "pos": "形",
+   "meaning": "丁寧な・礼儀正しい",
+   "phrases": "",
+   "example": [
+    [
+     "A ",
+     false
+    ],
+    [
+     "polite",
+     true
+    ],
+    [
+     " smile can hide nervousness.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "丁寧な",
+     true
+    ],
+    [
+     "ほほえみは緊張を隠すことがある。",
+     false
+    ]
+   ],
+   "answers": [
+    "polite"
+   ],
+   "clause": "A polite smile can hide nervousness",
+   "choice": "丁寧な",
+   "wrong": [
+    "政治的な",
+    "大きな",
+    "冷たい"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "political"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S24-25",
+   "lesson": 24,
+   "scene": "L24",
+   "word": "generous",
+   "kind": "word",
+   "pos": "形",
+   "meaning": "寛大な・気前のよい",
+   "phrases": "",
+   "example": [
+    [
+     "A ",
+     false
+    ],
+    [
+     "generous",
+     true
+    ],
+    [
+     " host welcomed every guest.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "寛大な",
+     true
+    ],
+    [
+     "主人はすべての客を歓迎した。",
+     false
+    ]
+   ],
+   "answers": [
+    "generous"
+   ],
+   "clause": "A generous host welcomed every guest",
+   "choice": "寛大な",
+   "wrong": [
+    "本物の",
+    "裕福な",
+    "厳しい"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "genuine"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S24-26",
+   "lesson": 24,
+   "scene": "L24",
+   "word": "border",
+   "kind": "word",
+   "pos": "名",
+   "meaning": "国境・境界",
+   "phrases": "",
+   "example": [
+    [
+     "Smiles change meaning across a ",
+     false
+    ],
+    [
+     "border",
+     true
+    ],
+    [
+     ".",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "ほほえみは",
+     false
+    ],
+    [
+     "国境",
+     true
+    ],
+    [
+     "を越えると意味が変わる。",
+     false
+    ]
+   ],
+   "answers": [
+    "border"
+   ],
+   "clause": "Smiles change meaning across a border",
+   "choice": "国境",
+   "wrong": [
+    "板",
+    "店",
+    "中心"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "board"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S24-27",
+   "lesson": 24,
+   "scene": "L24",
+   "word": "boundary",
+   "kind": "word",
+   "pos": "名",
+   "meaning": "境界・境目",
+   "phrases": "",
+   "example": [
+    [
+     "Culture sets a ",
+     false
+    ],
+    [
+     "boundary",
+     true
+    ],
+    [
+     " for polite smiles.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "文化は丁寧なほほえみに",
+     false
+    ],
+    [
+     "境界",
+     true
+    ],
+    [
+     "を設ける。",
+     false
+    ]
+   ],
+   "answers": [
+    "boundary"
+   ],
+   "clause": "Culture sets a boundary for polite smiles",
+   "choice": "境界",
+   "wrong": [
+    "賞金",
+    "習慣",
+    "入口"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "bounty"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S24-28",
+   "lesson": 24,
+   "scene": "L24",
+   "word": "grand",
+   "kind": "word",
+   "pos": "形",
+   "meaning": "壮大な・立派な",
+   "phrases": "",
+   "example": [
+    [
+     "A ",
+     false
+    ],
+    [
+     "grand",
+     true
+    ],
+    [
+     " building stood near the square.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "壮大な",
+     true
+    ],
+    [
+     "建物が広場の近くにあった。",
+     false
+    ]
+   ],
+   "answers": [
+    "grand"
+   ],
+   "clause": "A grand building stood near the square",
+   "choice": "壮大な",
+   "wrong": [
+    "土地の",
+    "有名な",
+    "小さい"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "land"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S24-29",
+   "lesson": 24,
+   "scene": "L24",
+   "word": "alien",
+   "kind": "word",
+   "pos": "名",
+   "meaning": "外国人；異星人",
+   "phrases": "",
+   "example": [
+    [
+     "An ",
+     false
+    ],
+    [
+     "alien",
+     true
+    ],
+    [
+     " may misread a local smile.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "外国人",
+     true
+    ],
+    [
+     "は地元のほほえみを読み違えることがある。",
+     false
+    ]
+   ],
+   "answers": [
+    "alien"
+   ],
+   "clause": "An alien may misread a local smile",
+   "choice": "外国人",
+   "wrong": [
+    "同盟",
+    "旅行者",
+    "同級生"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "alliance"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
    "id": "S25-01",
    "lesson": 25,
    "scene": "L25",
@@ -25988,7 +42214,7 @@ var DECK = {
    "choice": "安定",
    "wrong": [
     "能力",
-    "信頼",
+    "変化",
     "不安"
    ],
    "wrongTypes": [
@@ -26605,7 +42831,7 @@ var DECK = {
    "wrong": [
     "無敵の",
     "複雑な",
-    "明らかな"
+    "重い"
    ],
    "wrongTypes": [
     {
@@ -27107,6 +43333,1206 @@ var DECK = {
     {
      "type": "形",
      "note": "bell"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S25-26",
+   "lesson": 25,
+   "scene": "L25",
+   "word": "respectively",
+   "kind": "word",
+   "pos": "副",
+   "meaning": "それぞれ・各々",
+   "phrases": "",
+   "example": [
+    [
+     "Mothers and children smiled warmly and shyly, ",
+     false
+    ],
+    [
+     "respectively",
+     true
+    ],
+    [
+     ".",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "母親たちと子どもたちは",
+     false
+    ],
+    [
+     "それぞれ",
+     true
+    ],
+    [
+     "温かく、恥ずかしそうにほほえんだ。",
+     false
+    ]
+   ],
+   "answers": [
+    "respectively"
+   ],
+   "clause": "Mothers and children smiled warmly and shyly, respectively",
+   "choice": "それぞれ",
+   "wrong": [
+    "尊敬して",
+    "一緒に",
+    "ゆっくり"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "respectfully"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S25-27",
+   "lesson": 25,
+   "scene": "L25",
+   "word": "ridiculous",
+   "kind": "word",
+   "pos": "形",
+   "meaning": "ばかげた・滑稽な",
+   "phrases": "",
+   "example": [
+    [
+     "It is ",
+     false
+    ],
+    [
+     "ridiculous",
+     true
+    ],
+    [
+     " to judge by smiles alone.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "ほほえみだけで判断するのは",
+     false
+    ],
+    [
+     "ばかげている",
+     true
+    ],
+    [
+     "。",
+     false
+    ]
+   ],
+   "answers": [
+    "ridiculous"
+   ],
+   "clause": "It is ridiculous to judge by smiles alone",
+   "choice": "ばかげた",
+   "wrong": [
+    "根本的な",
+    "簡単な",
+    "真剣な"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "radical"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S25-28",
+   "lesson": 25,
+   "scene": "L25",
+   "word": "criterion",
+   "kind": "word",
+   "pos": "名",
+   "meaning": "基準・尺度",
+   "phrases": "",
+   "example": [
+    [
+     "Smile length is one ",
+     false
+    ],
+    [
+     "criterion",
+     true
+    ],
+    [
+     " in the study.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "ほほえみの長さは研究の一つの",
+     false
+    ],
+    [
+     "基準",
+     true
+    ],
+    [
+     "だ。",
+     false
+    ]
+   ],
+   "answers": [
+    "criterion"
+   ],
+   "clause": "Smile length is one criterion in the study",
+   "choice": "基準",
+   "wrong": [
+    "批判",
+    "条件",
+    "結果"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "criticism"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S25-29",
+   "lesson": 25,
+   "scene": "L25",
+   "word": "axis",
+   "kind": "word",
+   "pos": "名",
+   "meaning": "軸・中心線",
+   "phrases": "",
+   "example": [
+    [
+     "The graph has culture on one ",
+     false
+    ],
+    [
+     "axis",
+     true
+    ],
+    [
+     ".",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "グラフは一つの",
+     false
+    ],
+    [
+     "軸",
+     true
+    ],
+    [
+     "に文化を持つ。",
+     false
+    ]
+   ],
+   "answers": [
+    "axis"
+   ],
+   "clause": "The graph has culture on one axis",
+   "choice": "軸",
+   "wrong": [
+    "出口",
+    "色",
+    "中心"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "exit"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S25-30",
+   "lesson": 25,
+   "scene": "L25",
+   "word": "index",
+   "kind": "word",
+   "pos": "名",
+   "meaning": "指標；索引",
+   "phrases": "",
+   "example": [
+    [
+     "The ",
+     false
+    ],
+    [
+     "index",
+     true
+    ],
+    [
+     " measures trust in strangers.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "指標",
+     true
+    ],
+    [
+     "は見知らぬ人への信頼を測る。",
+     false
+    ]
+   ],
+   "answers": [
+    "index"
+   ],
+   "clause": "The index measures trust in strangers",
+   "choice": "指標",
+   "wrong": [
+    "内側",
+    "名前",
+    "場所"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "inside"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S25-31",
+   "lesson": 25,
+   "scene": "L25",
+   "word": "legislation",
+   "kind": "word",
+   "pos": "名",
+   "meaning": "法律；立法",
+   "phrases": "",
+   "example": [
+    [
+     "New ",
+     false
+    ],
+    [
+     "legislation",
+     true
+    ],
+    [
+     " protects workers from harassment.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "新しい",
+     false
+    ],
+    [
+     "法律",
+     true
+    ],
+    [
+     "は労働者を嫌がらせから守る。",
+     false
+    ]
+   ],
+   "answers": [
+    "legislation"
+   ],
+   "clause": "New legislation protects workers from harassment",
+   "choice": "法律",
+   "wrong": [
+    "登録",
+    "税金",
+    "裁判"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "registration"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S25-32",
+   "lesson": 25,
+   "scene": "L25",
+   "word": "council",
+   "kind": "word",
+   "pos": "名",
+   "meaning": "評議会・地方議会",
+   "phrases": "",
+   "example": [
+    [
+     "The city ",
+     false
+    ],
+    [
+     "council",
+     true
+    ],
+    [
+     " discussed public manners.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "市の",
+     false
+    ],
+    [
+     "評議会",
+     true
+    ],
+    [
+     "は公共のマナーを議論した。",
+     false
+    ]
+   ],
+   "answers": [
+    "council"
+   ],
+   "clause": "The city council discussed public manners",
+   "choice": "評議会",
+   "wrong": [
+    "助言",
+    "市民",
+    "学校"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "counsel"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S25-33",
+   "lesson": 25,
+   "scene": "L25",
+   "word": "parliament",
+   "kind": "word",
+   "pos": "名",
+   "meaning": "国会・議会",
+   "phrases": "",
+   "example": [
+    [
+     "Parliament",
+     true
+    ],
+    [
+     " debated the new law.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "国会",
+     true
+    ],
+    [
+     "は新しい法律を議論した。",
+     false
+    ]
+   ],
+   "answers": [
+    "Parliament"
+   ],
+   "clause": "Parliament debated the new law",
+   "choice": "国会",
+   "wrong": [
+    "親",
+    "国民",
+    "市役所"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "parent"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S25-34",
+   "lesson": 25,
+   "scene": "L25",
+   "word": "justice",
+   "kind": "word",
+   "pos": "名",
+   "meaning": "正義・公正",
+   "phrases": "",
+   "example": [
+    [
+     "Justice",
+     true
+    ],
+    [
+     " should not depend on appearance.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "正義",
+     true
+    ],
+    [
+     "は見た目によるべきではない。",
+     false
+    ]
+   ],
+   "answers": [
+    "Justice"
+   ],
+   "clause": "Justice should not depend on appearance",
+   "choice": "正義",
+   "wrong": [
+    "果汁",
+    "権利",
+    "罰"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "juice"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S25-35",
+   "lesson": 25,
+   "scene": "L25",
+   "word": "violate",
+   "kind": "word",
+   "pos": "動",
+   "meaning": "違反する；侵す",
+   "phrases": "",
+   "example": [
+    [
+     "Drivers must not ",
+     false
+    ],
+    [
+     "violate",
+     true
+    ],
+    [
+     " traffic laws.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "運転者は交通法規に",
+     false
+    ],
+    [
+     "違反して",
+     true
+    ],
+    [
+     "はならない。",
+     false
+    ]
+   ],
+   "answers": [
+    "violate"
+   ],
+   "clause": "Drivers must not violate traffic laws",
+   "choice": "違反する",
+   "wrong": [
+    "振動する",
+    "読む",
+    "守る"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "vibrate"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S25-36",
+   "lesson": 25,
+   "scene": "L25",
+   "word": "contract",
+   "kind": "word",
+   "pos": "名",
+   "meaning": "契約",
+   "phrases": "",
+   "example": [
+    [
+     "The ",
+     false
+    ],
+    [
+     "contract",
+     true
+    ],
+    [
+     " requires polite service.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "契約",
+     true
+    ],
+    [
+     "は丁寧なサービスを求める。",
+     false
+    ]
+   ],
+   "answers": [
+    "contract"
+   ],
+   "clause": "The contract requires polite service",
+   "choice": "契約",
+   "wrong": [
+    "接触",
+    "店",
+    "手紙"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "contact"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S25-37",
+   "lesson": 25,
+   "scene": "L25",
+   "word": "treaty",
+   "kind": "word",
+   "pos": "名",
+   "meaning": "条約",
+   "phrases": "",
+   "example": [
+    [
+     "The ",
+     false
+    ],
+    [
+     "treaty",
+     true
+    ],
+    [
+     " improved relations between countries.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "条約",
+     true
+    ],
+    [
+     "は国々の関係を改善した。",
+     false
+    ]
+   ],
+   "answers": [
+    "treaty"
+   ],
+   "clause": "The treaty improved relations between countries",
+   "choice": "条約",
+   "wrong": [
+    "治療",
+    "国境",
+    "戦争"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "treatment"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S25-38",
+   "lesson": 25,
+   "scene": "L25",
+   "word": "criminal",
+   "kind": "word",
+   "pos": "名",
+   "meaning": "犯罪者",
+   "phrases": "",
+   "example": [
+    [
+     "The ",
+     false
+    ],
+    [
+     "criminal",
+     true
+    ],
+    [
+     " hid his face from cameras.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "犯罪者",
+     true
+    ],
+    [
+     "はカメラから顔を隠した。",
+     false
+    ]
+   ],
+   "answers": [
+    "criminal"
+   ],
+   "clause": "The criminal hid his face from cameras",
+   "choice": "犯罪者",
+   "wrong": [
+    "動物",
+    "裁判官",
+    "警察官"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "animal"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S25-39",
+   "lesson": 25,
+   "scene": "L25",
+   "word": "guilty",
+   "kind": "word",
+   "pos": "形",
+   "meaning": "有罪の；罪悪感のある",
+   "phrases": "",
+   "example": [
+    [
+     "The court found him ",
+     false
+    ],
+    [
+     "guilty",
+     true
+    ],
+    [
+     ".",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "裁判所は彼を",
+     false
+    ],
+    [
+     "有罪",
+     true
+    ],
+    [
+     "とした。",
+     false
+    ]
+   ],
+   "answers": [
+    "guilty"
+   ],
+   "clause": "The court found him guilty",
+   "choice": "有罪の",
+   "wrong": [
+    "汚い",
+    "怒った",
+    "無罪の"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "dirty"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S25-40",
+   "lesson": 25,
+   "scene": "L25",
+   "word": "theft",
+   "kind": "word",
+   "pos": "名",
+   "meaning": "盗み・窃盗",
+   "phrases": "",
+   "example": [
+    [
+     "Theft",
+     true
+    ],
+    [
+     " increased during the festival.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "祭りの間",
+     false
+    ],
+    [
+     "盗み",
+     true
+    ],
+    [
+     "が増えた。",
+     false
+    ]
+   ],
+   "answers": [
+    "Theft"
+   ],
+   "clause": "Theft increased during the festival",
+   "choice": "盗み",
+   "wrong": [
+    "左",
+    "逮捕",
+    "刑罰"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "left"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S25-41",
+   "lesson": 25,
+   "scene": "L25",
+   "word": "murder",
+   "kind": "word",
+   "pos": "名",
+   "meaning": "殺人",
+   "phrases": "",
+   "example": [
+    [
+     "The novel begins with a ",
+     false
+    ],
+    [
+     "murder",
+     true
+    ],
+    [
+     ".",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "小説は",
+     false
+    ],
+    [
+     "殺人",
+     true
+    ],
+    [
+     "で始まる。",
+     false
+    ]
+   ],
+   "answers": [
+    "murder"
+   ],
+   "clause": "The novel begins with a murder",
+   "choice": "殺人",
+   "wrong": [
+    "つぶやき",
+    "結婚",
+    "事故"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "murmur"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S25-42",
+   "lesson": 25,
+   "scene": "L25",
+   "word": "destiny",
+   "kind": "word",
+   "pos": "名",
+   "meaning": "運命・宿命",
+   "phrases": "",
+   "example": [
+    [
+     "She believed smiles could change ",
+     false
+    ],
+    [
+     "destiny",
+     true
+    ],
+    [
+     ".",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "彼女はほほえみが",
+     false
+    ],
+    [
+     "運命",
+     true
+    ],
+    [
+     "を変えられると信じた。",
+     false
+    ]
+   ],
+   "answers": [
+    "destiny"
+   ],
+   "clause": "She believed smiles could change destiny",
+   "choice": "運命",
+   "wrong": [
+    "密度",
+    "仕事",
+    "過去"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "density"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S25-43",
+   "lesson": 25,
+   "scene": "L25",
+   "word": "fatal",
+   "kind": "word",
+   "pos": "形",
+   "meaning": "致命的な・命にかかわる",
+   "phrases": "",
+   "example": [
+    [
+     "A ",
+     false
+    ],
+    [
+     "fatal",
+     true
+    ],
+    [
+     " mistake ended the negotiation.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "致命的な",
+     true
+    ],
+    [
+     "間違いが交渉を終わらせた。",
+     false
+    ]
+   ],
+   "answers": [
+    "fatal"
+   ],
+   "clause": "A fatal mistake ended the negotiation",
+   "choice": "致命的な",
+   "wrong": [
+    "運命の",
+    "珍しい",
+    "安全な"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "fate"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S25-44",
+   "lesson": 25,
+   "scene": "L25",
+   "word": "visible",
+   "kind": "word",
+   "pos": "形",
+   "meaning": "目に見える；明らかな",
+   "phrases": "",
+   "example": [
+    [
+     "Her smile was ",
+     false
+    ],
+    [
+     "visible",
+     true
+    ],
+    [
+     " across the room.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "彼女のほほえみは部屋の向こうから",
+     false
+    ],
+    [
+     "見えた",
+     true
+    ],
+    [
+     "。",
+     false
+    ]
+   ],
+   "answers": [
+    "visible"
+   ],
+   "clause": "Her smile was visible across the room",
+   "choice": "目に見える",
+   "wrong": [
+    "可能な",
+    "大きな",
+    "隠れた"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "possible"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S25-45",
+   "lesson": 25,
+   "scene": "L25",
+   "word": "silly",
+   "kind": "word",
+   "pos": "形",
+   "meaning": "ばかな・愚かな",
+   "phrases": "",
+   "example": [
+    [
+     "It was ",
+     false
+    ],
+    [
+     "silly",
+     true
+    ],
+    [
+     " to fear every smile.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "すべてのほほえみを恐れるのは",
+     false
+    ],
+    [
+     "ばか",
+     true
+    ],
+    [
+     "だった。",
+     false
+    ]
+   ],
+   "answers": [
+    "silly"
+   ],
+   "clause": "It was silly to fear every smile",
+   "choice": "ばかな",
+   "wrong": [
+    "絹のような",
+    "楽しい",
+    "賢い"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "silky"
     },
     {
      "type": "文脈",
@@ -28169,6 +45595,668 @@ var DECK = {
    ]
   },
   {
+   "id": "S26-18",
+   "lesson": 26,
+   "scene": "L26",
+   "word": "assume",
+   "kind": "word",
+   "pos": "動",
+   "meaning": "仮定する；思い込む",
+   "phrases": "",
+   "example": [
+    [
+     "Assume",
+     true
+    ],
+    [
+     " the smile is friendly for now.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "今はそのほほえみが友好的だと",
+     false
+    ],
+    [
+     "仮定しなさい",
+     true
+    ],
+    [
+     "。",
+     false
+    ]
+   ],
+   "answers": [
+    "Assume"
+   ],
+   "clause": "Assume the smile is friendly for now",
+   "choice": "仮定する",
+   "wrong": [
+    "再開する",
+    "記録する",
+    "知る"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "resume"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S26-19",
+   "lesson": 26,
+   "scene": "L26",
+   "word": "sequence",
+   "kind": "word",
+   "pos": "名",
+   "meaning": "順序；連続",
+   "phrases": "",
+   "example": [
+    [
+     "The ",
+     false
+    ],
+    [
+     "sequence",
+     true
+    ],
+    [
+     " of expressions matters.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "表情の",
+     false
+    ],
+    [
+     "順序",
+     true
+    ],
+    [
+     "が重要だ。",
+     false
+    ]
+   ],
+   "answers": [
+    "sequence"
+   ],
+   "clause": "The sequence of expressions matters",
+   "choice": "順序",
+   "wrong": [
+    "頻度",
+    "色",
+    "終わり"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "frequency"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S26-20",
+   "lesson": 26,
+   "scene": "L26",
+   "word": "version",
+   "kind": "word",
+   "pos": "名",
+   "meaning": "版；形",
+   "phrases": "",
+   "example": [
+    [
+     "This ",
+     false
+    ],
+    [
+     "version",
+     true
+    ],
+    [
+     " of the story is shorter.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "この",
+     false
+    ],
+    [
+     "版",
+     true
+    ],
+    [
+     "の物語は短い。",
+     false
+    ]
+   ],
+   "answers": [
+    "version"
+   ],
+   "clause": "This version of the story is shorter",
+   "choice": "版",
+   "wrong": [
+    "視力",
+    "結末",
+    "原文"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "vision"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S26-21",
+   "lesson": 26,
+   "scene": "L26",
+   "word": "makeup",
+   "kind": "word",
+   "pos": "名",
+   "meaning": "化粧；構成",
+   "phrases": "",
+   "example": [
+    [
+     "Makeup",
+     true
+    ],
+    [
+     " can change how a smile looks.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "化粧",
+     true
+    ],
+    [
+     "はほほえみの見え方を変えることがある。",
+     false
+    ]
+   ],
+   "answers": [
+    "Makeup"
+   ],
+   "clause": "Makeup can change how a smile looks",
+   "choice": "化粧",
+   "wrong": [
+    "作ること",
+    "服",
+    "髪"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "make"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S26-22",
+   "lesson": 26,
+   "scene": "L26",
+   "word": "wisdom",
+   "kind": "word",
+   "pos": "名",
+   "meaning": "知恵・賢さ",
+   "phrases": "",
+   "example": [
+    [
+     "Wisdom",
+     true
+    ],
+    [
+     " helps us read faces carefully.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "知恵",
+     true
+    ],
+    [
+     "は顔を注意深く読む助けになる。",
+     false
+    ]
+   ],
+   "answers": [
+    "Wisdom"
+   ],
+   "clause": "Wisdom helps us read faces carefully",
+   "choice": "知恵",
+   "wrong": [
+    "自由",
+    "勇気",
+    "記憶"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "freedom"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S26-23",
+   "lesson": 26,
+   "scene": "L26",
+   "word": "likewise",
+   "kind": "word",
+   "pos": "副",
+   "meaning": "同様に・同じく",
+   "phrases": "",
+   "example": [
+    [
+     "She smiled, and he ",
+     false
+    ],
+    [
+     "likewise",
+     true
+    ],
+    [
+     " nodded.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "彼女はほほえみ、彼も",
+     false
+    ],
+    [
+     "同様に",
+     true
+    ],
+    [
+     "うなずいた。",
+     false
+    ]
+   ],
+   "answers": [
+    "likewise"
+   ],
+   "clause": "and he likewise nodded",
+   "choice": "同様に",
+   "wrong": [
+    "賢く",
+    "一緒に",
+    "別々に"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "wisely"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S26-24",
+   "lesson": 26,
+   "scene": "L26",
+   "word": "deserve",
+   "kind": "word",
+   "pos": "動",
+   "meaning": "値する・受けるに足る",
+   "phrases": "",
+   "example": [
+    [
+     "Everyone ",
+     false
+    ],
+    [
+     "deserves",
+     true
+    ],
+    [
+     " respectful treatment.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "誰もが敬意ある扱いを",
+     false
+    ],
+    [
+     "受けるに値する",
+     true
+    ],
+    [
+     "。",
+     false
+    ]
+   ],
+   "answers": [
+    "deserves"
+   ],
+   "clause": "Everyone deserves respectful treatment",
+   "choice": "値する",
+   "wrong": [
+    "保存する",
+    "求める",
+    "失う"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "preserve"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S26-25",
+   "lesson": 26,
+   "scene": "L26",
+   "word": "express",
+   "kind": "word",
+   "pos": "動",
+   "meaning": "表す・表現する",
+   "phrases": "",
+   "example": [
+    [
+     "A smile can ",
+     false
+    ],
+    [
+     "express",
+     true
+    ],
+    [
+     " welcome or fear.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "ほほえみは歓迎や恐れを",
+     false
+    ],
+    [
+     "表す",
+     true
+    ],
+    [
+     "ことがある。",
+     false
+    ]
+   ],
+   "answers": [
+    "express"
+   ],
+   "clause": "A smile can express welcome or fear",
+   "choice": "表す",
+   "wrong": [
+    "抑える",
+    "数える",
+    "隠す"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "suppress"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S26-26",
+   "lesson": 26,
+   "scene": "L26",
+   "word": "esteem",
+   "kind": "word",
+   "pos": "名",
+   "meaning": "尊敬；評価",
+   "phrases": "",
+   "example": [
+    [
+     "She earned the ",
+     false
+    ],
+    [
+     "esteem",
+     true
+    ],
+    [
+     " of her coworkers.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "彼女は同僚の",
+     false
+    ],
+    [
+     "尊敬",
+     true
+    ],
+    [
+     "を得た。",
+     false
+    ]
+   ],
+   "answers": [
+    "esteem"
+   ],
+   "clause": "She earned the esteem of her coworkers",
+   "choice": "尊敬",
+   "wrong": [
+    "蒸気",
+    "信頼",
+    "給料"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "steam"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S26-27",
+   "lesson": 26,
+   "scene": "L26",
+   "word": "welfare",
+   "kind": "word",
+   "pos": "名",
+   "meaning": "福祉；幸福",
+   "phrases": "",
+   "example": [
+    [
+     "Public ",
+     false
+    ],
+    [
+     "welfare",
+     true
+    ],
+    [
+     " includes mental health.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "公共の",
+     false
+    ],
+    [
+     "福祉",
+     true
+    ],
+    [
+     "には心の健康が含まれる。",
+     false
+    ]
+   ],
+   "answers": [
+    "welfare"
+   ],
+   "clause": "Public welfare includes mental health",
+   "choice": "福祉",
+   "wrong": [
+    "税金",
+    "戦争",
+    "苦しみ"
+   ],
+   "wrongTypes": [
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "形",
+     "note": "warfare"
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S26-28",
+   "lesson": 26,
+   "scene": "L26",
+   "word": "extend",
+   "kind": "word",
+   "pos": "動",
+   "meaning": "伸ばす；広げる",
+   "phrases": "",
+   "example": [
+    [
+     "She ",
+     false
+    ],
+    [
+     "extended",
+     true
+    ],
+    [
+     " her hand with a smile.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "彼女はほほえんで手を",
+     false
+    ],
+    [
+     "伸ばした",
+     true
+    ],
+    [
+     "。",
+     false
+    ]
+   ],
+   "answers": [
+    "extended"
+   ],
+   "clause": "She extended her hand with a smile",
+   "choice": "伸ばす",
+   "wrong": [
+    "意図する",
+    "曲げる",
+    "切る"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "intend"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
    "id": "S27-01",
    "lesson": 27,
    "scene": "L27",
@@ -28212,7 +46300,7 @@ var DECK = {
    "choice": "ささげる",
    "wrong": [
     "宣言する",
-    "続ける",
+    "忘れる",
     "避ける"
    ],
    "wrongTypes": [
@@ -28701,7 +46789,7 @@ var DECK = {
    "wrong": [
     "別々の",
     "退屈な",
-    "単純な"
+    "安い"
    ],
    "wrongTypes": [
     {
@@ -29141,6 +47229,680 @@ var DECK = {
     {
      "type": "形",
      "note": "advertisement"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S27-17",
+   "lesson": 27,
+   "scene": "L27",
+   "word": "civilization",
+   "kind": "word",
+   "pos": "名",
+   "meaning": "文明",
+   "phrases": "",
+   "example": [
+    [
+     "Books preserve the memory of ",
+     false
+    ],
+    [
+     "civilization",
+     true
+    ],
+    [
+     ".",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "本は",
+     false
+    ],
+    [
+     "文明",
+     true
+    ],
+    [
+     "の記憶を保存する。",
+     false
+    ]
+   ],
+   "answers": [
+    "civilization"
+   ],
+   "clause": "Books preserve the memory of civilization",
+   "choice": "文明",
+   "wrong": [
+    "組織",
+    "言語",
+    "自然"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "organization"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S27-18",
+   "lesson": 27,
+   "scene": "L27",
+   "word": "discipline",
+   "kind": "word",
+   "pos": "名",
+   "meaning": "規律；学問分野",
+   "phrases": "",
+   "example": [
+    [
+     "Reading daily requires ",
+     false
+    ],
+    [
+     "discipline",
+     true
+    ],
+    [
+     ".",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "毎日読むには",
+     false
+    ],
+    [
+     "規律",
+     true
+    ],
+    [
+     "が必要だ。",
+     false
+    ]
+   ],
+   "answers": [
+    "discipline"
+   ],
+   "clause": "Reading daily requires discipline",
+   "choice": "規律",
+   "wrong": [
+    "弟子",
+    "休み",
+    "自由"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "disciple"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S27-19",
+   "lesson": 27,
+   "scene": "L27",
+   "word": "gradually",
+   "kind": "word",
+   "pos": "副",
+   "meaning": "徐々に・少しずつ",
+   "phrases": "",
+   "example": [
+    [
+     "Vocabulary grows ",
+     false
+    ],
+    [
+     "gradually",
+     true
+    ],
+    [
+     " through reading.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "語彙は読書を通して",
+     false
+    ],
+    [
+     "徐々に",
+     true
+    ],
+    [
+     "増える。",
+     false
+    ]
+   ],
+   "answers": [
+    "gradually"
+   ],
+   "clause": "Vocabulary grows gradually through reading",
+   "choice": "徐々に",
+   "wrong": [
+    "実は",
+    "速く",
+    "急に"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "actually"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S27-20",
+   "lesson": 27,
+   "scene": "L27",
+   "word": "aging",
+   "kind": "word",
+   "pos": "名",
+   "meaning": "老化・加齢",
+   "phrases": "",
+   "example": [
+    [
+     "Reading may slow mental ",
+     false
+    ],
+    [
+     "aging",
+     true
+    ],
+    [
+     ".",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "読書は心の",
+     false
+    ],
+    [
+     "老化",
+     true
+    ],
+    [
+     "を遅らせることがある。",
+     false
+    ]
+   ],
+   "answers": [
+    "aging"
+   ],
+   "clause": "Reading may slow mental aging",
+   "choice": "老化",
+   "wrong": [
+    "代理人",
+    "若さ",
+    "死"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "agent"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S27-21",
+   "lesson": 27,
+   "scene": "L27",
+   "word": "detail",
+   "kind": "word",
+   "pos": "名",
+   "meaning": "詳細・細部",
+   "phrases": "",
+   "example": [
+    [
+     "Notice every ",
+     false
+    ],
+    [
+     "detail",
+     true
+    ],
+    [
+     " in the story.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "物語のすべての",
+     false
+    ],
+    [
+     "詳細",
+     true
+    ],
+    [
+     "に気づきなさい。",
+     false
+    ]
+   ],
+   "answers": [
+    "detail"
+   ],
+   "clause": "Notice every detail in the story",
+   "choice": "詳細",
+   "wrong": [
+    "小売",
+    "記録",
+    "全体"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "retail"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S27-22",
+   "lesson": 27,
+   "scene": "L27",
+   "word": "subtle",
+   "kind": "word",
+   "pos": "形",
+   "meaning": "微妙な・繊細な",
+   "phrases": "",
+   "example": [
+    [
+     "A ",
+     false
+    ],
+    [
+     "subtle",
+     true
+    ],
+    [
+     " change alters the meaning.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "微妙な",
+     true
+    ],
+    [
+     "変化が意味を変える。",
+     false
+    ]
+   ],
+   "answers": [
+    "subtle"
+   ],
+   "clause": "A subtle change alters the meaning",
+   "choice": "微妙な",
+   "wrong": [
+    "定住した",
+    "新しい",
+    "明らかな"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "settle"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S27-23",
+   "lesson": 27,
+   "scene": "L27",
+   "word": "faint",
+   "kind": "word",
+   "pos": "形",
+   "meaning": "かすかな・弱い",
+   "phrases": "",
+   "example": [
+    [
+     "A ",
+     false
+    ],
+    [
+     "faint",
+     true
+    ],
+    [
+     " light came through the window.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "かすかな",
+     true
+    ],
+    [
+     "光が窓を通して入った。",
+     false
+    ]
+   ],
+   "answers": [
+    "faint"
+   ],
+   "clause": "A faint light came through the window",
+   "choice": "かすかな",
+   "wrong": [
+    "塗った",
+    "明るい",
+    "強い"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "paint"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S27-24",
+   "lesson": 27,
+   "scene": "L27",
+   "word": "substance",
+   "kind": "word",
+   "pos": "名",
+   "meaning": "物質；内容",
+   "phrases": "",
+   "example": [
+    [
+     "This ",
+     false
+    ],
+    [
+     "substance",
+     true
+    ],
+    [
+     " is safe for children.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "この",
+     false
+    ],
+    [
+     "物質",
+     true
+    ],
+    [
+     "は子どもに安全だ。",
+     false
+    ]
+   ],
+   "answers": [
+    "substance"
+   ],
+   "clause": "This substance is safe for children",
+   "choice": "物質",
+   "wrong": [
+    "距離",
+    "色",
+    "表面"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "distance"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S27-25",
+   "lesson": 27,
+   "scene": "L27",
+   "word": "infrastructure",
+   "kind": "word",
+   "pos": "名",
+   "meaning": "基盤・社会基盤",
+   "phrases": "",
+   "example": [
+    [
+     "Libraries form important ",
+     false
+    ],
+    [
+     "infrastructure",
+     true
+    ],
+    [
+     " for learning.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "図書館は学びのための重要な",
+     false
+    ],
+    [
+     "基盤",
+     true
+    ],
+    [
+     "を形作る。",
+     false
+    ]
+   ],
+   "answers": [
+    "infrastructure"
+   ],
+   "clause": "Libraries form important infrastructure for learning",
+   "choice": "基盤",
+   "wrong": [
+    "指示",
+    "規則",
+    "学生"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "instruction"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S27-26",
+   "lesson": 27,
+   "scene": "L27",
+   "word": "venture",
+   "kind": "word",
+   "pos": "名",
+   "meaning": "冒険的事業・試み",
+   "phrases": "",
+   "example": [
+    [
+     "Their new ",
+     false
+    ],
+    [
+     "venture",
+     true
+    ],
+    [
+     " sells used books online.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "彼らの新しい",
+     false
+    ],
+    [
+     "事業",
+     true
+    ],
+    [
+     "は中古本をオンラインで売る。",
+     false
+    ]
+   ],
+   "answers": [
+    "venture"
+   ],
+   "clause": "Their new venture sells used books online",
+   "choice": "冒険的事業",
+   "wrong": [
+    "日常の仕事",
+    "中心の場所",
+    "将来の計画"
+   ],
+   "wrongTypes": [
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "形",
+     "note": "center"
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S27-27",
+   "lesson": 27,
+   "scene": "L27",
+   "word": "frontier",
+   "kind": "word",
+   "pos": "名",
+   "meaning": "最前線；辺境",
+   "phrases": "",
+   "example": [
+    [
+     "Space is the next ",
+     false
+    ],
+    [
+     "frontier",
+     true
+    ],
+    [
+     " for science.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "宇宙は科学の次の",
+     false
+    ],
+    [
+     "最前線",
+     true
+    ],
+    [
+     "だ。",
+     false
+    ]
+   ],
+   "answers": [
+    "frontier"
+   ],
+   "clause": "Space is the next frontier for science",
+   "choice": "最前線",
+   "wrong": [
+    "前部",
+    "旅",
+    "中心部"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "front"
     },
     {
      "type": "文脈",
@@ -29746,7 +48508,7 @@ var DECK = {
    "choice": "決める",
    "wrong": [
     "述べる",
-    "予測する",
+    "祝う",
     "続ける"
    ],
    "wrongTypes": [
@@ -30044,7 +48806,7 @@ var DECK = {
    "choice": "句",
    "wrong": [
     "段階",
-    "文章",
+    "記号",
     "単語"
    ],
    "wrongTypes": [
@@ -30911,6 +49673,874 @@ var DECK = {
    ]
   },
   {
+   "id": "S28-30",
+   "lesson": 28,
+   "scene": "L28",
+   "word": "boost",
+   "kind": "word",
+   "pos": "動",
+   "meaning": "高める・押し上げる",
+   "phrases": "",
+   "example": [
+    [
+     "Reading can ",
+     false
+    ],
+    [
+     "boost",
+     true
+    ],
+    [
+     " your vocabulary.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "読書は語彙を",
+     false
+    ],
+    [
+     "高める",
+     true
+    ],
+    [
+     "ことがある。",
+     false
+    ]
+   ],
+   "answers": [
+    "boost"
+   ],
+   "clause": "Reading can boost your vocabulary",
+   "choice": "高める",
+   "wrong": [
+    "自慢する",
+    "記録する",
+    "下げる"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "boast"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S28-31",
+   "lesson": 28,
+   "scene": "L28",
+   "word": "reinforce",
+   "kind": "word",
+   "pos": "動",
+   "meaning": "強化する・補強する",
+   "phrases": "",
+   "example": [
+    [
+     "Review ",
+     false
+    ],
+    [
+     "reinforces",
+     true
+    ],
+    [
+     " memory of new words.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "復習は新しい語の記憶を",
+     false
+    ],
+    [
+     "強化する",
+     true
+    ],
+    [
+     "。",
+     false
+    ]
+   ],
+   "answers": [
+    "reinforces"
+   ],
+   "clause": "Review reinforces memory of new words",
+   "choice": "強化する",
+   "wrong": [
+    "強制する",
+    "数える",
+    "弱める"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "enforce"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S28-32",
+   "lesson": 28,
+   "scene": "L28",
+   "word": "predict",
+   "kind": "word",
+   "pos": "動",
+   "meaning": "予測する・予言する",
+   "phrases": "",
+   "example": [
+    [
+     "Readers ",
+     false
+    ],
+    [
+     "predict",
+     true
+    ],
+    [
+     " what happens next.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "読者は次に起こることを",
+     false
+    ],
+    [
+     "予測する",
+     true
+    ],
+    [
+     "。",
+     false
+    ]
+   ],
+   "answers": [
+    "predict"
+   ],
+   "clause": "Readers predict what happens next",
+   "choice": "予測する",
+   "wrong": [
+    "矛盾する",
+    "忘れる",
+    "思い出す"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "contradict"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S28-33",
+   "lesson": 28,
+   "scene": "L28",
+   "word": "speculate",
+   "kind": "word",
+   "pos": "動",
+   "meaning": "推測する・考える",
+   "phrases": "",
+   "example": [
+    [
+     "We ",
+     false
+    ],
+    [
+     "speculate",
+     true
+    ],
+    [
+     " about the author's purpose.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "私たちは作者の目的について",
+     false
+    ],
+    [
+     "推測する",
+     true
+    ],
+    [
+     "。",
+     false
+    ]
+   ],
+   "answers": [
+    "speculate"
+   ],
+   "clause": "We speculate about the author's purpose",
+   "choice": "推測する",
+   "wrong": [
+    "計算する",
+    "質問する",
+    "知る"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "calculate"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S28-34",
+   "lesson": 28,
+   "scene": "L28",
+   "word": "hypothesis",
+   "kind": "word",
+   "pos": "名",
+   "meaning": "仮説",
+   "phrases": "",
+   "example": [
+    [
+     "Her ",
+     false
+    ],
+    [
+     "hypothesis",
+     true
+    ],
+    [
+     " explains the reading effect.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "彼女の",
+     false
+    ],
+    [
+     "仮説",
+     true
+    ],
+    [
+     "は読書の効果を説明する。",
+     false
+    ]
+   ],
+   "answers": [
+    "hypothesis"
+   ],
+   "clause": "Her hypothesis explains the reading effect",
+   "choice": "仮説",
+   "wrong": [
+    "催眠",
+    "質問",
+    "事実"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "hypnosis"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S28-35",
+   "lesson": 28,
+   "scene": "L28",
+   "word": "distinct",
+   "kind": "word",
+   "pos": "形",
+   "meaning": "明確な・はっきりした；異なる",
+   "phrases": "",
+   "example": [
+    [
+     "There is a ",
+     false
+    ],
+    [
+     "distinct",
+     true
+    ],
+    [
+     " smell of old books.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "古い本の",
+     false
+    ],
+    [
+     "明確な",
+     true
+    ],
+    [
+     "においがある。",
+     false
+    ]
+   ],
+   "answers": [
+    "distinct"
+   ],
+   "clause": "There is a distinct smell of old books",
+   "choice": "明確な",
+   "wrong": [
+    "本能的な",
+    "強い",
+    "よく似た"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "instinct"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S28-36",
+   "lesson": 28,
+   "scene": "L28",
+   "word": "peculiar",
+   "kind": "word",
+   "pos": "形",
+   "meaning": "特有の；奇妙な",
+   "phrases": "",
+   "example": [
+    [
+     "This plant is ",
+     false
+    ],
+    [
+     "peculiar",
+     true
+    ],
+    [
+     " to Japan.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "この植物は日本に",
+     false
+    ],
+    [
+     "特有だ",
+     true
+    ],
+    [
+     "。",
+     false
+    ]
+   ],
+   "answers": [
+    "peculiar"
+   ],
+   "clause": "This plant is peculiar to Japan",
+   "choice": "特有の",
+   "wrong": [
+    "人気のある",
+    "重要な",
+    "普通の"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "popular"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S28-37",
+   "lesson": 28,
+   "scene": "L28",
+   "word": "channel",
+   "kind": "word",
+   "pos": "名",
+   "meaning": "水路；経路",
+   "phrases": "",
+   "example": [
+    [
+     "The ",
+     false
+    ],
+    [
+     "channel",
+     true
+    ],
+    [
+     " carries water to farms.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "その",
+     false
+    ],
+    [
+     "水路",
+     true
+    ],
+    [
+     "は農場へ水を運ぶ。",
+     false
+    ]
+   ],
+   "answers": [
+    "channel"
+   ],
+   "clause": "The channel carries water to farms",
+   "choice": "水路",
+   "wrong": [
+    "変化",
+    "橋",
+    "壁"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "change"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S28-38",
+   "lesson": 28,
+   "scene": "L28",
+   "word": "leap",
+   "kind": "word",
+   "pos": "動",
+   "meaning": "跳ぶ・飛び越える",
+   "phrases": "",
+   "example": [
+    [
+     "Her mind ",
+     false
+    ],
+    [
+     "leaped",
+     true
+    ],
+    [
+     " to a new idea.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "彼女の心は新しい考えへ",
+     false
+    ],
+    [
+     "跳んだ",
+     true
+    ],
+    [
+     "。",
+     false
+    ]
+   ],
+   "answers": [
+    "leaped"
+   ],
+   "clause": "Her mind leaped to a new idea",
+   "choice": "跳ぶ",
+   "wrong": [
+    "眠る",
+    "戻る",
+    "歩く"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "sleep"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S28-39",
+   "lesson": 28,
+   "scene": "L28",
+   "word": "prime",
+   "kind": "word",
+   "pos": "形",
+   "meaning": "主要な；最良の",
+   "phrases": "",
+   "example": [
+    [
+     "Curiosity is the ",
+     false
+    ],
+    [
+     "prime",
+     true
+    ],
+    [
+     " reason to read.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "好奇心は読む",
+     false
+    ],
+    [
+     "主要な",
+     true
+    ],
+    [
+     "理由だ。",
+     false
+    ]
+   ],
+   "answers": [
+    "prime"
+   ],
+   "clause": "Curiosity is the prime reason to read",
+   "choice": "主要な",
+   "wrong": [
+    "犯罪の",
+    "珍しい",
+    "最後の"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "crime"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S28-40",
+   "lesson": 28,
+   "scene": "L28",
+   "word": "radical",
+   "kind": "word",
+   "pos": "形",
+   "meaning": "根本的な；急進的な",
+   "phrases": "",
+   "example": [
+    [
+     "The book caused a ",
+     false
+    ],
+    [
+     "radical",
+     true
+    ],
+    [
+     " change in thinking.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "その本は考えに",
+     false
+    ],
+    [
+     "根本的な",
+     true
+    ],
+    [
+     "変化を起こした。",
+     false
+    ]
+   ],
+   "answers": [
+    "radical"
+   ],
+   "clause": "The book caused a radical change in thinking",
+   "choice": "根本的な",
+   "wrong": [
+    "医療の",
+    "有名な",
+    "小さな"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "medical"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S28-41",
+   "lesson": 28,
+   "scene": "L28",
+   "word": "succeed",
+   "kind": "word",
+   "pos": "動",
+   "meaning": "成功する；続く",
+   "phrases": "",
+   "example": [
+    [
+     "Patient readers ",
+     false
+    ],
+    [
+     "succeed",
+     true
+    ],
+    [
+     " in finishing difficult books.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "忍耐強い読者は難しい本を読み終えることに",
+     false
+    ],
+    [
+     "成功する",
+     true
+    ],
+    [
+     "。",
+     false
+    ]
+   ],
+   "answers": [
+    "succeed"
+   ],
+   "clause": "Patient readers succeed in finishing difficult books",
+   "choice": "成功する",
+   "wrong": [
+    "進む",
+    "楽しむ",
+    "失敗する"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "proceed"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S28-42",
+   "lesson": 28,
+   "scene": "L28",
+   "word": "mechanism",
+   "kind": "word",
+   "pos": "名",
+   "meaning": "仕組み・機構",
+   "phrases": "",
+   "example": [
+    [
+     "Memory has a complex ",
+     false
+    ],
+    [
+     "mechanism",
+     true
+    ],
+    [
+     ".",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "記憶には複雑な",
+     false
+    ],
+    [
+     "仕組み",
+     true
+    ],
+    [
+     "がある。",
+     false
+    ]
+   ],
+   "answers": [
+    "mechanism"
+   ],
+   "clause": "Memory has a complex mechanism",
+   "choice": "仕組み",
+   "wrong": [
+    "機械工",
+    "動き",
+    "道具"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "mechanic"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S28-43",
+   "lesson": 28,
+   "scene": "L28",
+   "word": "network",
+   "kind": "word",
+   "pos": "名",
+   "meaning": "つながり・ネットワーク；網",
+   "phrases": "",
+   "example": [
+    [
+     "Books form a ",
+     false
+    ],
+    [
+     "network",
+     true
+    ],
+    [
+     " of ideas.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "本は考えの",
+     false
+    ],
+    [
+     "つながり",
+     true
+    ],
+    [
+     "を形作る。",
+     false
+    ]
+   ],
+   "answers": [
+    "network"
+   ],
+   "clause": "Books form a network of ideas",
+   "choice": "つながり",
+   "wrong": [
+    "仕事",
+    "本棚",
+    "中心"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "work"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
    "id": "S29-01",
    "lesson": 29,
    "scene": "L29",
@@ -31078,7 +50708,7 @@ var DECK = {
    "choice": "音",
    "wrong": [
     "地面",
-    "味",
+    "光",
     "匂い"
    ],
    "wrongTypes": [
@@ -31899,6 +51529,718 @@ var DECK = {
    ]
   },
   {
+   "id": "S29-17",
+   "lesson": 29,
+   "scene": "L29",
+   "word": "literally",
+   "kind": "word",
+   "pos": "副",
+   "meaning": "文字どおり；本当に",
+   "phrases": "",
+   "example": [
+    [
+     "He ",
+     false
+    ],
+    [
+     "literally",
+     true
+    ],
+    [
+     " ate only soup yesterday.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "彼は昨日",
+     false
+    ],
+    [
+     "文字どおり",
+     true
+    ],
+    [
+     "スープだけを食べた。",
+     false
+    ]
+   ],
+   "answers": [
+    "literally"
+   ],
+   "clause": "He literally ate only soup yesterday",
+   "choice": "文字どおり",
+   "wrong": [
+    "文学的に",
+    "たいてい",
+    "比喩的に"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "literary"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S29-18",
+   "lesson": 29,
+   "scene": "L29",
+   "word": "literary",
+   "kind": "word",
+   "pos": "形",
+   "meaning": "文学の・文芸の",
+   "phrases": "",
+   "example": [
+    [
+     "She writes ",
+     false
+    ],
+    [
+     "literary",
+     true
+    ],
+    [
+     " essays about food.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "彼女は食べ物についての",
+     false
+    ],
+    [
+     "文学的な",
+     true
+    ],
+    [
+     "エッセーを書く。",
+     false
+    ]
+   ],
+   "answers": [
+    "literary"
+   ],
+   "clause": "She writes literary essays about food",
+   "choice": "文学の",
+   "wrong": [
+    "文字どおりの",
+    "短い",
+    "科学的な"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "literal"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S29-19",
+   "lesson": 29,
+   "scene": "L29",
+   "word": "literacy",
+   "kind": "word",
+   "pos": "名",
+   "meaning": "読み書き能力・識字",
+   "phrases": "",
+   "example": [
+    [
+     "Literacy",
+     true
+    ],
+    [
+     " helps people judge diet claims.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "読み書き能力",
+     true
+    ],
+    [
+     "は人々が食事の主張を判断する助けになる。",
+     false
+    ]
+   ],
+   "answers": [
+    "Literacy"
+   ],
+   "clause": "Literacy helps people judge diet claims",
+   "choice": "読み書き能力",
+   "wrong": [
+    "文学作品",
+    "基礎知識",
+    "学校教育"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "literature"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S29-20",
+   "lesson": 29,
+   "scene": "L29",
+   "word": "ton",
+   "kind": "word",
+   "pos": "名",
+   "meaning": "トン；大量",
+   "phrases": "",
+   "example": [
+    [
+     "The farm produced a ",
+     false
+    ],
+    [
+     "ton",
+     true
+    ],
+    [
+     " of potatoes.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "農場は1",
+     false
+    ],
+    [
+     "トン",
+     true
+    ],
+    [
+     "のジャガイモを生産した。",
+     false
+    ]
+   ],
+   "answers": [
+    "ton"
+   ],
+   "clause": "The farm produced a ton of potatoes",
+   "choice": "トン",
+   "wrong": [
+    "十",
+    "値段",
+    "形"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "ten"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S29-21",
+   "lesson": 29,
+   "scene": "L29",
+   "word": "outweigh",
+   "kind": "word",
+   "pos": "動",
+   "meaning": "上回る・より重い",
+   "phrases": "",
+   "example": [
+    [
+     "Benefits may ",
+     false
+    ],
+    [
+     "outweigh",
+     true
+    ],
+    [
+     " the risks.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "利益が危険を",
+     false
+    ],
+    [
+     "上回る",
+     true
+    ],
+    [
+     "ことがある。",
+     false
+    ]
+   ],
+   "answers": [
+    "outweigh"
+   ],
+   "clause": "Benefits may outweigh the risks",
+   "choice": "上回る",
+   "wrong": [
+    "待つ",
+    "説明する",
+    "下回る"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "outwait"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S29-22",
+   "lesson": 29,
+   "scene": "L29",
+   "word": "obesity",
+   "kind": "word",
+   "pos": "名",
+   "meaning": "肥満",
+   "phrases": "",
+   "example": [
+    [
+     "Obesity",
+     true
+    ],
+    [
+     " raises the risk of disease.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "肥満",
+     true
+    ],
+    [
+     "は病気の危険を高める。",
+     false
+    ]
+   ],
+   "answers": [
+    "Obesity"
+   ],
+   "clause": "Obesity raises the risk of disease",
+   "choice": "肥満",
+   "wrong": [
+    "従順",
+    "呼吸",
+    "食事"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "obedience"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S29-23",
+   "lesson": 29,
+   "scene": "L29",
+   "word": "fat",
+   "kind": "word",
+   "pos": "名",
+   "meaning": "脂肪；油",
+   "phrases": "",
+   "example": [
+    [
+     "Too much ",
+     false
+    ],
+    [
+     "fat",
+     true
+    ],
+    [
+     " can harm health.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "多すぎる",
+     false
+    ],
+    [
+     "脂肪",
+     true
+    ],
+    [
+     "は健康を害することがある。",
+     false
+    ]
+   ],
+   "answers": [
+    "fat"
+   ],
+   "clause": "Too much fat can harm health",
+   "choice": "脂肪",
+   "wrong": [
+    "運命",
+    "肉",
+    "骨"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "fate"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S29-24",
+   "lesson": 29,
+   "scene": "L29",
+   "word": "overweight",
+   "kind": "word",
+   "pos": "形",
+   "meaning": "太りすぎの・過体重の",
+   "phrases": "",
+   "example": [
+    [
+     "An ",
+     false
+    ],
+    [
+     "overweight",
+     true
+    ],
+    [
+     " person may need medical advice.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "太りすぎの",
+     true
+    ],
+    [
+     "人は医療助言を必要とすることがある。",
+     false
+    ]
+   ],
+   "answers": [
+    "overweight"
+   ],
+   "clause": "An overweight person may need medical advice",
+   "choice": "太りすぎの",
+   "wrong": [
+    "夜通しの",
+    "若い",
+    "痩せた"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "overnight"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S29-25",
+   "lesson": 29,
+   "scene": "L29",
+   "word": "tongue",
+   "kind": "word",
+   "pos": "名",
+   "meaning": "舌；言語",
+   "phrases": "",
+   "example": [
+    [
+     "The ",
+     false
+    ],
+    [
+     "tongue",
+     true
+    ],
+    [
+     " tastes sweet and sour flavors.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "舌",
+     true
+    ],
+    [
+     "は甘い味と酸っぱい味を味わう。",
+     false
+    ]
+   ],
+   "answers": [
+    "tongue"
+   ],
+   "clause": "The tongue tastes sweet and sour flavors",
+   "choice": "舌",
+   "wrong": [
+    "音色",
+    "口",
+    "歯"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "tone"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S29-26",
+   "lesson": 29,
+   "scene": "L29",
+   "word": "profitable",
+   "kind": "word",
+   "pos": "形",
+   "meaning": "利益のある；有益な",
+   "phrases": "",
+   "example": [
+    [
+     "A ",
+     false
+    ],
+    [
+     "profitable",
+     true
+    ],
+    [
+     " diet plan sold well.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "利益のある",
+     true
+    ],
+    [
+     "食事計画がよく売れた。",
+     false
+    ]
+   ],
+   "answers": [
+    "profitable"
+   ],
+   "clause": "A profitable diet plan sold well",
+   "choice": "利益のある",
+   "wrong": [
+    "持ち運べる",
+    "有名な",
+    "不利な"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "portable"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S29-27",
+   "lesson": 29,
+   "scene": "L29",
+   "word": "extract",
+   "kind": "word",
+   "pos": "動",
+   "meaning": "抽出する・取り出す",
+   "phrases": "",
+   "example": [
+    [
+     "Scientists ",
+     false
+    ],
+    [
+     "extract",
+     true
+    ],
+    [
+     " oil from seeds.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "科学者は種から油を",
+     false
+    ],
+    [
+     "抽出する",
+     true
+    ],
+    [
+     "。",
+     false
+    ]
+   ],
+   "answers": [
+    "extract"
+   ],
+   "clause": "Scientists extract oil from seeds",
+   "choice": "抽出する",
+   "wrong": [
+    "契約",
+    "分ける",
+    "入れる"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "contract"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S29-28",
+   "lesson": 29,
+   "scene": "L29",
+   "word": "spare",
+   "kind": "word",
+   "pos": "形",
+   "meaning": "予備の・余分の",
+   "phrases": "",
+   "example": [
+    [
+     "Keep a ",
+     false
+    ],
+    [
+     "spare",
+     true
+    ],
+    [
+     " bottle of water.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "予備の",
+     true
+    ],
+    [
+     "水の瓶を持ちなさい。",
+     false
+    ]
+   ],
+   "answers": [
+    "spare"
+   ],
+   "clause": "Keep a spare bottle of water",
+   "choice": "予備の",
+   "wrong": [
+    "まばらな",
+    "新しい",
+    "必要な"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "sparse"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
    "id": "S30-01",
    "lesson": 30,
    "scene": "L30",
@@ -32248,7 +52590,7 @@ var DECK = {
    "choice": "強調する",
    "wrong": [
     "共感する",
-    "説明する",
+    "省略する",
     "無視する"
    ],
    "wrongTypes": [
@@ -32999,6 +53341,602 @@ var DECK = {
     {
      "type": "形",
      "note": "reference"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S30-19",
+   "lesson": 30,
+   "scene": "L30",
+   "word": "roast",
+   "kind": "word",
+   "pos": "動",
+   "meaning": "焼く・あぶる",
+   "phrases": "",
+   "example": [
+    [
+     "Roast",
+     true
+    ],
+    [
+     " vegetables with a little oil.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "少量の油で野菜を",
+     false
+    ],
+    [
+     "焼きなさい",
+     true
+    ],
+    [
+     "。",
+     false
+    ]
+   ],
+   "answers": [
+    "Roast"
+   ],
+   "clause": "Roast vegetables with a little oil",
+   "choice": "焼く",
+   "wrong": [
+    "自慢する",
+    "煮る",
+    "蒸す"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "boast"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S30-20",
+   "lesson": 30,
+   "scene": "L30",
+   "word": "distribute",
+   "kind": "word",
+   "pos": "動",
+   "meaning": "配る・分配する",
+   "phrases": "",
+   "example": [
+    [
+     "Volunteers ",
+     false
+    ],
+    [
+     "distribute",
+     true
+    ],
+    [
+     " healthy meals weekly.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "ボランティアは毎週健康的な食事を",
+     false
+    ],
+    [
+     "配る",
+     true
+    ],
+    [
+     "。",
+     false
+    ]
+   ],
+   "answers": [
+    "distribute"
+   ],
+   "clause": "Volunteers distribute healthy meals weekly",
+   "choice": "配る",
+   "wrong": [
+    "邪魔する",
+    "作る",
+    "保存する"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "disturb"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S30-21",
+   "lesson": 30,
+   "scene": "L30",
+   "word": "envy",
+   "kind": "word",
+   "pos": "名",
+   "meaning": "嫉妬・うらやましさ",
+   "phrases": "",
+   "example": [
+    [
+     "Envy",
+     true
+    ],
+    [
+     " can spoil a healthy diet.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "嫉妬",
+     true
+    ],
+    [
+     "は健康的な食事を台無しにすることがある。",
+     false
+    ]
+   ],
+   "answers": [
+    "Envy"
+   ],
+   "clause": "Envy can spoil a healthy diet",
+   "choice": "嫉妬",
+   "wrong": [
+    "空虚さ",
+    "空腹",
+    "満足"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "empty"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S30-22",
+   "lesson": 30,
+   "scene": "L30",
+   "word": "illustrate",
+   "kind": "word",
+   "pos": "動",
+   "meaning": "説明する；図示する",
+   "phrases": "",
+   "example": [
+    [
+     "Charts ",
+     false
+    ],
+    [
+     "illustrate",
+     true
+    ],
+    [
+     " changes in weight.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "図表は体重の変化を",
+     false
+    ],
+    [
+     "説明する",
+     true
+    ],
+    [
+     "。",
+     false
+    ]
+   ],
+   "answers": [
+    "illustrate"
+   ],
+   "clause": "Charts illustrate changes in weight",
+   "choice": "説明する",
+   "wrong": [
+    "照らす",
+    "数える",
+    "隠す"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "illuminate"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S30-23",
+   "lesson": 30,
+   "scene": "L30",
+   "word": "tutor",
+   "kind": "word",
+   "pos": "名",
+   "meaning": "家庭教師・指導者",
+   "phrases": "",
+   "example": [
+    [
+     "A ",
+     false
+    ],
+    [
+     "tutor",
+     true
+    ],
+    [
+     " helped her plan meals.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "家庭教師",
+     true
+    ],
+    [
+     "が彼女の食事計画を助けた。",
+     false
+    ]
+   ],
+   "answers": [
+    "tutor"
+   ],
+   "clause": "A tutor helped her plan meals",
+   "choice": "家庭教師",
+   "wrong": [
+    "旅行",
+    "親",
+    "学生"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "tour"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S30-24",
+   "lesson": 30,
+   "scene": "L30",
+   "word": "grocery",
+   "kind": "word",
+   "pos": "名",
+   "meaning": "食料品；食品店",
+   "phrases": "",
+   "example": [
+    [
+     "Buy fresh ",
+     false
+    ],
+    [
+     "groceries",
+     true
+    ],
+    [
+     " every morning.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "毎朝新鮮な",
+     false
+    ],
+    [
+     "食料品",
+     true
+    ],
+    [
+     "を買いなさい。",
+     false
+    ]
+   ],
+   "answers": [
+    "groceries"
+   ],
+   "clause": "Buy fresh groceries every morning",
+   "choice": "食料品",
+   "wrong": [
+    "総額",
+    "袋",
+    "店員"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "gross"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S30-25",
+   "lesson": 30,
+   "scene": "L30",
+   "word": "manual",
+   "kind": "word",
+   "pos": "名",
+   "meaning": "手引書・マニュアル",
+   "phrases": "",
+   "example": [
+    [
+     "The ",
+     false
+    ],
+    [
+     "manual",
+     true
+    ],
+    [
+     " explains safe cooking.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "手引書",
+     true
+    ],
+    [
+     "は安全な調理を説明する。",
+     false
+    ]
+   ],
+   "answers": [
+    "manual"
+   ],
+   "clause": "The manual explains safe cooking",
+   "choice": "手引書",
+   "wrong": [
+    "年鑑",
+    "写真",
+    "記録"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "annual"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S30-26",
+   "lesson": 30,
+   "scene": "L30",
+   "word": "emergency",
+   "kind": "word",
+   "pos": "名",
+   "meaning": "緊急事態",
+   "phrases": "",
+   "example": [
+    [
+     "Call for help in an ",
+     false
+    ],
+    [
+     "emergency",
+     true
+    ],
+    [
+     ".",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "緊急事態",
+     true
+    ],
+    [
+     "では助けを呼びなさい。",
+     false
+    ]
+   ],
+   "answers": [
+    "emergency"
+   ],
+   "clause": "Call for help in an emergency",
+   "choice": "緊急事態",
+   "wrong": [
+    "出現すること",
+    "事故現場",
+    "日常生活"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "emergence"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S30-27",
+   "lesson": 30,
+   "scene": "L30",
+   "word": "urge",
+   "kind": "word",
+   "pos": "動",
+   "meaning": "促す・強く勧める",
+   "phrases": "",
+   "example": [
+    [
+     "Doctors ",
+     false
+    ],
+    [
+     "urge",
+     true
+    ],
+    [
+     " people to eat slowly.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "医師は人々にゆっくり食べるよう",
+     false
+    ],
+    [
+     "促す",
+     true
+    ],
+    [
+     "。",
+     false
+    ]
+   ],
+   "answers": [
+    "urge"
+   ],
+   "clause": "Doctors urge people to eat slowly",
+   "choice": "促す",
+   "wrong": [
+    "合流する",
+    "教える",
+    "止める"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "merge"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S30-28",
+   "lesson": 30,
+   "scene": "L30",
+   "word": "bond",
+   "kind": "word",
+   "pos": "名",
+   "meaning": "絆・結びつき",
+   "phrases": "",
+   "example": [
+    [
+     "Shared meals strengthen family ",
+     false
+    ],
+    [
+     "bonds",
+     true
+    ],
+    [
+     ".",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "共にする食事は家族の",
+     false
+    ],
+    [
+     "絆",
+     true
+    ],
+    [
+     "を強める。",
+     false
+    ]
+   ],
+   "answers": [
+    "bonds"
+   ],
+   "clause": "Shared meals strengthen family bonds",
+   "choice": "絆",
+   "wrong": [
+    "池",
+    "健康",
+    "距離"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "pond"
     },
     {
      "type": "文脈",
@@ -33855,14 +54793,932 @@ var DECK = {
    "clause": "She worked hard to fulfill her dream of studying stars",
    "choice": "かなえる",
    "wrong": [
-    "満たす",
+    "落ちる",
     "追いかける",
     "あきらめる"
    ],
    "wrongTypes": [
     {
      "type": "形",
-     "note": "fill"
+     "note": "fall"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S31-15",
+   "lesson": 31,
+   "scene": "L31",
+   "word": "grid",
+   "kind": "word",
+   "pos": "名",
+   "meaning": "格子；送電網",
+   "phrases": "",
+   "example": [
+    [
+     "She drew a ",
+     false
+    ],
+    [
+     "grid",
+     true
+    ],
+    [
+     " on the paper.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "彼女は紙に",
+     false
+    ],
+    [
+     "格子",
+     true
+    ],
+    [
+     "を描いた。",
+     false
+    ]
+   ],
+   "answers": [
+    "grid"
+   ],
+   "clause": "She drew a grid on the paper",
+   "choice": "格子",
+   "wrong": [
+    "貪欲",
+    "窓",
+    "扉"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "greed"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S31-16",
+   "lesson": 31,
+   "scene": "L31",
+   "word": "radiation",
+   "kind": "word",
+   "pos": "名",
+   "meaning": "放射線；放射",
+   "phrases": "",
+   "example": [
+    [
+     "The machine measured ",
+     false
+    ],
+    [
+     "radiation",
+     true
+    ],
+    [
+     " from the rock.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "機械は岩からの",
+     false
+    ],
+    [
+     "放射線",
+     true
+    ],
+    [
+     "を測った。",
+     false
+    ]
+   ],
+   "answers": [
+    "radiation"
+   ],
+   "clause": "The machine measured radiation from the rock",
+   "choice": "放射線",
+   "wrong": [
+    "関係",
+    "炎",
+    "影"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "relation"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S31-17",
+   "lesson": 31,
+   "scene": "L31",
+   "word": "fossil",
+   "kind": "word",
+   "pos": "名",
+   "meaning": "化石",
+   "phrases": "",
+   "example": [
+    [
+     "A ",
+     false
+    ],
+    [
+     "fossil",
+     true
+    ],
+    [
+     " showed an ancient plant.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "化石",
+     true
+    ],
+    [
+     "は古代の植物を示した。",
+     false
+    ]
+   ],
+   "answers": [
+    "fossil"
+   ],
+   "clause": "A fossil showed an ancient plant",
+   "choice": "化石",
+   "wrong": [
+    "石",
+    "城",
+    "植物"
+   ],
+   "wrongTypes": [
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "形",
+     "note": "castle"
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S31-18",
+   "lesson": 31,
+   "scene": "L31",
+   "word": "component",
+   "kind": "word",
+   "pos": "名",
+   "meaning": "構成要素；部品",
+   "phrases": "",
+   "example": [
+    [
+     "Hydrogen is a main ",
+     false
+    ],
+    [
+     "component",
+     true
+    ],
+    [
+     " of stars.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "水素は星の主な",
+     false
+    ],
+    [
+     "構成要素",
+     true
+    ],
+    [
+     "だ。",
+     false
+    ]
+   ],
+   "answers": [
+    "component"
+   ],
+   "clause": "Hydrogen is a main component of stars",
+   "choice": "構成要素",
+   "wrong": [
+    "競争相手",
+    "機械",
+    "計画"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "competitor"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S31-19",
+   "lesson": 31,
+   "scene": "L31",
+   "word": "galaxy",
+   "kind": "word",
+   "pos": "名",
+   "meaning": "銀河",
+   "phrases": "",
+   "example": [
+    [
+     "Our ",
+     false
+    ],
+    [
+     "galaxy",
+     true
+    ],
+    [
+     " contains billions of stars.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "私たちの",
+     false
+    ],
+    [
+     "銀河",
+     true
+    ],
+    [
+     "には何十億もの星がある。",
+     false
+    ]
+   ],
+   "answers": [
+    "galaxy"
+   ],
+   "clause": "Our galaxy contains billions of stars",
+   "choice": "銀河",
+   "wrong": [
+    "展示",
+    "彗星",
+    "衛星"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "gallery"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S31-20",
+   "lesson": 31,
+   "scene": "L31",
+   "word": "grab",
+   "kind": "word",
+   "pos": "動",
+   "meaning": "つかむ",
+   "phrases": "",
+   "example": [
+    [
+     "She ",
+     false
+    ],
+    [
+     "grabbed",
+     true
+    ],
+    [
+     " her notebook before class.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "彼女は授業前にノートを",
+     false
+    ],
+    [
+     "つかんだ",
+     true
+    ],
+    [
+     "。",
+     false
+    ]
+   ],
+   "answers": [
+    "grabbed"
+   ],
+   "clause": "She grabbed her notebook before class",
+   "choice": "つかむ",
+   "wrong": [
+    "育つ",
+    "読む",
+    "閉じる"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "grow"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S31-21",
+   "lesson": 31,
+   "scene": "L31",
+   "word": "seize",
+   "kind": "word",
+   "pos": "動",
+   "meaning": "つかむ；奪う",
+   "phrases": "",
+   "example": [
+    [
+     "She ",
+     false
+    ],
+    [
+     "seized",
+     true
+    ],
+    [
+     " the chance to study stars.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "彼女は星を学ぶ機会を",
+     false
+    ],
+    [
+     "つかんだ",
+     true
+    ],
+    [
+     "。",
+     false
+    ]
+   ],
+   "answers": [
+    "seized"
+   ],
+   "clause": "She seized the chance to study stars",
+   "choice": "つかむ",
+   "wrong": [
+    "くしゃみする",
+    "選ぶ",
+    "逃す"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "sneeze"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S31-22",
+   "lesson": 31,
+   "scene": "L31",
+   "word": "embrace",
+   "kind": "word",
+   "pos": "動",
+   "meaning": "抱きしめる；受け入れる",
+   "phrases": "",
+   "example": [
+    [
+     "She ",
+     false
+    ],
+    [
+     "embraced",
+     true
+    ],
+    [
+     " her friend after the lecture.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "彼女は講義の後、友だちを",
+     false
+    ],
+    [
+     "抱きしめた",
+     true
+    ],
+    [
+     "。",
+     false
+    ]
+   ],
+   "answers": [
+    "embraced"
+   ],
+   "clause": "She embraced her friend after the lecture",
+   "choice": "抱きしめる",
+   "wrong": [
+    "恥ずかしがる",
+    "書く",
+    "捨てる"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "embarrass"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S31-23",
+   "lesson": 31,
+   "scene": "L31",
+   "word": "encounter",
+   "kind": "word",
+   "pos": "動",
+   "meaning": "出会う；直面する",
+   "phrases": "",
+   "example": [
+    [
+     "She ",
+     false
+    ],
+    [
+     "encountered",
+     true
+    ],
+    [
+     " a famous scientist at school.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "彼女は学校で有名な科学者に",
+     false
+    ],
+    [
+     "出会った",
+     true
+    ],
+    [
+     "。",
+     false
+    ]
+   ],
+   "answers": [
+    "encountered"
+   ],
+   "clause": "She encountered a famous scientist at school",
+   "choice": "出会う",
+   "wrong": [
+    "反論する",
+    "解く",
+    "避ける"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "counter"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S31-24",
+   "lesson": 31,
+   "scene": "L31",
+   "word": "witness",
+   "kind": "word",
+   "pos": "動",
+   "meaning": "目撃する；証言する",
+   "phrases": "",
+   "example": [
+    [
+     "She ",
+     false
+    ],
+    [
+     "witnessed",
+     true
+    ],
+    [
+     " a bright meteor shower.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "彼女は明るい流星群を",
+     false
+    ],
+    [
+     "目撃した",
+     true
+    ],
+    [
+     "。",
+     false
+    ]
+   ],
+   "answers": [
+    "witnessed"
+   ],
+   "clause": "She witnessed a bright meteor shower",
+   "choice": "目撃する",
+   "wrong": [
+    "待つ",
+    "記録する",
+    "聞く"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "wait"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S31-25",
+   "lesson": 31,
+   "scene": "L31",
+   "word": "actual",
+   "kind": "word",
+   "pos": "形",
+   "meaning": "実際の・本当の",
+   "phrases": "",
+   "example": [
+    [
+     "The ",
+     false
+    ],
+    [
+     "actual",
+     true
+    ],
+    [
+     " temperature was very high.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "実際の",
+     true
+    ],
+    [
+     "温度はとても高かった。",
+     false
+    ]
+   ],
+   "answers": [
+    "actual"
+   ],
+   "clause": "The actual temperature was very high",
+   "choice": "実際の",
+   "wrong": [
+    "活動的な",
+    "便利な",
+    "想像の"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "active"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S31-26",
+   "lesson": 31,
+   "scene": "L31",
+   "word": "income",
+   "kind": "word",
+   "pos": "名",
+   "meaning": "収入・所得",
+   "phrases": "",
+   "example": [
+    [
+     "Her ",
+     false
+    ],
+    [
+     "income",
+     true
+    ],
+    [
+     " paid for books and rent.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "彼女の",
+     false
+    ],
+    [
+     "収入",
+     true
+    ],
+    [
+     "は本と家賃をまかなった。",
+     false
+    ]
+   ],
+   "answers": [
+    "income"
+   ],
+   "clause": "Her income paid for books and rent",
+   "choice": "収入",
+   "wrong": [
+    "結果",
+    "貯金",
+    "支出"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "outcome"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S31-27",
+   "lesson": 31,
+   "scene": "L31",
+   "word": "tax",
+   "kind": "word",
+   "pos": "名",
+   "meaning": "税金",
+   "phrases": "",
+   "example": [
+    [
+     "The ",
+     false
+    ],
+    [
+     "tax",
+     true
+    ],
+    [
+     " supported public schools.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "税金",
+     true
+    ],
+    [
+     "は公立学校を支えた。",
+     false
+    ]
+   ],
+   "answers": [
+    "tax"
+   ],
+   "clause": "The tax supported public schools",
+   "choice": "税金",
+   "wrong": [
+    "タクシー",
+    "罰金",
+    "価格"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "taxi"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S31-28",
+   "lesson": 31,
+   "scene": "L31",
+   "word": "satisfy",
+   "kind": "word",
+   "pos": "動",
+   "meaning": "満足させる・満たす",
+   "phrases": "",
+   "example": [
+    [
+     "The result did not ",
+     false
+    ],
+    [
+     "satisfy",
+     true
+    ],
+    [
+     " her teacher.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "結果は彼女の先生を",
+     false
+    ],
+    [
+     "満足させなかった",
+     true
+    ],
+    [
+     "。",
+     false
+    ]
+   ],
+   "answers": [
+    "satisfy"
+   ],
+   "clause": "The result did not satisfy her teacher",
+   "choice": "満足させる",
+   "wrong": [
+    "座る",
+    "増やす",
+    "怒らせる"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "sit"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S31-29",
+   "lesson": 31,
+   "scene": "L31",
+   "word": "content",
+   "kind": "word",
+   "pos": "形",
+   "meaning": "満足した・満ち足りた",
+   "phrases": "",
+   "example": [
+    [
+     "She felt ",
+     false
+    ],
+    [
+     "content",
+     true
+    ],
+    [
+     " with her small room.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "彼女は小さい部屋に",
+     false
+    ],
+    [
+     "満足した",
+     true
+    ],
+    [
+     "。",
+     false
+    ]
+   ],
+   "answers": [
+    "content"
+   ],
+   "clause": "She felt content with her small room",
+   "choice": "満足した",
+   "wrong": [
+    "絶え間ない",
+    "忙しい",
+    "不満な"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "constant"
     },
     {
      "type": "文脈",
@@ -34591,14 +56447,14 @@ var DECK = {
    "clause": "Physics was her favorite subject",
    "choice": "物理学",
    "wrong": [
-    "医師",
+    "体格",
     "数学",
     "化学"
    ],
    "wrongTypes": [
     {
      "type": "形",
-     "note": "physician"
+     "note": "physique"
     },
     {
      "type": "文脈",
@@ -34715,14 +56571,14 @@ var DECK = {
    "clause": "A school regulation stopped her from taking the class",
    "choice": "規則",
    "wrong": [
-    "関係",
+    "革命",
     "登録",
     "試験"
    ],
    "wrongTypes": [
     {
      "type": "形",
-     "note": "relation"
+     "note": "revolution"
     },
     {
      "type": "文脈",
@@ -35281,6 +57137,498 @@ var DECK = {
     {
      "type": "形",
      "note": "sing"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S32-24",
+   "lesson": 32,
+   "scene": "L32",
+   "word": "delay",
+   "kind": "word",
+   "pos": "動",
+   "meaning": "遅らせる",
+   "phrases": "",
+   "example": [
+    [
+     "Rain ",
+     false
+    ],
+    [
+     "delayed",
+     true
+    ],
+    [
+     " the star observation.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "雨が星の観察を",
+     false
+    ],
+    [
+     "遅らせた",
+     true
+    ],
+    [
+     "。",
+     false
+    ]
+   ],
+   "answers": [
+    "delayed"
+   ],
+   "clause": "Rain delayed the star observation",
+   "choice": "遅らせる",
+   "wrong": [
+    "伝える",
+    "弱める",
+    "始める"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "relay"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S32-25",
+   "lesson": 32,
+   "scene": "L32",
+   "word": "postpone",
+   "kind": "word",
+   "pos": "動",
+   "meaning": "延期する・先延ばしする",
+   "phrases": "",
+   "example": [
+    [
+     "They ",
+     false
+    ],
+    [
+     "postponed",
+     true
+    ],
+    [
+     " the lecture until Friday.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "彼らは講義を金曜日まで",
+     false
+    ],
+    [
+     "延期した",
+     true
+    ],
+    [
+     "。",
+     false
+    ]
+   ],
+   "answers": [
+    "postponed"
+   ],
+   "clause": "They postponed the lecture until Friday",
+   "choice": "延期する",
+   "wrong": [
+    "提案する",
+    "早める",
+    "終える"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "propose"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S32-26",
+   "lesson": 32,
+   "scene": "L32",
+   "word": "physician",
+   "kind": "word",
+   "pos": "名",
+   "meaning": "医師；内科医",
+   "phrases": "",
+   "example": [
+    [
+     "A ",
+     false
+    ],
+    [
+     "physician",
+     true
+    ],
+    [
+     " checked her health yearly.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "医師",
+     true
+    ],
+    [
+     "が毎年彼女の健康を調べた。",
+     false
+    ]
+   ],
+   "answers": [
+    "physician"
+   ],
+   "clause": "A physician checked her health yearly",
+   "choice": "医師",
+   "wrong": [
+    "病院",
+    "音楽家",
+    "患者"
+   ],
+   "wrongTypes": [
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "形",
+     "note": "musician"
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S32-27",
+   "lesson": 32,
+   "scene": "L32",
+   "word": "insult",
+   "kind": "word",
+   "pos": "動",
+   "meaning": "侮辱する・悪口を言う",
+   "phrases": "",
+   "example": [
+    [
+     "Do not ",
+     false
+    ],
+    [
+     "insult",
+     true
+    ],
+    [
+     " students for asking questions.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "質問する学生を",
+     false
+    ],
+    [
+     "侮辱する",
+     true
+    ],
+    [
+     "な。",
+     false
+    ]
+   ],
+   "answers": [
+    "insult"
+   ],
+   "clause": "Do not insult students for asking questions",
+   "choice": "侮辱する",
+   "wrong": [
+    "入れる",
+    "泣く",
+    "褒める"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "insert"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S32-28",
+   "lesson": 32,
+   "scene": "L32",
+   "word": "relation",
+   "kind": "word",
+   "pos": "名",
+   "meaning": "関係・関連",
+   "phrases": "",
+   "example": [
+    [
+     "The ",
+     false
+    ],
+    [
+     "relation",
+     true
+    ],
+    [
+     " between heat and light matters.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "熱と光の",
+     false
+    ],
+    [
+     "関係",
+     true
+    ],
+    [
+     "が重要だ。",
+     false
+    ]
+   ],
+   "answers": [
+    "relation"
+   ],
+   "clause": "The relation between heat and light matters",
+   "choice": "関係",
+   "wrong": [
+    "休暇",
+    "距離",
+    "違い"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "vacation"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S32-29",
+   "lesson": 32,
+   "scene": "L32",
+   "word": "stare",
+   "kind": "word",
+   "pos": "動",
+   "meaning": "じっと見る・凝視する",
+   "phrases": "",
+   "example": [
+    [
+     "She ",
+     false
+    ],
+    [
+     "stared",
+     true
+    ],
+    [
+     " at the photograph for minutes.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "彼女は写真を何分も",
+     false
+    ],
+    [
+     "じっと見た",
+     true
+    ],
+    [
+     "。",
+     false
+    ]
+   ],
+   "answers": [
+    "stared"
+   ],
+   "clause": "She stared at the photograph for minutes",
+   "choice": "じっと見る",
+   "wrong": [
+    "立ち上がる",
+    "星を探す",
+    "音を聞く"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "stand"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S32-30",
+   "lesson": 32,
+   "scene": "L32",
+   "word": "glance",
+   "kind": "word",
+   "pos": "動",
+   "meaning": "ちらりと見る",
+   "phrases": "",
+   "example": [
+    [
+     "He ",
+     false
+    ],
+    [
+     "glanced",
+     true
+    ],
+    [
+     " at the clock during class.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "彼は授業中に時計を",
+     false
+    ],
+    [
+     "ちらりと見た",
+     true
+    ],
+    [
+     "。",
+     false
+    ]
+   ],
+   "answers": [
+    "glanced"
+   ],
+   "clause": "He glanced at the clock during class",
+   "choice": "ちらりと見る",
+   "wrong": [
+    "ダンスする",
+    "時計を直す",
+    "本を読む"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "dance"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S32-31",
+   "lesson": 32,
+   "scene": "L32",
+   "word": "celebrate",
+   "kind": "word",
+   "pos": "動",
+   "meaning": "祝う・祝賀する",
+   "phrases": "",
+   "example": [
+    [
+     "Students ",
+     false
+    ],
+    [
+     "celebrated",
+     true
+    ],
+    [
+     " her discovery with applause.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "学生は拍手で彼女の発見を",
+     false
+    ],
+    [
+     "祝った",
+     true
+    ],
+    [
+     "。",
+     false
+    ]
+   ],
+   "answers": [
+    "celebrated"
+   ],
+   "clause": "Students celebrated her discovery with applause",
+   "choice": "祝う",
+   "wrong": [
+    "計算する",
+    "開く",
+    "悲しむ"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "calculate"
     },
     {
      "type": "文脈",
@@ -36757,6 +59105,1148 @@ var DECK = {
    ]
   },
   {
+   "id": "S33-25",
+   "lesson": 33,
+   "scene": "L33",
+   "word": "mess",
+   "kind": "word",
+   "pos": "名",
+   "meaning": "混乱；散らかり",
+   "phrases": "",
+   "example": [
+    [
+     "Cruel words left a ",
+     false
+    ],
+    [
+     "mess",
+     true
+    ],
+    [
+     " in class.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "残酷な言葉が教室に",
+     false
+    ],
+    [
+     "混乱",
+     true
+    ],
+    [
+     "を残した。",
+     false
+    ]
+   ],
+   "answers": [
+    "mess"
+   ],
+   "clause": "Cruel words left a mess in class",
+   "choice": "混乱",
+   "wrong": [
+    "質量",
+    "音",
+    "秩序"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "mass"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S33-26",
+   "lesson": 33,
+   "scene": "L33",
+   "word": "calm",
+   "kind": "word",
+   "pos": "形",
+   "meaning": "穏やかな・落ち着いた",
+   "phrases": "",
+   "example": [
+    [
+     "A ",
+     false
+    ],
+    [
+     "calm",
+     true
+    ],
+    [
+     " voice can stop a fight.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "穏やかな",
+     true
+    ],
+    [
+     "声はけんかを止めることがある。",
+     false
+    ]
+   ],
+   "answers": [
+    "calm"
+   ],
+   "clause": "A calm voice can stop a fight",
+   "choice": "穏やかな",
+   "wrong": [
+    "暖かい",
+    "明るい",
+    "興奮した"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "warm"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S33-27",
+   "lesson": 33,
+   "scene": "L33",
+   "word": "inject",
+   "kind": "word",
+   "pos": "動",
+   "meaning": "注射する・注入する",
+   "phrases": "",
+   "example": [
+    [
+     "Doctors ",
+     false
+    ],
+    [
+     "inject",
+     true
+    ],
+    [
+     " medicine into the arm.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "医師は腕に薬を",
+     false
+    ],
+    [
+     "注射する",
+     true
+    ],
+    [
+     "。",
+     false
+    ]
+   ],
+   "answers": [
+    "inject"
+   ],
+   "clause": "Doctors inject medicine into the arm",
+   "choice": "注射する",
+   "wrong": [
+    "拒む",
+    "測る",
+    "出す"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "reject"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S33-28",
+   "lesson": 33,
+   "scene": "L33",
+   "word": "pump",
+   "kind": "word",
+   "pos": "動",
+   "meaning": "くみ上げる；送る",
+   "phrases": "",
+   "example": [
+    [
+     "Workers ",
+     false
+    ],
+    [
+     "pump",
+     true
+    ],
+    [
+     " water from the well.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "労働者は井戸から水を",
+     false
+    ],
+    [
+     "くみ上げる",
+     true
+    ],
+    [
+     "。",
+     false
+    ]
+   ],
+   "answers": [
+    "pump"
+   ],
+   "clause": "Workers pump water from the well",
+   "choice": "くみ上げる",
+   "wrong": [
+    "跳ぶ",
+    "温める",
+    "引く"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "jump"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S33-29",
+   "lesson": 33,
+   "scene": "L33",
+   "word": "needle",
+   "kind": "word",
+   "pos": "名",
+   "meaning": "針",
+   "phrases": "",
+   "example": [
+    [
+     "A ",
+     false
+    ],
+    [
+     "needle",
+     true
+    ],
+    [
+     " can hurt if used carelessly.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "針",
+     true
+    ],
+    [
+     "は不注意に使うと傷つけることがある。",
+     false
+    ]
+   ],
+   "answers": [
+    "needle"
+   ],
+   "clause": "A needle can hurt if used carelessly",
+   "choice": "針",
+   "wrong": [
+    "麺",
+    "糸",
+    "鍵"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "noodle"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S33-30",
+   "lesson": 33,
+   "scene": "L33",
+   "word": "joint",
+   "kind": "word",
+   "pos": "名",
+   "meaning": "関節；継ぎ目",
+   "phrases": "",
+   "example": [
+    [
+     "Pain in a ",
+     false
+    ],
+    [
+     "joint",
+     true
+    ],
+    [
+     " slowed her walk.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "関節",
+     true
+    ],
+    [
+     "の痛みが彼女の歩みを遅くした。",
+     false
+    ]
+   ],
+   "answers": [
+    "joint"
+   ],
+   "clause": "Pain in a joint slowed her walk",
+   "choice": "関節",
+   "wrong": [
+    "冗談",
+    "皮膚",
+    "筋肉"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "joke"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S33-31",
+   "lesson": 33,
+   "scene": "L33",
+   "word": "sake",
+   "kind": "word",
+   "pos": "名",
+   "meaning": "ため・目的",
+   "phrases": "",
+   "example": [
+    [
+     "For safety's ",
+     false
+    ],
+    [
+     "sake",
+     true
+    ],
+    [
+     ", speak kindly.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "安全の",
+     false
+    ],
+    [
+     "ため",
+     true
+    ],
+    [
+     "に、優しく話しなさい。",
+     false
+    ]
+   ],
+   "answers": [
+    "sake"
+   ],
+   "clause": "For safety's sake, speak kindly",
+   "choice": "ため",
+   "wrong": [
+    "ケーキ",
+    "名前",
+    "場所"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "cake"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S33-32",
+   "lesson": 33,
+   "scene": "L33",
+   "word": "restore",
+   "kind": "word",
+   "pos": "動",
+   "meaning": "取り戻す・回復させる",
+   "phrases": "",
+   "example": [
+    [
+     "Kind words can ",
+     false
+    ],
+    [
+     "restore",
+     true
+    ],
+    [
+     " trust.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "優しい言葉は信頼を",
+     false
+    ],
+    [
+     "取り戻す",
+     true
+    ],
+    [
+     "ことがある。",
+     false
+    ]
+   ],
+   "answers": [
+    "restore"
+   ],
+   "clause": "Kind words can restore trust",
+   "choice": "取り戻す",
+   "wrong": [
+    "保存する",
+    "減らす",
+    "捨てる"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "store"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S33-33",
+   "lesson": 33,
+   "scene": "L33",
+   "word": "random",
+   "kind": "word",
+   "pos": "形",
+   "meaning": "無作為の；でたらめな",
+   "phrases": "",
+   "example": [
+    [
+     "Names were chosen in ",
+     false
+    ],
+    [
+     "random",
+     true
+    ],
+    [
+     " order.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "名前は",
+     false
+    ],
+    [
+     "無作為の",
+     true
+    ],
+    [
+     "順序で選ばれた。",
+     false
+    ]
+   ],
+   "answers": [
+    "random"
+   ],
+   "clause": "Names were chosen in random order",
+   "choice": "無作為の",
+   "wrong": [
+    "まれな",
+    "自由な",
+    "計画的な"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "rare"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S33-34",
+   "lesson": 33,
+   "scene": "L33",
+   "word": "chief",
+   "kind": "word",
+   "pos": "形",
+   "meaning": "主な；最高の",
+   "phrases": "",
+   "example": [
+    [
+     "Words are the ",
+     false
+    ],
+    [
+     "chief",
+     true
+    ],
+    [
+     " cause of harm.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "言葉は害の",
+     false
+    ],
+    [
+     "主な",
+     true
+    ],
+    [
+     "原因だ。",
+     false
+    ]
+   ],
+   "answers": [
+    "chief"
+   ],
+   "clause": "Words are the chief cause of harm",
+   "choice": "主な",
+   "wrong": [
+    "安い",
+    "新しい",
+    "最後の"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "cheap"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S33-35",
+   "lesson": 33,
+   "scene": "L33",
+   "word": "abuse",
+   "kind": "word",
+   "pos": "名",
+   "meaning": "虐待；悪用",
+   "phrases": "",
+   "example": [
+    [
+     "Verbal ",
+     false
+    ],
+    [
+     "abuse",
+     true
+    ],
+    [
+     " can leave deep wounds.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "言葉の",
+     false
+    ],
+    [
+     "虐待",
+     true
+    ],
+    [
+     "は深い傷を残すことがある。",
+     false
+    ]
+   ],
+   "answers": [
+    "abuse"
+   ],
+   "clause": "Verbal abuse can leave deep wounds",
+   "choice": "虐待",
+   "wrong": [
+    "用途",
+    "批判",
+    "保護"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "use"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S33-36",
+   "lesson": 33,
+   "scene": "L33",
+   "word": "thought",
+   "kind": "word",
+   "pos": "名",
+   "meaning": "考え・思考",
+   "phrases": "",
+   "example": [
+    [
+     "A kind ",
+     false
+    ],
+    [
+     "thought",
+     true
+    ],
+    [
+     " can guide speech.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "優しい",
+     false
+    ],
+    [
+     "考え",
+     true
+    ],
+    [
+     "は話し方を導くことがある。",
+     false
+    ]
+   ],
+   "answers": [
+    "thought"
+   ],
+   "clause": "A kind thought can guide speech",
+   "choice": "考え",
+   "wrong": [
+    "喉",
+    "記憶",
+    "感情"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "throat"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S33-37",
+   "lesson": 33,
+   "scene": "L33",
+   "word": "biodiversity",
+   "kind": "word",
+   "pos": "名",
+   "meaning": "生物多様性",
+   "phrases": "",
+   "example": [
+    [
+     "Biodiversity",
+     true
+    ],
+    [
+     " keeps forests healthy.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "生物多様性",
+     true
+    ],
+    [
+     "は森を健康に保つ。",
+     false
+    ]
+   ],
+   "answers": [
+    "Biodiversity"
+   ],
+   "clause": "Biodiversity keeps forests healthy",
+   "choice": "生物多様性",
+   "wrong": [
+    "生物学",
+    "野生動物",
+    "砂漠地帯"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "biology"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S33-38",
+   "lesson": 33,
+   "scene": "L33",
+   "word": "perspective",
+   "kind": "word",
+   "pos": "名",
+   "meaning": "視点・見方",
+   "phrases": "",
+   "example": [
+    [
+     "Try to see words from another ",
+     false
+    ],
+    [
+     "perspective",
+     true
+    ],
+    [
+     ".",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "言葉を別の",
+     false
+    ],
+    [
+     "視点",
+     true
+    ],
+    [
+     "から見てみなさい。",
+     false
+    ]
+   ],
+   "answers": [
+    "perspective"
+   ],
+   "clause": "Try to see words from another perspective",
+   "choice": "視点",
+   "wrong": [
+    "探偵",
+    "言葉",
+    "方向"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "detective"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S33-39",
+   "lesson": 33,
+   "scene": "L33",
+   "word": "prospective",
+   "kind": "word",
+   "pos": "形",
+   "meaning": "将来の・見込みのある",
+   "phrases": "",
+   "example": [
+    [
+     "Prospective",
+     true
+    ],
+    [
+     " students visited the school.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "将来の",
+     true
+    ],
+    [
+     "学生が学校を訪れた。",
+     false
+    ]
+   ],
+   "answers": [
+    "Prospective"
+   ],
+   "clause": "Prospective students visited the school",
+   "choice": "将来の",
+   "wrong": [
+    "保護的な",
+    "若い",
+    "過去の"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "protective"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S33-40",
+   "lesson": 33,
+   "scene": "L33",
+   "word": "mindset",
+   "kind": "word",
+   "pos": "名",
+   "meaning": "考え方・心構え",
+   "phrases": "",
+   "example": [
+    [
+     "A kind ",
+     false
+    ],
+    [
+     "mindset",
+     true
+    ],
+    [
+     " changes daily speech.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "優しい",
+     false
+    ],
+    [
+     "考え方",
+     true
+    ],
+    [
+     "は日常の話し方を変える。",
+     false
+    ]
+   ],
+   "answers": [
+    "mindset"
+   ],
+   "clause": "A kind mindset changes daily speech",
+   "choice": "考え方",
+   "wrong": [
+    "夕日",
+    "笑顔",
+    "習慣"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "sunset"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S33-41",
+   "lesson": 33,
+   "scene": "L33",
+   "word": "cite",
+   "kind": "word",
+   "pos": "動",
+   "meaning": "引用する・挙げる",
+   "phrases": "",
+   "example": [
+    [
+     "She ",
+     false
+    ],
+    [
+     "cited",
+     true
+    ],
+    [
+     " a poem about kindness.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "彼女は優しさについての詩を",
+     false
+    ],
+    [
+     "引用した",
+     true
+    ],
+    [
+     "。",
+     false
+    ]
+   ],
+   "answers": [
+    "cited"
+   ],
+   "clause": "She cited a poem about kindness",
+   "choice": "引用する",
+   "wrong": [
+    "座る",
+    "読む",
+    "消す"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "sit"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S33-42",
+   "lesson": 33,
+   "scene": "L33",
+   "word": "approve",
+   "kind": "word",
+   "pos": "動",
+   "meaning": "承認する；賛成する",
+   "phrases": "",
+   "example": [
+    [
+     "Teachers ",
+     false
+    ],
+    [
+     "approved",
+     true
+    ],
+    [
+     " the kindness project.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "教師は優しさの計画を",
+     false
+    ],
+    [
+     "承認した",
+     true
+    ],
+    [
+     "。",
+     false
+    ]
+   ],
+   "answers": [
+    "approved"
+   ],
+   "clause": "Teachers approved the kindness project",
+   "choice": "承認する",
+   "wrong": [
+    "改善する",
+    "始める",
+    "反対する"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "improve"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S33-43",
+   "lesson": 33,
+   "scene": "L33",
+   "word": "liberty",
+   "kind": "word",
+   "pos": "名",
+   "meaning": "自由",
+   "phrases": "",
+   "example": [
+    [
+     "Liberty",
+     true
+    ],
+    [
+     " includes speaking without fear.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "自由",
+     true
+    ],
+    [
+     "には恐れなく話すことが含まれる。",
+     false
+    ]
+   ],
+   "answers": [
+    "Liberty"
+   ],
+   "clause": "Liberty includes speaking without fear",
+   "choice": "自由",
+   "wrong": [
+    "図書館",
+    "法律",
+    "支配"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "library"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
    "id": "S34-01",
    "lesson": 34,
    "scene": "L34",
@@ -37117,6 +60607,560 @@ var DECK = {
     {
      "type": "形",
      "note": "manage"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S34-07",
+   "lesson": 34,
+   "scene": "L34",
+   "word": "miss",
+   "kind": "word",
+   "pos": "動",
+   "meaning": "見逃す；恋しく思う",
+   "phrases": "",
+   "example": [
+    [
+     "Do not ",
+     false
+    ],
+    [
+     "miss",
+     true
+    ],
+    [
+     " signs of bullying.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "いじめの兆候を",
+     false
+    ],
+    [
+     "見逃す",
+     true
+    ],
+    [
+     "な。",
+     false
+    ]
+   ],
+   "answers": [
+    "miss"
+   ],
+   "clause": "Do not miss signs of bullying",
+   "choice": "見逃す",
+   "wrong": [
+    "混ぜる",
+    "探す",
+    "見つける"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "mix"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S34-08",
+   "lesson": 34,
+   "scene": "L34",
+   "word": "abandon",
+   "kind": "word",
+   "pos": "動",
+   "meaning": "見捨てる・放棄する",
+   "phrases": "",
+   "example": [
+    [
+     "Never ",
+     false
+    ],
+    [
+     "abandon",
+     true
+    ],
+    [
+     " a friend in trouble.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "困っている友だちを決して",
+     false
+    ],
+    [
+     "見捨てる",
+     true
+    ],
+    [
+     "な。",
+     false
+    ]
+   ],
+   "answers": [
+    "abandon"
+   ],
+   "clause": "Never abandon a friend in trouble",
+   "choice": "見捨てる",
+   "wrong": [
+    "曲がる",
+    "呼ぶ",
+    "守る"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "bend"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S34-09",
+   "lesson": 34,
+   "scene": "L34",
+   "word": "neglect",
+   "kind": "word",
+   "pos": "動",
+   "meaning": "怠る；無視する",
+   "phrases": "",
+   "example": [
+    [
+     "Adults must not ",
+     false
+    ],
+    [
+     "neglect",
+     true
+    ],
+    [
+     " their duty to listen.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "大人は聞く義務を",
+     false
+    ],
+    [
+     "怠って",
+     true
+    ],
+    [
+     "はならない。",
+     false
+    ]
+   ],
+   "answers": [
+    "neglect"
+   ],
+   "clause": "Adults must not neglect their duty to listen",
+   "choice": "怠る",
+   "wrong": [
+    "選ぶ",
+    "避ける",
+    "気づく"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "elect"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S34-10",
+   "lesson": 34,
+   "scene": "L34",
+   "word": "capacity",
+   "kind": "word",
+   "pos": "名",
+   "meaning": "能力；容量",
+   "phrases": "",
+   "example": [
+    [
+     "Words have the ",
+     false
+    ],
+    [
+     "capacity",
+     true
+    ],
+    [
+     " to heal.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "言葉には癒やす",
+     false
+    ],
+    [
+     "能力",
+     true
+    ],
+    [
+     "がある。",
+     false
+    ]
+   ],
+   "answers": [
+    "capacity"
+   ],
+   "clause": "Words have the capacity to heal",
+   "choice": "能力",
+   "wrong": [
+    "速さ",
+    "希望",
+    "沈黙"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "velocity"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S34-11",
+   "lesson": 34,
+   "scene": "L34",
+   "word": "capable",
+   "kind": "word",
+   "pos": "形",
+   "meaning": "能力のある・できる",
+   "phrases": "",
+   "example": [
+    [
+     "She is a ",
+     false
+    ],
+    [
+     "capable",
+     true
+    ],
+    [
+     " leader in class.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "彼女はクラスで",
+     false
+    ],
+    [
+     "能力のある",
+     true
+    ],
+    [
+     "リーダーだ。",
+     false
+    ]
+   ],
+   "answers": [
+    "capable"
+   ],
+   "clause": "She is a capable leader in class",
+   "choice": "能力のある",
+   "wrong": [
+    "快適な",
+    "優しい",
+    "臆病な"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "comfortable"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S34-12",
+   "lesson": 34,
+   "scene": "L34",
+   "word": "injury",
+   "kind": "word",
+   "pos": "名",
+   "meaning": "けが・傷害",
+   "phrases": "",
+   "example": [
+    [
+     "Words can cause an invisible ",
+     false
+    ],
+    [
+     "injury",
+     true
+    ],
+    [
+     ".",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "言葉は見えない",
+     false
+    ],
+    [
+     "けが",
+     true
+    ],
+    [
+     "を引き起こすことがある。",
+     false
+    ]
+   ],
+   "answers": [
+    "injury"
+   ],
+   "clause": "Words can cause an invisible injury",
+   "choice": "けが",
+   "wrong": [
+    "産業",
+    "事故",
+    "健康"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "industry"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S34-13",
+   "lesson": 34,
+   "scene": "L34",
+   "word": "vulnerable",
+   "kind": "word",
+   "pos": "形",
+   "meaning": "傷つきやすい・弱い",
+   "phrases": "",
+   "example": [
+    [
+     "Young children are ",
+     false
+    ],
+    [
+     "vulnerable",
+     true
+    ],
+    [
+     " to cruel words.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "幼い子どもは残酷な言葉に",
+     false
+    ],
+    [
+     "傷つきやすい",
+     true
+    ],
+    [
+     "。",
+     false
+    ]
+   ],
+   "answers": [
+    "vulnerable"
+   ],
+   "clause": "Young children are vulnerable to cruel words",
+   "choice": "傷つきやすい",
+   "wrong": [
+    "価値のある",
+    "背が小さい",
+    "とても強い"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "valuable"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S34-14",
+   "lesson": 34,
+   "scene": "L34",
+   "word": "fragile",
+   "kind": "word",
+   "pos": "形",
+   "meaning": "壊れやすい・弱い",
+   "phrases": "",
+   "example": [
+    [
+     "Trust is ",
+     false
+    ],
+    [
+     "fragile",
+     true
+    ],
+    [
+     " after harsh words.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "厳しい言葉の後、信頼は",
+     false
+    ],
+    [
+     "壊れやすい",
+     true
+    ],
+    [
+     "。",
+     false
+    ]
+   ],
+   "answers": [
+    "fragile"
+   ],
+   "clause": "Trust is fragile after harsh words",
+   "choice": "壊れやすい",
+   "wrong": [
+    "機敏な",
+    "新しい",
+    "とても固い"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "agile"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S34-15",
+   "lesson": 34,
+   "scene": "L34",
+   "word": "delicate",
+   "kind": "word",
+   "pos": "形",
+   "meaning": "繊細な；慎重な",
+   "phrases": "",
+   "example": [
+    [
+     "A ",
+     false
+    ],
+    [
+     "delicate",
+     true
+    ],
+    [
+     " heart needs gentle words.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "繊細な",
+     true
+    ],
+    [
+     "心は優しい言葉を必要とする。",
+     false
+    ]
+   ],
+   "answers": [
+    "delicate"
+   ],
+   "clause": "A delicate heart needs gentle words",
+   "choice": "繊細な",
+   "wrong": [
+    "遅い",
+    "明るい",
+    "荒い"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "late"
     },
     {
      "type": "文脈",
@@ -37543,14 +61587,14 @@ var DECK = {
    "clause": "He attacked her with cruel words online",
    "choice": "攻撃する",
    "wrong": [
-    "取り付ける",
+    "出席する",
     "褒める",
     "守る"
    ],
    "wrongTypes": [
     {
      "type": "形",
-     "note": "attach"
+     "note": "attend"
     },
     {
      "type": "文脈",
@@ -37669,7 +61713,7 @@ var DECK = {
    "wrong": [
     "世紀",
     "理由",
-    "端"
+    "入口"
    ],
    "wrongTypes": [
     {
@@ -37913,7 +61957,7 @@ var DECK = {
    "wrong": [
     "捕る",
     "拾う",
-    "落とす"
+    "運ぶ"
    ],
    "wrongTypes": [
     {
@@ -38535,6 +62579,1284 @@ var DECK = {
     {
      "type": "形",
      "note": "pull"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S35-24",
+   "lesson": 35,
+   "scene": "L35",
+   "word": "summarize",
+   "kind": "word",
+   "pos": "動",
+   "meaning": "要約する・まとめる",
+   "phrases": "",
+   "example": [
+    [
+     "Please ",
+     false
+    ],
+    [
+     "summarize",
+     true
+    ],
+    [
+     " the lesson in one sentence.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "授業を一文で",
+     false
+    ],
+    [
+     "要約して",
+     true
+    ],
+    [
+     "ください。",
+     false
+    ]
+   ],
+   "answers": [
+    "summarize"
+   ],
+   "clause": "Please summarize the lesson in one sentence",
+   "choice": "要約する",
+   "wrong": [
+    "上げる",
+    "書く",
+    "広げる"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "raise"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S35-25",
+   "lesson": 35,
+   "scene": "L35",
+   "word": "invasion",
+   "kind": "word",
+   "pos": "名",
+   "meaning": "侵入・侵害",
+   "phrases": "",
+   "example": [
+    [
+     "Cruel words feel like an ",
+     false
+    ],
+    [
+     "invasion",
+     true
+    ],
+    [
+     ".",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "残酷な言葉は",
+     false
+    ],
+    [
+     "侵入",
+     true
+    ],
+    [
+     "のように感じる。",
+     false
+    ]
+   ],
+   "answers": [
+    "invasion"
+   ],
+   "clause": "Cruel words feel like an invasion",
+   "choice": "侵入",
+   "wrong": [
+    "招待",
+    "旅行",
+    "防御"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "invitation"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S35-26",
+   "lesson": 35,
+   "scene": "L35",
+   "word": "descendant",
+   "kind": "word",
+   "pos": "名",
+   "meaning": "子孫",
+   "phrases": "",
+   "example": [
+    [
+     "Her ",
+     false
+    ],
+    [
+     "descendants",
+     true
+    ],
+    [
+     " kept the family stories.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "彼女の",
+     false
+    ],
+    [
+     "子孫",
+     true
+    ],
+    [
+     "は家族の話を守った。",
+     false
+    ]
+   ],
+   "answers": [
+    "descendants"
+   ],
+   "clause": "Her descendants kept the family stories",
+   "choice": "子孫",
+   "wrong": [
+    "召使い",
+    "友人",
+    "祖先"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "servant"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S35-27",
+   "lesson": 35,
+   "scene": "L35",
+   "word": "offspring",
+   "kind": "word",
+   "pos": "名",
+   "meaning": "子",
+   "phrases": "",
+   "example": [
+    [
+     "The bird protects its ",
+     false
+    ],
+    [
+     "offspring",
+     true
+    ],
+    [
+     ".",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "鳥はその",
+     false
+    ],
+    [
+     "子",
+     true
+    ],
+    [
+     "を守る。",
+     false
+    ]
+   ],
+   "answers": [
+    "offspring"
+   ],
+   "clause": "The bird protects its offspring",
+   "choice": "子",
+   "wrong": [
+    "春",
+    "卵",
+    "親"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "spring"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S35-28",
+   "lesson": 35,
+   "scene": "L35",
+   "word": "core",
+   "kind": "word",
+   "pos": "名",
+   "meaning": "中心・核",
+   "phrases": "",
+   "example": [
+    [
+     "Kindness is the ",
+     false
+    ],
+    [
+     "core",
+     true
+    ],
+    [
+     " of her message.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "優しさは彼女の伝言の",
+     false
+    ],
+    [
+     "中心",
+     true
+    ],
+    [
+     "だ。",
+     false
+    ]
+   ],
+   "answers": [
+    "core"
+   ],
+   "clause": "Kindness is the core of her message",
+   "choice": "中心",
+   "wrong": [
+    "得点",
+    "希望",
+    "表面"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "score"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S35-29",
+   "lesson": 35,
+   "scene": "L35",
+   "word": "edge",
+   "kind": "word",
+   "pos": "名",
+   "meaning": "端・縁",
+   "phrases": "",
+   "example": [
+    [
+     "Words can push people to the ",
+     false
+    ],
+    [
+     "edge",
+     true
+    ],
+    [
+     ".",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "言葉は人々を",
+     false
+    ],
+    [
+     "端",
+     true
+    ],
+    [
+     "へ追いやることがある。",
+     false
+    ]
+   ],
+   "answers": [
+    "edge"
+   ],
+   "clause": "Words can push people to the edge",
+   "choice": "端",
+   "wrong": [
+    "生け垣",
+    "崖",
+    "底"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "hedge"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S35-30",
+   "lesson": 35,
+   "scene": "L35",
+   "word": "tip",
+   "kind": "word",
+   "pos": "名",
+   "meaning": "先端；助言",
+   "phrases": "",
+   "example": [
+    [
+     "She touched the ",
+     false
+    ],
+    [
+     "tip",
+     true
+    ],
+    [
+     " of the needle.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "彼女は針の",
+     false
+    ],
+    [
+     "先端",
+     true
+    ],
+    [
+     "に触れた。",
+     false
+    ]
+   ],
+   "answers": [
+    "tip"
+   ],
+   "clause": "She touched the tip of the needle",
+   "choice": "先端",
+   "wrong": [
+    "頂上",
+    "指",
+    "根元"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "top"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S35-31",
+   "lesson": 35,
+   "scene": "L35",
+   "word": "harsh",
+   "kind": "word",
+   "pos": "形",
+   "meaning": "厳しい・きつい",
+   "phrases": "",
+   "example": [
+    [
+     "Harsh",
+     true
+    ],
+    [
+     " words stayed in her mind.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "厳しい",
+     true
+    ],
+    [
+     "言葉が彼女の心に残った。",
+     false
+    ]
+   ],
+   "answers": [
+    "Harsh"
+   ],
+   "clause": "Harsh words stayed in her mind",
+   "choice": "厳しい",
+   "wrong": [
+    "新鮮な",
+    "短い",
+    "柔らかい"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "fresh"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S35-32",
+   "lesson": 35,
+   "scene": "L35",
+   "word": "firm",
+   "kind": "word",
+   "pos": "形",
+   "meaning": "固い；しっかりした",
+   "phrases": "",
+   "example": [
+    [
+     "The ground was ",
+     false
+    ],
+    [
+     "firm",
+     true
+    ],
+    [
+     " under our feet.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "地面は足の下で",
+     false
+    ],
+    [
+     "固かった",
+     true
+    ],
+    [
+     "。",
+     false
+    ]
+   ],
+   "answers": [
+    "firm"
+   ],
+   "clause": "The ground was firm under our feet",
+   "choice": "固い",
+   "wrong": [
+    "暖かい",
+    "明るい",
+    "弱い"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "warm"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S35-33",
+   "lesson": 35,
+   "scene": "L35",
+   "word": "rigid",
+   "kind": "word",
+   "pos": "形",
+   "meaning": "硬い；融通の利かない",
+   "phrases": "",
+   "example": [
+    [
+     "The ",
+     false
+    ],
+    [
+     "rigid",
+     true
+    ],
+    [
+     " board did not bend.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "硬い",
+     true
+    ],
+    [
+     "板は曲がらなかった。",
+     false
+    ]
+   ],
+   "answers": [
+    "rigid"
+   ],
+   "clause": "The rigid board did not bend",
+   "choice": "硬い",
+   "wrong": [
+    "速い",
+    "古い",
+    "柔軟な"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "rapid"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S35-34",
+   "lesson": 35,
+   "scene": "L35",
+   "word": "pitch",
+   "kind": "word",
+   "pos": "名",
+   "meaning": "音の高さ；投球",
+   "phrases": "",
+   "example": [
+    [
+     "Her ",
+     false
+    ],
+    [
+     "pitch",
+     true
+    ],
+    [
+     " rose when she was angry.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "彼女の",
+     false
+    ],
+    [
+     "音の高さ",
+     true
+    ],
+    [
+     "は怒ったとき上がった。",
+     false
+    ]
+   ],
+   "answers": [
+    "pitch"
+   ],
+   "clause": "Her pitch rose when she was angry",
+   "choice": "音の高さ",
+   "wrong": [
+    "桃",
+    "歌",
+    "速さ"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "peach"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S35-35",
+   "lesson": 35,
+   "scene": "L35",
+   "word": "shed",
+   "kind": "word",
+   "pos": "動",
+   "meaning": "流す；落とす",
+   "phrases": "",
+   "example": [
+    [
+     "She ",
+     false
+    ],
+    [
+     "shed",
+     true
+    ],
+    [
+     " tears after cruel words.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "彼女は残酷な言葉の後涙を",
+     false
+    ],
+    [
+     "流した",
+     true
+    ],
+    [
+     "。",
+     false
+    ]
+   ],
+   "answers": [
+    "shed"
+   ],
+   "clause": "She shed tears after cruel words",
+   "choice": "流す",
+   "wrong": [
+    "散らす",
+    "拭く",
+    "集める"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "spread"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S35-36",
+   "lesson": 35,
+   "scene": "L35",
+   "word": "practical",
+   "kind": "word",
+   "pos": "形",
+   "meaning": "実用的な・実際的な",
+   "phrases": "",
+   "example": [
+    [
+     "Kind speech is a ",
+     false
+    ],
+    [
+     "practical",
+     true
+    ],
+    [
+     " skill.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "優しい話し方は",
+     false
+    ],
+    [
+     "実用的な",
+     true
+    ],
+    [
+     "技能だ。",
+     false
+    ]
+   ],
+   "answers": [
+    "practical"
+   ],
+   "clause": "Kind speech is a practical skill",
+   "choice": "実用的な",
+   "wrong": [
+    "政治的な",
+    "難しい",
+    "理想的な"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "political"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S35-37",
+   "lesson": 35,
+   "scene": "L35",
+   "word": "commission",
+   "kind": "word",
+   "pos": "名",
+   "meaning": "委員会；手数料",
+   "phrases": "",
+   "example": [
+    [
+     "A ",
+     false
+    ],
+    [
+     "commission",
+     true
+    ],
+    [
+     " studied bullying in schools.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "委員会",
+     true
+    ],
+    [
+     "は学校のいじめを調べた。",
+     false
+    ]
+   ],
+   "answers": [
+    "commission"
+   ],
+   "clause": "A commission studied bullying in schools",
+   "choice": "委員会",
+   "wrong": [
+    "許可",
+    "会議",
+    "個人"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "permission"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S35-38",
+   "lesson": 35,
+   "scene": "L35",
+   "word": "donate",
+   "kind": "word",
+   "pos": "動",
+   "meaning": "寄付する・贈る",
+   "phrases": "",
+   "example": [
+    [
+     "Students ",
+     false
+    ],
+    [
+     "donated",
+     true
+    ],
+    [
+     " books to the library.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "学生は図書館に本を",
+     false
+    ],
+    [
+     "寄付した",
+     true
+    ],
+    [
+     "。",
+     false
+    ]
+   ],
+   "answers": [
+    "donated"
+   ],
+   "clause": "Students donated books to the library",
+   "choice": "寄付する",
+   "wrong": [
+    "支配する",
+    "売る",
+    "借りる"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "dominate"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S35-39",
+   "lesson": 35,
+   "scene": "L35",
+   "word": "tackle",
+   "kind": "word",
+   "pos": "動",
+   "meaning": "立ち向かう・取り組む",
+   "phrases": "",
+   "example": [
+    [
+     "Schools must ",
+     false
+    ],
+    [
+     "tackle",
+     true
+    ],
+    [
+     " verbal bullying.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "学校は言葉のいじめに",
+     false
+    ],
+    [
+     "立ち向かう",
+     true
+    ],
+    [
+     "必要がある。",
+     false
+    ]
+   ],
+   "answers": [
+    "tackle"
+   ],
+   "clause": "Schools must tackle verbal bullying",
+   "choice": "立ち向かう",
+   "wrong": [
+    "くすぐる",
+    "話す",
+    "放置する"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "tickle"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S35-40",
+   "lesson": 35,
+   "scene": "L35",
+   "word": "insert",
+   "kind": "word",
+   "pos": "動",
+   "meaning": "挿入する・差し込む",
+   "phrases": "",
+   "example": [
+    [
+     "Insert",
+     true
+    ],
+    [
+     " a kind word into the message.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "伝言に優しい言葉を",
+     false
+    ],
+    [
+     "挿入しなさい",
+     true
+    ],
+    [
+     "。",
+     false
+    ]
+   ],
+   "answers": [
+    "Insert"
+   ],
+   "clause": "Insert a kind word into the message",
+   "choice": "挿入する",
+   "wrong": [
+    "主張する",
+    "消す",
+    "出す"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "assert"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S35-41",
+   "lesson": 35,
+   "scene": "L35",
+   "word": "install",
+   "kind": "word",
+   "pos": "動",
+   "meaning": "設置する・取り付ける",
+   "phrases": "",
+   "example": [
+    [
+     "They ",
+     false
+    ],
+    [
+     "installed",
+     true
+    ],
+    [
+     " a kindness board at school.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "彼らは学校に優しさの掲示板を",
+     false
+    ],
+    [
+     "設置した",
+     true
+    ],
+    [
+     "。",
+     false
+    ]
+   ],
+   "answers": [
+    "installed"
+   ],
+   "clause": "They installed a kindness board at school",
+   "choice": "設置する",
+   "wrong": [
+    "止まる",
+    "開く",
+    "閉じる"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "stall"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S35-42",
+   "lesson": 35,
+   "scene": "L35",
+   "word": "attach",
+   "kind": "word",
+   "pos": "動",
+   "meaning": "付ける・添付する",
+   "phrases": "",
+   "example": [
+    [
+     "Attach",
+     true
+    ],
+    [
+     " a note to the gift.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "贈り物にメモを",
+     false
+    ],
+    [
+     "付けなさい",
+     true
+    ],
+    [
+     "。",
+     false
+    ]
+   ],
+   "answers": [
+    "Attach"
+   ],
+   "clause": "Attach a note to the gift",
+   "choice": "付ける",
+   "wrong": [
+    "魅了する",
+    "飾る",
+    "外す"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "attract"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S35-43",
+   "lesson": 35,
+   "scene": "L35",
+   "word": "restrict",
+   "kind": "word",
+   "pos": "動",
+   "meaning": "制限する・限る",
+   "phrases": "",
+   "example": [
+    [
+     "Rules ",
+     false
+    ],
+    [
+     "restrict",
+     true
+    ],
+    [
+     " harmful speech online.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "規則はオンラインの有害な発言を",
+     false
+    ],
+    [
+     "制限する",
+     true
+    ],
+    [
+     "。",
+     false
+    ]
+   ],
+   "answers": [
+    "restrict"
+   ],
+   "clause": "Rules restrict harmful speech online",
+   "choice": "制限する",
+   "wrong": [
+    "尊敬する",
+    "増やす",
+    "緩める"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "respect"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S35-44",
+   "lesson": 35,
+   "scene": "L35",
+   "word": "threaten",
+   "kind": "word",
+   "pos": "動",
+   "meaning": "脅す・脅かす",
+   "phrases": "",
+   "example": [
+    [
+     "Never ",
+     false
+    ],
+    [
+     "threaten",
+     true
+    ],
+    [
+     " classmates with words.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "言葉で同級生を決して",
+     false
+    ],
+    [
+     "脅す",
+     true
+    ],
+    [
+     "な。",
+     false
+    ]
+   ],
+   "answers": [
+    "threaten"
+   ],
+   "clause": "Never threaten classmates with words",
+   "choice": "脅す",
+   "wrong": [
+    "扱う",
+    "呼ぶ",
+    "訪ねる"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "treat"
     },
     {
      "type": "文脈",
@@ -39217,6 +64539,304 @@ var DECK = {
     {
      "type": "形",
      "note": "dishonorable"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S36-12",
+   "lesson": 36,
+   "scene": "L36",
+   "word": "dimension",
+   "kind": "word",
+   "pos": "名",
+   "meaning": "側面；寸法",
+   "phrases": "",
+   "example": [
+    [
+     "This problem has a social ",
+     false
+    ],
+    [
+     "dimension",
+     true
+    ],
+    [
+     ".",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "この問題には社会的な",
+     false
+    ],
+    [
+     "側面",
+     true
+    ],
+    [
+     "がある。",
+     false
+    ]
+   ],
+   "answers": [
+    "dimension"
+   ],
+   "clause": "This problem has a social dimension",
+   "choice": "側面",
+   "wrong": [
+    "言及",
+    "形",
+    "表面"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "mention"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S36-13",
+   "lesson": 36,
+   "scene": "L36",
+   "word": "subscribe",
+   "kind": "word",
+   "pos": "動",
+   "meaning": "購読する；申し込む",
+   "phrases": "",
+   "example": [
+    [
+     "Many people ",
+     false
+    ],
+    [
+     "subscribe",
+     true
+    ],
+    [
+     " to online news.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "多くの人がオンラインのニュースを",
+     false
+    ],
+    [
+     "購読する",
+     true
+    ],
+    [
+     "。",
+     false
+    ]
+   ],
+   "answers": [
+    "subscribe"
+   ],
+   "clause": "Many people subscribe to online news",
+   "choice": "購読する",
+   "wrong": [
+    "説明する",
+    "読む",
+    "売る"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "describe"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S36-14",
+   "lesson": 36,
+   "scene": "L36",
+   "word": "commercial",
+   "kind": "word",
+   "pos": "形",
+   "meaning": "商業の・営利の",
+   "phrases": "",
+   "example": [
+    [
+     "A ",
+     false
+    ],
+    [
+     "commercial",
+     true
+    ],
+    [
+     " message may hide facts.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "商業の",
+     true
+    ],
+    [
+     "伝言は事実を隠すことがある。",
+     false
+    ]
+   ],
+   "answers": [
+    "commercial"
+   ],
+   "clause": "A commercial message may hide facts",
+   "choice": "商業の",
+   "wrong": [
+    "一般的な",
+    "有名な",
+    "私的な"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "common"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S36-15",
+   "lesson": 36,
+   "scene": "L36",
+   "word": "retail",
+   "kind": "word",
+   "pos": "名",
+   "meaning": "小売",
+   "phrases": "",
+   "example": [
+    [
+     "Retail",
+     true
+    ],
+    [
+     " prices rose this month.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "小売",
+     true
+    ],
+    [
+     "価格は今月上がった。",
+     false
+    ]
+   ],
+   "answers": [
+    "Retail"
+   ],
+   "clause": "Retail prices rose this month",
+   "choice": "小売",
+   "wrong": [
+    "詳細",
+    "店",
+    "製造"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "detail"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S36-16",
+   "lesson": 36,
+   "scene": "L36",
+   "word": "commodity",
+   "kind": "word",
+   "pos": "名",
+   "meaning": "商品；日用品",
+   "phrases": "",
+   "example": [
+    [
+     "Water should not be only a ",
+     false
+    ],
+    [
+     "commodity",
+     true
+    ],
+    [
+     ".",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "水は単なる",
+     false
+    ],
+    [
+     "商品",
+     true
+    ],
+    [
+     "であるべきではない。",
+     false
+    ]
+   ],
+   "answers": [
+    "commodity"
+   ],
+   "clause": "Water should not be only a commodity",
+   "choice": "商品",
+   "wrong": [
+    "喜劇",
+    "価格",
+    "資源"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "comedy"
     },
     {
      "type": "文脈",
@@ -40589,6 +66209,1350 @@ var DECK = {
    ]
   },
   {
+   "id": "S37-23",
+   "lesson": 37,
+   "scene": "L37",
+   "word": "assist",
+   "kind": "word",
+   "pos": "動",
+   "meaning": "手伝う・援助する",
+   "phrases": "",
+   "example": [
+    [
+     "Teachers ",
+     false
+    ],
+    [
+     "assist",
+     true
+    ],
+    [
+     " students in checking facts.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "教師は事実確認で学生を",
+     false
+    ],
+    [
+     "手伝う",
+     true
+    ],
+    [
+     "。",
+     false
+    ]
+   ],
+   "answers": [
+    "assist"
+   ],
+   "clause": "Teachers assist students in checking facts",
+   "choice": "手伝う",
+   "wrong": [
+    "抵抗する",
+    "導く",
+    "邪魔する"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "resist"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S37-24",
+   "lesson": 37,
+   "scene": "L37",
+   "word": "aid",
+   "kind": "word",
+   "pos": "名",
+   "meaning": "援助・助け",
+   "phrases": "",
+   "example": [
+    [
+     "The ",
+     false
+    ],
+    [
+     "aid",
+     true
+    ],
+    [
+     " helped students check facts.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "その",
+     false
+    ],
+    [
+     "援助",
+     true
+    ],
+    [
+     "は学生の事実確認を助けた。",
+     false
+    ]
+   ],
+   "answers": [
+    "aid"
+   ],
+   "clause": "The aid helped students check facts",
+   "choice": "援助",
+   "wrong": [
+    "目的",
+    "道具",
+    "障害"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "aim"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S37-25",
+   "lesson": 37,
+   "scene": "L37",
+   "word": "semester",
+   "kind": "word",
+   "pos": "名",
+   "meaning": "学期",
+   "phrases": "",
+   "example": [
+    [
+     "The ",
+     false
+    ],
+    [
+     "semester",
+     true
+    ],
+    [
+     " ends in July.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "学期",
+     true
+    ],
+    [
+     "は7月に終わる。",
+     false
+    ]
+   ],
+   "answers": [
+    "semester"
+   ],
+   "clause": "The semester ends in July",
+   "choice": "学期",
+   "wrong": [
+    "神学校",
+    "授業",
+    "休暇"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "seminary"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S37-26",
+   "lesson": 37,
+   "scene": "L37",
+   "word": "terminal",
+   "kind": "word",
+   "pos": "名",
+   "meaning": "終点；端末",
+   "phrases": "",
+   "example": [
+    [
+     "The bus ",
+     false
+    ],
+    [
+     "terminal",
+     true
+    ],
+    [
+     " was crowded.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "バスの",
+     false
+    ],
+    [
+     "終点",
+     true
+    ],
+    [
+     "は混んでいた。",
+     false
+    ]
+   ],
+   "answers": [
+    "terminal"
+   ],
+   "clause": "The bus terminal was crowded",
+   "choice": "終点",
+   "wrong": [
+    "シロアリ",
+    "道路",
+    "始点"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "termite"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S37-27",
+   "lesson": 37,
+   "scene": "L37",
+   "word": "duration",
+   "kind": "word",
+   "pos": "名",
+   "meaning": "持続時間・期間",
+   "phrases": "",
+   "example": [
+    [
+     "The ",
+     false
+    ],
+    [
+     "duration",
+     true
+    ],
+    [
+     " of the ad was short.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "広告の",
+     false
+    ],
+    [
+     "持続時間",
+     true
+    ],
+    [
+     "は短かった。",
+     false
+    ]
+   ],
+   "answers": [
+    "duration"
+   ],
+   "clause": "The duration of the ad was short",
+   "choice": "持続時間",
+   "wrong": [
+    "教育",
+    "費用",
+    "終わり"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "education"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S37-28",
+   "lesson": 37,
+   "scene": "L37",
+   "word": "deadline",
+   "kind": "word",
+   "pos": "名",
+   "meaning": "締め切り・期限",
+   "phrases": "",
+   "example": [
+    [
+     "The ",
+     false
+    ],
+    [
+     "deadline",
+     true
+    ],
+    [
+     " for truth checking is noon.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "真実確認の",
+     false
+    ],
+    [
+     "締め切り",
+     true
+    ],
+    [
+     "は正午だ。",
+     false
+    ]
+   ],
+   "answers": [
+    "deadline"
+   ],
+   "clause": "The deadline for truth checking is noon",
+   "choice": "締め切り",
+   "wrong": [
+    "見出し",
+    "日付",
+    "開始"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "headline"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S37-29",
+   "lesson": 37,
+   "scene": "L37",
+   "word": "strive",
+   "kind": "word",
+   "pos": "動",
+   "meaning": "努力する・努める",
+   "phrases": "",
+   "example": [
+    [
+     "Journalists ",
+     false
+    ],
+    [
+     "strive",
+     true
+    ],
+    [
+     " to report truthfully.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "記者は真実に報道するよう",
+     false
+    ],
+    [
+     "努める",
+     true
+    ],
+    [
+     "。",
+     false
+    ]
+   ],
+   "answers": [
+    "strive"
+   ],
+   "clause": "Journalists strive to report truthfully",
+   "choice": "努力する",
+   "wrong": [
+    "運転する",
+    "働く",
+    "あきらめる"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "drive"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S37-30",
+   "lesson": 37,
+   "scene": "L37",
+   "word": "inquiry",
+   "kind": "word",
+   "pos": "名",
+   "meaning": "調査；問い合わせ",
+   "phrases": "",
+   "example": [
+    [
+     "An ",
+     false
+    ],
+    [
+     "inquiry",
+     true
+    ],
+    [
+     " found hidden advertising.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "調査",
+     true
+    ],
+    [
+     "は隠れた広告を見つけた。",
+     false
+    ]
+   ],
+   "answers": [
+    "inquiry"
+   ],
+   "clause": "An inquiry found hidden advertising",
+   "choice": "調査",
+   "wrong": [
+    "けが",
+    "会議",
+    "答え"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "injury"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S37-31",
+   "lesson": 37,
+   "scene": "L37",
+   "word": "honor",
+   "kind": "word",
+   "pos": "名",
+   "meaning": "名誉；敬意",
+   "phrases": "",
+   "example": [
+    [
+     "Honesty brings ",
+     false
+    ],
+    [
+     "honor",
+     true
+    ],
+    [
+     " to a school.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "正直さは学校に",
+     false
+    ],
+    [
+     "名誉",
+     true
+    ],
+    [
+     "をもたらす。",
+     false
+    ]
+   ],
+   "answers": [
+    "honor"
+   ],
+   "clause": "Honesty brings honor to a school",
+   "choice": "名誉",
+   "wrong": [
+    "所有者",
+    "成功",
+    "恥"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "owner"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S37-32",
+   "lesson": 37,
+   "scene": "L37",
+   "word": "reputation",
+   "kind": "word",
+   "pos": "名",
+   "meaning": "評判・名声",
+   "phrases": "",
+   "example": [
+    [
+     "A false ad can damage ",
+     false
+    ],
+    [
+     "reputation",
+     true
+    ],
+    [
+     ".",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "うその広告は",
+     false
+    ],
+    [
+     "評判",
+     true
+    ],
+    [
+     "を傷つけることがある。",
+     false
+    ]
+   ],
+   "answers": [
+    "reputation"
+   ],
+   "clause": "A false ad can damage reputation",
+   "choice": "評判",
+   "wrong": [
+    "繰り返し",
+    "名前",
+    "秘密"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "repetition"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S37-33",
+   "lesson": 37,
+   "scene": "L37",
+   "word": "celebrity",
+   "kind": "word",
+   "pos": "名",
+   "meaning": "有名人",
+   "phrases": "",
+   "example": [
+    [
+     "A ",
+     false
+    ],
+    [
+     "celebrity",
+     true
+    ],
+    [
+     " promoted the product online.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "有名人",
+     true
+    ],
+    [
+     "がオンラインで製品を宣伝した。",
+     false
+    ]
+   ],
+   "answers": [
+    "celebrity"
+   ],
+   "clause": "A celebrity promoted the product online",
+   "choice": "有名人",
+   "wrong": [
+    "祝賀",
+    "記者",
+    "市民"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "celebration"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S37-34",
+   "lesson": 37,
+   "scene": "L37",
+   "word": "compliment",
+   "kind": "word",
+   "pos": "名",
+   "meaning": "褒め言葉・賛辞",
+   "phrases": "",
+   "example": [
+    [
+     "A false ",
+     false
+    ],
+    [
+     "compliment",
+     true
+    ],
+    [
+     " can mislead buyers.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "うその",
+     false
+    ],
+    [
+     "褒め言葉",
+     true
+    ],
+    [
+     "は買い手を誤らせることがある。",
+     false
+    ]
+   ],
+   "answers": [
+    "compliment"
+   ],
+   "clause": "A false compliment can mislead buyers",
+   "choice": "褒め言葉",
+   "wrong": [
+    "補完",
+    "笑顔",
+    "批判"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "complement"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S37-35",
+   "lesson": 37,
+   "scene": "L37",
+   "word": "innocent",
+   "kind": "word",
+   "pos": "形",
+   "meaning": "無実の；純真な",
+   "phrases": "",
+   "example": [
+    [
+     "The ",
+     false
+    ],
+    [
+     "innocent",
+     true
+    ],
+    [
+     " man was freed yesterday.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "無実の",
+     true
+    ],
+    [
+     "男性は昨日解放された。",
+     false
+    ]
+   ],
+   "answers": [
+    "innocent"
+   ],
+   "clause": "The innocent man was freed yesterday",
+   "choice": "無実の",
+   "wrong": [
+    "最近の",
+    "小さい",
+    "有罪の"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "recent"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S37-36",
+   "lesson": 37,
+   "scene": "L37",
+   "word": "justify",
+   "kind": "word",
+   "pos": "動",
+   "meaning": "正当化する・正しいと示す",
+   "phrases": "",
+   "example": [
+    [
+     "Sales do not ",
+     false
+    ],
+    [
+     "justify",
+     true
+    ],
+    [
+     " false claims.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "売上はうその主張を",
+     false
+    ],
+    [
+     "正当化しない",
+     true
+    ],
+    [
+     "。",
+     false
+    ]
+   ],
+   "answers": [
+    "justify"
+   ],
+   "clause": "Sales do not justify false claims",
+   "choice": "正当化する",
+   "wrong": [
+    "分類する",
+    "許す",
+    "否定する"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "classify"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S37-37",
+   "lesson": 37,
+   "scene": "L37",
+   "word": "confuse",
+   "kind": "word",
+   "pos": "動",
+   "meaning": "混乱させる；混同する",
+   "phrases": "",
+   "example": [
+    [
+     "Similar labels can ",
+     false
+    ],
+    [
+     "confuse",
+     true
+    ],
+    [
+     " shoppers.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "似たラベルは買い物客を",
+     false
+    ],
+    [
+     "混乱させる",
+     true
+    ],
+    [
+     "ことがある。",
+     false
+    ]
+   ],
+   "answers": [
+    "confuse"
+   ],
+   "clause": "Similar labels can confuse shoppers",
+   "choice": "混乱させる",
+   "wrong": [
+    "拒む",
+    "怒らせる",
+    "助ける"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "refuse"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S37-38",
+   "lesson": 37,
+   "scene": "L37",
+   "word": "consequence",
+   "kind": "word",
+   "pos": "名",
+   "meaning": "結果；影響",
+   "phrases": "",
+   "example": [
+    [
+     "False news has serious ",
+     false
+    ],
+    [
+     "consequences",
+     true
+    ],
+    [
+     ".",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "うそのニュースには深刻な",
+     false
+    ],
+    [
+     "結果",
+     true
+    ],
+    [
+     "がある。",
+     false
+    ]
+   ],
+   "answers": [
+    "consequences"
+   ],
+   "clause": "False news has serious consequences",
+   "choice": "結果",
+   "wrong": [
+    "順序",
+    "理由",
+    "原因"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "sequence"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S37-39",
+   "lesson": 37,
+   "scene": "L37",
+   "word": "exaggerate",
+   "kind": "word",
+   "pos": "動",
+   "meaning": "誇張する・大げさに言う",
+   "phrases": "",
+   "example": [
+    [
+     "Ads often ",
+     false
+    ],
+    [
+     "exaggerate",
+     true
+    ],
+    [
+     " small benefits.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "広告は小さい利益をしばしば",
+     false
+    ],
+    [
+     "誇張する",
+     true
+    ],
+    [
+     "。",
+     false
+    ]
+   ],
+   "answers": [
+    "exaggerate"
+   ],
+   "clause": "Ads often exaggerate small benefits",
+   "choice": "誇張する",
+   "wrong": [
+    "発生させる",
+    "増やす",
+    "減らす"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "generate"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S37-40",
+   "lesson": 37,
+   "scene": "L37",
+   "word": "advocate",
+   "kind": "word",
+   "pos": "動",
+   "meaning": "主張する；勧める",
+   "phrases": "",
+   "example": [
+    [
+     "She ",
+     false
+    ],
+    [
+     "advocates",
+     true
+    ],
+    [
+     " stricter rules for ads.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "彼女は広告への厳しい規則を",
+     false
+    ],
+    [
+     "主張する",
+     true
+    ],
+    [
+     "。",
+     false
+    ]
+   ],
+   "answers": [
+    "advocates"
+   ],
+   "clause": "She advocates stricter rules for ads",
+   "choice": "主張する",
+   "wrong": [
+    "教育する",
+    "読む",
+    "反対する"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "educate"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S37-41",
+   "lesson": 37,
+   "scene": "L37",
+   "word": "heal",
+   "kind": "word",
+   "pos": "動",
+   "meaning": "治る；癒やす",
+   "phrases": "",
+   "example": [
+    [
+     "Broken trust ",
+     false
+    ],
+    [
+     "heals",
+     true
+    ],
+    [
+     " slowly over time.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "壊れた信頼は時間をかけてゆっくり",
+     false
+    ],
+    [
+     "治る",
+     true
+    ],
+    [
+     "。",
+     false
+    ]
+   ],
+   "answers": [
+    "heals"
+   ],
+   "clause": "Broken trust heals slowly over time",
+   "choice": "治る",
+   "wrong": [
+    "感じる",
+    "救う",
+    "傷つける"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "feel"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S37-42",
+   "lesson": 37,
+   "scene": "L37",
+   "word": "enterprise",
+   "kind": "word",
+   "pos": "名",
+   "meaning": "企業；事業",
+   "phrases": "",
+   "example": [
+    [
+     "A small ",
+     false
+    ],
+    [
+     "enterprise",
+     true
+    ],
+    [
+     " sold honest goods.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "小さい",
+     false
+    ],
+    [
+     "企業",
+     true
+    ],
+    [
+     "が正直な品物を売った。",
+     false
+    ]
+   ],
+   "answers": [
+    "enterprise"
+   ],
+   "clause": "A small enterprise sold honest goods",
+   "choice": "企業",
+   "wrong": [
+    "驚き",
+    "学校",
+    "家族"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "surprise"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S37-43",
+   "lesson": 37,
+   "scene": "L37",
+   "word": "pioneer",
+   "kind": "word",
+   "pos": "名",
+   "meaning": "先駆者・開拓者",
+   "phrases": "",
+   "example": [
+    [
+     "She was a ",
+     false
+    ],
+    [
+     "pioneer",
+     true
+    ],
+    [
+     " in honest advertising.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "彼女は正直な広告の",
+     false
+    ],
+    [
+     "先駆者",
+     true
+    ],
+    [
+     "だった。",
+     false
+    ]
+   ],
+   "answers": [
+    "pioneer"
+   ],
+   "clause": "She was a pioneer in honest advertising",
+   "choice": "先駆者",
+   "wrong": [
+    "ピアノ",
+    "教師",
+    "追随者"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "piano"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S37-44",
+   "lesson": 37,
+   "scene": "L37",
+   "word": "entrepreneur",
+   "kind": "word",
+   "pos": "名",
+   "meaning": "起業家",
+   "phrases": "",
+   "example": [
+    [
+     "An ",
+     false
+    ],
+    [
+     "entrepreneur",
+     true
+    ],
+    [
+     " started a fact-checking service.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "起業家",
+     true
+    ],
+    [
+     "が事実確認サービスを始めた。",
+     false
+    ]
+   ],
+   "answers": [
+    "entrepreneur"
+   ],
+   "clause": "An entrepreneur started a fact-checking service",
+   "choice": "起業家",
+   "wrong": [
+    "技術者",
+    "投資家",
+    "労働者"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "engineer"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
    "id": "S38-01",
    "lesson": 38,
    "scene": "L38",
@@ -40632,7 +67596,7 @@ var DECK = {
    "choice": "主張する",
    "wrong": [
     "同意する",
-    "否定する",
+    "謝る",
     "説明する"
    ],
    "wrongTypes": [
@@ -41263,6 +68227,1110 @@ var DECK = {
    ]
   },
   {
+   "id": "S38-12",
+   "lesson": 38,
+   "scene": "L38",
+   "word": "assert",
+   "kind": "word",
+   "pos": "動",
+   "meaning": "主張する・断言する",
+   "phrases": "",
+   "example": [
+    [
+     "The post ",
+     false
+    ],
+    [
+     "asserted",
+     true
+    ],
+    [
+     " a false fact.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "投稿はうその事実を",
+     false
+    ],
+    [
+     "主張した",
+     true
+    ],
+    [
+     "。",
+     false
+    ]
+   ],
+   "answers": [
+    "asserted"
+   ],
+   "clause": "The post asserted a false fact",
+   "choice": "主張する",
+   "wrong": [
+    "評価する",
+    "書く",
+    "変える"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "assess"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S38-13",
+   "lesson": 38,
+   "scene": "L38",
+   "word": "criticize",
+   "kind": "word",
+   "pos": "動",
+   "meaning": "批判する",
+   "phrases": "",
+   "example": [
+    [
+     "Readers ",
+     false
+    ],
+    [
+     "criticized",
+     true
+    ],
+    [
+     " the false report.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "読者はうその報告を",
+     false
+    ],
+    [
+     "批判した",
+     true
+    ],
+    [
+     "。",
+     false
+    ]
+   ],
+   "answers": [
+    "criticized"
+   ],
+   "clause": "Readers criticized the false report",
+   "choice": "批判する",
+   "wrong": [
+    "文明化する",
+    "調べる",
+    "褒める"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "civilize"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S38-14",
+   "lesson": 38,
+   "scene": "L38",
+   "word": "critic",
+   "kind": "word",
+   "pos": "名",
+   "meaning": "批評家・批判者",
+   "phrases": "",
+   "example": [
+    [
+     "A ",
+     false
+    ],
+    [
+     "critic",
+     true
+    ],
+    [
+     " questioned the viral story.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "批評家",
+     true
+    ],
+    [
+     "は拡散した話に疑問を投げかけた。",
+     false
+    ]
+   ],
+   "answers": [
+    "critic"
+   ],
+   "clause": "A critic questioned the viral story",
+   "choice": "批評家",
+   "wrong": [
+    "危機",
+    "作家",
+    "読者"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "crisis"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S38-15",
+   "lesson": 38,
+   "scene": "L38",
+   "word": "accuse",
+   "kind": "word",
+   "pos": "動",
+   "meaning": "非難する；告発する",
+   "phrases": "",
+   "example": [
+    [
+     "They ",
+     false
+    ],
+    [
+     "accused",
+     true
+    ],
+    [
+     " the site of lying.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "彼らはそのサイトをうそで",
+     false
+    ],
+    [
+     "非難した",
+     true
+    ],
+    [
+     "。",
+     false
+    ]
+   ],
+   "answers": [
+    "accused"
+   ],
+   "clause": "They accused the site of lying",
+   "choice": "非難する",
+   "wrong": [
+    "言い訳する",
+    "呼ぶ",
+    "守る"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "excuse"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S38-16",
+   "lesson": 38,
+   "scene": "L38",
+   "word": "due",
+   "kind": "word",
+   "pos": "形",
+   "meaning": "期限の・予定の",
+   "phrases": "",
+   "example": [
+    [
+     "The correction is ",
+     false
+    ],
+    [
+     "due",
+     true
+    ],
+    [
+     " today.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "訂正は今日が",
+     false
+    ],
+    [
+     "期限",
+     true
+    ],
+    [
+     "だ。",
+     false
+    ]
+   ],
+   "answers": [
+    "due"
+   ],
+   "clause": "The correction is due today",
+   "choice": "期限の",
+   "wrong": [
+    "青い",
+    "早い",
+    "遅れた"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "blue"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S38-17",
+   "lesson": 38,
+   "scene": "L38",
+   "word": "blame",
+   "kind": "word",
+   "pos": "動",
+   "meaning": "責める",
+   "phrases": "",
+   "example": [
+    [
+     "Do not ",
+     false
+    ],
+    [
+     "blame",
+     true
+    ],
+    [
+     " readers for sharing quickly.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "速く共有したことで読者を",
+     false
+    ],
+    [
+     "責める",
+     true
+    ],
+    [
+     "な。",
+     false
+    ]
+   ],
+   "answers": [
+    "blame"
+   ],
+   "clause": "Do not blame readers for sharing quickly",
+   "choice": "責める",
+   "wrong": [
+    "燃える",
+    "笑う",
+    "許す"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "flame"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S38-18",
+   "lesson": 38,
+   "scene": "L38",
+   "word": "scatter",
+   "kind": "word",
+   "pos": "動",
+   "meaning": "散らばる；まき散らす",
+   "phrases": "",
+   "example": [
+    [
+     "False posts ",
+     false
+    ],
+    [
+     "scatter",
+     true
+    ],
+    [
+     " across social media.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "うその投稿はSNSに",
+     false
+    ],
+    [
+     "散らばる",
+     true
+    ],
+    [
+     "。",
+     false
+    ]
+   ],
+   "answers": [
+    "scatter"
+   ],
+   "clause": "False posts scatter across social media",
+   "choice": "散らばる",
+   "wrong": [
+    "砕く",
+    "消える",
+    "集まる"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "shatter"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S38-19",
+   "lesson": 38,
+   "scene": "L38",
+   "word": "prolong",
+   "kind": "word",
+   "pos": "動",
+   "meaning": "長引かせる・延ばす",
+   "phrases": "",
+   "example": [
+    [
+     "Rumors ",
+     false
+    ],
+    [
+     "prolong",
+     true
+    ],
+    [
+     " public confusion.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "うわさは公共の混乱を",
+     false
+    ],
+    [
+     "長引かせる",
+     true
+    ],
+    [
+     "。",
+     false
+    ]
+   ],
+   "answers": [
+    "prolong"
+   ],
+   "clause": "Rumors prolong public confusion",
+   "choice": "長引かせる",
+   "wrong": [
+    "所属する",
+    "増やす",
+    "短くする"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "belong"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S38-20",
+   "lesson": 38,
+   "scene": "L38",
+   "word": "pretend",
+   "kind": "word",
+   "pos": "動",
+   "meaning": "ふりをする・装う",
+   "phrases": "",
+   "example": [
+    [
+     "The account ",
+     false
+    ],
+    [
+     "pretended",
+     true
+    ],
+    [
+     " to be a doctor.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "そのアカウントは医師の",
+     false
+    ],
+    [
+     "ふりをした",
+     true
+    ],
+    [
+     "。",
+     false
+    ]
+   ],
+   "answers": [
+    "pretended"
+   ],
+   "clause": "The account pretended to be a doctor",
+   "choice": "ふりをする",
+   "wrong": [
+    "意図する",
+    "働く",
+    "認める"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "intend"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S38-21",
+   "lesson": 38,
+   "scene": "L38",
+   "word": "imitate",
+   "kind": "word",
+   "pos": "動",
+   "meaning": "まねる・模倣する",
+   "phrases": "",
+   "example": [
+    [
+     "Fake sites ",
+     false
+    ],
+    [
+     "imitate",
+     true
+    ],
+    [
+     " real news pages.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "偽サイトは本物のニュースページを",
+     false
+    ],
+    [
+     "まねる",
+     true
+    ],
+    [
+     "。",
+     false
+    ]
+   ],
+   "answers": [
+    "imitate"
+   ],
+   "clause": "Fake sites imitate real news pages",
+   "choice": "まねる",
+   "wrong": [
+    "刺激する",
+    "飾る",
+    "作る"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "stimulate"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S38-22",
+   "lesson": 38,
+   "scene": "L38",
+   "word": "conflict",
+   "kind": "word",
+   "pos": "名",
+   "meaning": "対立・争い",
+   "phrases": "",
+   "example": [
+    [
+     "The ",
+     false
+    ],
+    [
+     "conflict",
+     true
+    ],
+    [
+     " began with a false post.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "対立",
+     true
+    ],
+    [
+     "はうその投稿で始まった。",
+     false
+    ]
+   ],
+   "answers": [
+    "conflict"
+   ],
+   "clause": "The conflict began with a false post",
+   "choice": "対立",
+   "wrong": [
+    "連絡",
+    "会議",
+    "平和"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "contact"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S38-23",
+   "lesson": 38,
+   "scene": "L38",
+   "word": "contrary",
+   "kind": "word",
+   "pos": "形",
+   "meaning": "反対の・逆の",
+   "phrases": "",
+   "example": [
+    [
+     "The facts are ",
+     false
+    ],
+    [
+     "contrary",
+     true
+    ],
+    [
+     " to the rumor.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "事実はうわさとは",
+     false
+    ],
+    [
+     "反対の",
+     true
+    ],
+    [
+     "ものだ。",
+     false
+    ]
+   ],
+   "answers": [
+    "contrary"
+   ],
+   "clause": "The facts are contrary to the rumor",
+   "choice": "反対の",
+   "wrong": [
+    "一時的な",
+    "新しい",
+    "未来の"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "temporary"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S38-24",
+   "lesson": 38,
+   "scene": "L38",
+   "word": "paradox",
+   "kind": "word",
+   "pos": "名",
+   "meaning": "逆説・矛盾",
+   "phrases": "",
+   "example": [
+    [
+     "It is a ",
+     false
+    ],
+    [
+     "paradox",
+     true
+    ],
+    [
+     " that lies spread fast.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "うそが速く広がるのは",
+     false
+    ],
+    [
+     "逆説",
+     true
+    ],
+    [
+     "だ。",
+     false
+    ]
+   ],
+   "answers": [
+    "paradox"
+   ],
+   "clause": "It is a paradox that lies spread fast",
+   "choice": "逆説",
+   "wrong": [
+    "段落",
+    "疑問",
+    "結論"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "paragraph"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S38-25",
+   "lesson": 38,
+   "scene": "L38",
+   "word": "dilemma",
+   "kind": "word",
+   "pos": "名",
+   "meaning": "板挟み・ジレンマ",
+   "phrases": "",
+   "example": [
+    [
+     "Editors face a ",
+     false
+    ],
+    [
+     "dilemma",
+     true
+    ],
+    [
+     " about speed.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "編集者は速さについて",
+     false
+    ],
+    [
+     "板挟み",
+     true
+    ],
+    [
+     "に直面する。",
+     false
+    ]
+   ],
+   "answers": [
+    "dilemma"
+   ],
+   "clause": "Editors face a dilemma about speed",
+   "choice": "板挟み",
+   "wrong": [
+    "映画",
+    "批判",
+    "答え"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "cinema"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S38-26",
+   "lesson": 38,
+   "scene": "L38",
+   "word": "irony",
+   "kind": "word",
+   "pos": "名",
+   "meaning": "皮肉・反語",
+   "phrases": "",
+   "example": [
+    [
+     "The ",
+     false
+    ],
+    [
+     "irony",
+     true
+    ],
+    [
+     " is that corrections spread slowly.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "訂正がゆっくり広がるのが",
+     false
+    ],
+    [
+     "皮肉",
+     true
+    ],
+    [
+     "だ。",
+     false
+    ]
+   ],
+   "answers": [
+    "irony"
+   ],
+   "clause": "The irony is that corrections spread slowly",
+   "choice": "皮肉",
+   "wrong": [
+    "鉄",
+    "笑い",
+    "真実"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "iron"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S38-27",
+   "lesson": 38,
+   "scene": "L38",
+   "word": "identical",
+   "kind": "word",
+   "pos": "形",
+   "meaning": "同一の・まったく同じ",
+   "phrases": "",
+   "example": [
+    [
+     "The two headlines were ",
+     false
+    ],
+    [
+     "identical",
+     true
+    ],
+    [
+     ".",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "二つの見出しは",
+     false
+    ],
+    [
+     "同一の",
+     true
+    ],
+    [
+     "ものだった。",
+     false
+    ]
+   ],
+   "answers": [
+    "identical"
+   ],
+   "clause": "The two headlines were identical",
+   "choice": "同一の",
+   "wrong": [
+    "医学の",
+    "大きな",
+    "異なる"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "medical"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S38-28",
+   "lesson": 38,
+   "scene": "L38",
+   "word": "verify",
+   "kind": "word",
+   "pos": "動",
+   "meaning": "確かめる・検証する",
+   "phrases": "",
+   "example": [
+    [
+     "Always ",
+     false
+    ],
+    [
+     "verify",
+     true
+    ],
+    [
+     " news before sharing.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "共有前に必ずニュースを",
+     false
+    ],
+    [
+     "確かめなさい",
+     true
+    ],
+    [
+     "。",
+     false
+    ]
+   ],
+   "answers": [
+    "verify"
+   ],
+   "clause": "Always verify news before sharing",
+   "choice": "確かめる",
+   "wrong": [
+    "怖がらせる",
+    "読む",
+    "信じる"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "terrify"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S38-29",
+   "lesson": 38,
+   "scene": "L38",
+   "word": "signature",
+   "kind": "word",
+   "pos": "名",
+   "meaning": "署名・サイン",
+   "phrases": "",
+   "example": [
+    [
+     "The ",
+     false
+    ],
+    [
+     "signature",
+     true
+    ],
+    [
+     " was copied from another page.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "署名",
+     true
+    ],
+    [
+     "は別のページから写された。",
+     false
+    ]
+   ],
+   "answers": [
+    "signature"
+   ],
+   "clause": "The signature was copied from another page",
+   "choice": "署名",
+   "wrong": [
+    "信号",
+    "住所",
+    "写真"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "signal"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
    "id": "S39-01",
    "lesson": 39,
    "scene": "L39",
@@ -41674,7 +69742,7 @@ var DECK = {
    "choice": "レシピ",
    "wrong": [
     "領収書",
-    "材料",
+    "値段",
     "道具"
    ],
    "wrongTypes": [
@@ -41736,7 +69804,7 @@ var DECK = {
    "choice": "防ぐ",
    "wrong": [
     "提示する",
-    "許す",
+    "起こす",
     "減らす"
    ],
    "wrongTypes": [
@@ -42293,6 +70361,738 @@ var DECK = {
    ]
   },
   {
+   "id": "S39-18",
+   "lesson": 39,
+   "scene": "L39",
+   "word": "withdraw",
+   "kind": "word",
+   "pos": "動",
+   "meaning": "撤回する；引き出す",
+   "phrases": "",
+   "example": [
+    [
+     "The site ",
+     false
+    ],
+    [
+     "withdrew",
+     true
+    ],
+    [
+     " the false article.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "サイトはうその記事を",
+     false
+    ],
+    [
+     "撤回した",
+     true
+    ],
+    [
+     "。",
+     false
+    ]
+   ],
+   "answers": [
+    "withdrew"
+   ],
+   "clause": "The site withdrew the false article",
+   "choice": "撤回する",
+   "wrong": [
+    "差し控える",
+    "変える",
+    "出す"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "withhold"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S39-19",
+   "lesson": 39,
+   "scene": "L39",
+   "word": "retreat",
+   "kind": "word",
+   "pos": "動",
+   "meaning": "後退する・退く",
+   "phrases": "",
+   "example": [
+    [
+     "The army ",
+     false
+    ],
+    [
+     "retreated",
+     true
+    ],
+    [
+     " after the battle.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "軍は戦いの後",
+     false
+    ],
+    [
+     "後退した",
+     true
+    ],
+    [
+     "。",
+     false
+    ]
+   ],
+   "answers": [
+    "retreated"
+   ],
+   "clause": "The army retreated after the battle",
+   "choice": "後退する",
+   "wrong": [
+    "繰り返す",
+    "消える",
+    "進む"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "repeat"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S39-20",
+   "lesson": 39,
+   "scene": "L39",
+   "word": "ethical",
+   "kind": "word",
+   "pos": "形",
+   "meaning": "倫理的な・道徳的な",
+   "phrases": "",
+   "example": [
+    [
+     "Ethical",
+     true
+    ],
+    [
+     " journalists check sources carefully.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "倫理的な",
+     true
+    ],
+    [
+     "記者は出典を注意深く調べる。",
+     false
+    ]
+   ],
+   "answers": [
+    "Ethical"
+   ],
+   "clause": "Ethical journalists check sources carefully",
+   "choice": "倫理的な",
+   "wrong": [
+    "民族の",
+    "有名な",
+    "不公平な"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "ethnic"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S39-21",
+   "lesson": 39,
+   "scene": "L39",
+   "word": "rational",
+   "kind": "word",
+   "pos": "形",
+   "meaning": "合理的な・理性的な",
+   "phrases": "",
+   "example": [
+    [
+     "A ",
+     false
+    ],
+    [
+     "rational",
+     true
+    ],
+    [
+     " reader checks evidence first.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "合理的な",
+     true
+    ],
+    [
+     "読者はまず証拠を調べる。",
+     false
+    ]
+   ],
+   "answers": [
+    "rational"
+   ],
+   "clause": "A rational reader checks evidence first",
+   "choice": "合理的な",
+   "wrong": [
+    "国の",
+    "静かな",
+    "感情的な"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "national"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S39-22",
+   "lesson": 39,
+   "scene": "L39",
+   "word": "vice",
+   "kind": "word",
+   "pos": "名",
+   "meaning": "悪徳・悪習",
+   "phrases": "",
+   "example": [
+    [
+     "Lying is a ",
+     false
+    ],
+    [
+     "vice",
+     true
+    ],
+    [
+     " in public life.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "うそは公共生活の",
+     false
+    ],
+    [
+     "悪徳",
+     true
+    ],
+    [
+     "だ。",
+     false
+    ]
+   ],
+   "answers": [
+    "vice"
+   ],
+   "clause": "Lying is a vice in public life",
+   "choice": "悪徳",
+   "wrong": [
+    "声",
+    "犯罪",
+    "法律"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "voice"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S39-23",
+   "lesson": 39,
+   "scene": "L39",
+   "word": "virtue",
+   "kind": "word",
+   "pos": "名",
+   "meaning": "美徳・徳",
+   "phrases": "",
+   "example": [
+    [
+     "Honesty is a ",
+     false
+    ],
+    [
+     "virtue",
+     true
+    ],
+    [
+     " for journalists.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "正直さは記者にとって",
+     false
+    ],
+    [
+     "美徳",
+     true
+    ],
+    [
+     "だ。",
+     false
+    ]
+   ],
+   "answers": [
+    "virtue"
+   ],
+   "clause": "Honesty is a virtue for journalists",
+   "choice": "美徳",
+   "wrong": [
+    "像",
+    "成功",
+    "失敗"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "statue"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S39-24",
+   "lesson": 39,
+   "scene": "L39",
+   "word": "ingredient",
+   "kind": "word",
+   "pos": "名",
+   "meaning": "材料；成分",
+   "phrases": "",
+   "example": [
+    [
+     "Trust is an ",
+     false
+    ],
+    [
+     "ingredient",
+     true
+    ],
+    [
+     " of good news.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "信頼はよいニュースの",
+     false
+    ],
+    [
+     "材料",
+     true
+    ],
+    [
+     "だ。",
+     false
+    ]
+   ],
+   "answers": [
+    "ingredient"
+   ],
+   "clause": "Trust is an ingredient of good news",
+   "choice": "材料",
+   "wrong": [
+    "勾配",
+    "味",
+    "店"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "gradient"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S39-25",
+   "lesson": 39,
+   "scene": "L39",
+   "word": "cuisine",
+   "kind": "word",
+   "pos": "名",
+   "meaning": "料理・料理法",
+   "phrases": "",
+   "example": [
+    [
+     "Local ",
+     false
+    ],
+    [
+     "cuisine",
+     true
+    ],
+    [
+     " appeared in the false story.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "地元の",
+     false
+    ],
+    [
+     "料理",
+     true
+    ],
+    [
+     "がうその話に現れた。",
+     false
+    ]
+   ],
+   "answers": [
+    "cuisine"
+   ],
+   "clause": "Local cuisine appeared in the false story",
+   "choice": "料理",
+   "wrong": [
+    "いとこ",
+    "文化",
+    "市場"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "cousin"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S39-26",
+   "lesson": 39,
+   "scene": "L39",
+   "word": "admit",
+   "kind": "word",
+   "pos": "動",
+   "meaning": "認める；入れる",
+   "phrases": "",
+   "example": [
+    [
+     "The editor ",
+     false
+    ],
+    [
+     "admitted",
+     true
+    ],
+    [
+     " the mistake.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "編集者は間違いを",
+     false
+    ],
+    [
+     "認めた",
+     true
+    ],
+    [
+     "。",
+     false
+    ]
+   ],
+   "answers": [
+    "admitted"
+   ],
+   "clause": "The editor admitted the mistake",
+   "choice": "認める",
+   "wrong": [
+    "提出する",
+    "書く",
+    "逃げる"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "submit"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S39-27",
+   "lesson": 39,
+   "scene": "L39",
+   "word": "acknowledge",
+   "kind": "word",
+   "pos": "動",
+   "meaning": "承認する・認める",
+   "phrases": "",
+   "example": [
+    [
+     "They ",
+     false
+    ],
+    [
+     "acknowledged",
+     true
+    ],
+    [
+     " her work publicly.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "彼らは彼女の仕事を公に",
+     false
+    ],
+    [
+     "承認した",
+     true
+    ],
+    [
+     "。",
+     false
+    ]
+   ],
+   "answers": [
+    "acknowledged"
+   ],
+   "clause": "They acknowledged her work publicly",
+   "choice": "承認する",
+   "wrong": [
+    "知る",
+    "答える",
+    "隠す"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "know"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S39-28",
+   "lesson": 39,
+   "scene": "L39",
+   "word": "confess",
+   "kind": "word",
+   "pos": "動",
+   "meaning": "告白する",
+   "phrases": "",
+   "example": [
+    [
+     "He ",
+     false
+    ],
+    [
+     "confessed",
+     true
+    ],
+    [
+     " that the post was false.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "彼は投稿がうそだと",
+     false
+    ],
+    [
+     "告白した",
+     true
+    ],
+    [
+     "。",
+     false
+    ]
+   ],
+   "answers": [
+    "confessed"
+   ],
+   "clause": "He confessed that the post was false",
+   "choice": "告白する",
+   "wrong": [
+    "混乱させる",
+    "話す",
+    "否定する"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "confuse"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S39-29",
+   "lesson": 39,
+   "scene": "L39",
+   "word": "stair",
+   "kind": "word",
+   "pos": "名",
+   "meaning": "階段",
+   "phrases": "",
+   "example": [
+    [
+     "She climbed the ",
+     false
+    ],
+    [
+     "stairs",
+     true
+    ],
+    [
+     " to the office.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "彼女は事務所へ",
+     false
+    ],
+    [
+     "階段",
+     true
+    ],
+    [
+     "を登った。",
+     false
+    ]
+   ],
+   "answers": [
+    "stairs"
+   ],
+   "clause": "She climbed the stairs to the office",
+   "choice": "階段",
+   "wrong": [
+    "星",
+    "扉",
+    "床"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "star"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
    "id": "S40-01",
    "lesson": 40,
    "scene": "L40",
@@ -42634,7 +71434,7 @@ var DECK = {
    "choice": "雨量",
    "wrong": [
     "滝",
-    "湿度",
+    "風速",
     "降雪量"
    ],
    "wrongTypes": [
@@ -43211,6 +72011,710 @@ var DECK = {
    ]
   },
   {
+   "id": "S40-16",
+   "lesson": 40,
+   "scene": "L40",
+   "word": "rural",
+   "kind": "word",
+   "pos": "形",
+   "meaning": "田舎の・農村の",
+   "phrases": "",
+   "example": [
+    [
+     "Rural",
+     true
+    ],
+    [
+     " areas need more tree data.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "田舎の",
+     true
+    ],
+    [
+     "地域はもっと木のデータを必要とする。",
+     false
+    ]
+   ],
+   "answers": [
+    "Rural"
+   ],
+   "clause": "Rural areas need more tree data",
+   "choice": "田舎の",
+   "wrong": [
+    "自然な",
+    "静かな",
+    "海辺の"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "natural"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S40-17",
+   "lesson": 40,
+   "scene": "L40",
+   "word": "crazy",
+   "kind": "word",
+   "pos": "形",
+   "meaning": "夢中な；ばかげた",
+   "phrases": "",
+   "example": [
+    [
+     "Volunteers are ",
+     false
+    ],
+    [
+     "crazy",
+     true
+    ],
+    [
+     " about city trees.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "ボランティアは都市の木に",
+     false
+    ],
+    [
+     "夢中",
+     true
+    ],
+    [
+     "だ。",
+     false
+    ]
+   ],
+   "answers": [
+    "crazy"
+   ],
+   "clause": "Volunteers are crazy about city trees",
+   "choice": "夢中な",
+   "wrong": [
+    "怠けた",
+    "忙しい",
+    "落ち着いた"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "lazy"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S40-18",
+   "lesson": 40,
+   "scene": "L40",
+   "word": "coal",
+   "kind": "word",
+   "pos": "名",
+   "meaning": "石炭",
+   "phrases": "",
+   "example": [
+    [
+     "Coal",
+     true
+    ],
+    [
+     " power adds carbon to air.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "石炭",
+     true
+    ],
+    [
+     "発電は空気に炭素を加える。",
+     false
+    ]
+   ],
+   "answers": [
+    "Coal"
+   ],
+   "clause": "Coal power adds carbon to air",
+   "choice": "石炭",
+   "wrong": [
+    "穴",
+    "灰",
+    "石油"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "hole"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S40-19",
+   "lesson": 40,
+   "scene": "L40",
+   "word": "hurricane",
+   "kind": "word",
+   "pos": "名",
+   "meaning": "ハリケーン・台風",
+   "phrases": "",
+   "example": [
+    [
+     "A ",
+     false
+    ],
+    [
+     "hurricane",
+     true
+    ],
+    [
+     " damaged young city trees.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "ハリケーン",
+     true
+    ],
+    [
+     "が若い都市の木を傷つけた。",
+     false
+    ]
+   ],
+   "answers": [
+    "hurricane"
+   ],
+   "clause": "A hurricane damaged young city trees",
+   "choice": "ハリケーン",
+   "wrong": [
+    "さとうきび",
+    "暴風雨",
+    "竜巻"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "cane"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S40-20",
+   "lesson": 40,
+   "scene": "L40",
+   "word": "tropical",
+   "kind": "word",
+   "pos": "形",
+   "meaning": "熱帯の",
+   "phrases": "",
+   "example": [
+    [
+     "Tropical",
+     true
+    ],
+    [
+     " trees need warm rain.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "熱帯の",
+     true
+    ],
+    [
+     "木は暖かい雨を必要とする。",
+     false
+    ]
+   ],
+   "answers": [
+    "Tropical"
+   ],
+   "clause": "Tropical trees need warm rain",
+   "choice": "熱帯の",
+   "wrong": [
+    "典型的な",
+    "緑の",
+    "寒い"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "typical"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S40-21",
+   "lesson": 40,
+   "scene": "L40",
+   "word": "humidity",
+   "kind": "word",
+   "pos": "名",
+   "meaning": "湿度",
+   "phrases": "",
+   "example": [
+    [
+     "High ",
+     false
+    ],
+    [
+     "humidity",
+     true
+    ],
+    [
+     " helps some trees grow.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "高い",
+     false
+    ],
+    [
+     "湿度",
+     true
+    ],
+    [
+     "は一部の木の生育を助ける。",
+     false
+    ]
+   ],
+   "answers": [
+    "humidity"
+   ],
+   "clause": "High humidity helps some trees grow",
+   "choice": "湿度",
+   "wrong": [
+    "人間性",
+    "熱",
+    "雪"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "humanity"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S40-22",
+   "lesson": 40,
+   "scene": "L40",
+   "word": "sweat",
+   "kind": "word",
+   "pos": "名",
+   "meaning": "汗",
+   "phrases": "",
+   "example": [
+    [
+     "Sweat",
+     true
+    ],
+    [
+     " cooled workers planting trees.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "汗",
+     true
+    ],
+    [
+     "は木を植える労働者を冷やした。",
+     false
+    ]
+   ],
+   "answers": [
+    "Sweat"
+   ],
+   "clause": "Sweat cooled workers planting trees",
+   "choice": "汗",
+   "wrong": [
+    "席",
+    "涙",
+    "血"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "seat"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S40-23",
+   "lesson": 40,
+   "scene": "L40",
+   "word": "promise",
+   "kind": "word",
+   "pos": "名",
+   "meaning": "約束；見込み",
+   "phrases": "",
+   "example": [
+    [
+     "She kept her ",
+     false
+    ],
+    [
+     "promise",
+     true
+    ],
+    [
+     " to plant trees.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "彼女は木を植える",
+     false
+    ],
+    [
+     "約束",
+     true
+    ],
+    [
+     "を守った。",
+     false
+    ]
+   ],
+   "answers": [
+    "promise"
+   ],
+   "clause": "She kept her promise to plant trees",
+   "choice": "約束",
+   "wrong": [
+    "前提",
+    "権利",
+    "結果"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "premise"
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S40-24",
+   "lesson": 40,
+   "scene": "L40",
+   "word": "appointment",
+   "kind": "word",
+   "pos": "名",
+   "meaning": "予約；任命",
+   "phrases": "",
+   "example": [
+    [
+     "I have a dentist ",
+     false
+    ],
+    [
+     "appointment",
+     true
+    ],
+    [
+     " tomorrow.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "私は明日歯医者の",
+     false
+    ],
+    [
+     "予約",
+     true
+    ],
+    [
+     "がある。",
+     false
+    ]
+   ],
+   "answers": [
+    "appointment"
+   ],
+   "clause": "I have a dentist appointment tomorrow",
+   "choice": "予約",
+   "wrong": [
+    "失望",
+    "旅行",
+    "責任"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "disappointment"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S40-25",
+   "lesson": 40,
+   "scene": "L40",
+   "word": "launch",
+   "kind": "word",
+   "pos": "動",
+   "meaning": "開始する；打ち上げる",
+   "phrases": "",
+   "example": [
+    [
+     "The city ",
+     false
+    ],
+    [
+     "launched",
+     true
+    ],
+    [
+     " a tree mapping project.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "市は木の地図計画を",
+     false
+    ],
+    [
+     "開始した",
+     true
+    ],
+    [
+     "。",
+     false
+    ]
+   ],
+   "answers": [
+    "launched"
+   ],
+   "clause": "The city launched a tree mapping project",
+   "choice": "開始する",
+   "wrong": [
+    "昼食を取る",
+    "作る",
+    "終える"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "lunch"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S40-26",
+   "lesson": 40,
+   "scene": "L40",
+   "word": "initial",
+   "kind": "word",
+   "pos": "形",
+   "meaning": "最初の・初期の",
+   "phrases": "",
+   "example": [
+    [
+     "The ",
+     false
+    ],
+    [
+     "initial",
+     true
+    ],
+    [
+     " map showed 100 trees.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "最初の",
+     true
+    ],
+    [
+     "地図は100本の木を示した。",
+     false
+    ]
+   ],
+   "answers": [
+    "initial"
+   ],
+   "clause": "The initial map showed 100 trees",
+   "choice": "最初の",
+   "wrong": [
+    "公式の",
+    "新しい",
+    "未来の"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "official"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S40-27",
+   "lesson": 40,
+   "scene": "L40",
+   "word": "burden",
+   "kind": "word",
+   "pos": "名",
+   "meaning": "負担・重荷",
+   "phrases": "",
+   "example": [
+    [
+     "Watering trees is not a heavy ",
+     false
+    ],
+    [
+     "burden",
+     true
+    ],
+    [
+     ".",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "木への水やりは重い",
+     false
+    ],
+    [
+     "負担",
+     true
+    ],
+    [
+     "ではない。",
+     false
+    ]
+   ],
+   "answers": [
+    "burden"
+   ],
+   "clause": "Watering trees is not a heavy burden",
+   "choice": "負担",
+   "wrong": [
+    "庭",
+    "義務",
+    "助け"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "garden"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
    "id": "S41-01",
    "lesson": 41,
    "scene": "L41",
@@ -43373,14 +72877,14 @@ var DECK = {
    "clause": "The city will implement the new tree plan next year",
    "choice": "実施する",
    "wrong": [
-    "改善する",
+    "輸入する",
     "提案する",
     "中止する"
    ],
    "wrongTypes": [
     {
      "type": "形",
-     "note": "improve"
+     "note": "import"
     },
     {
      "type": "文脈",
@@ -44051,14 +73555,14 @@ var DECK = {
    "clause": "Every tree has its own code on the website",
    "choice": "コード",
    "wrong": [
-    "方式",
+    "寒さ",
     "写真",
     "名前"
    ],
    "wrongTypes": [
     {
      "type": "形",
-     "note": "mode"
+     "note": "cold"
     },
     {
      "type": "文脈",
@@ -44431,6 +73935,610 @@ var DECK = {
     {
      "type": "形",
      "note": "reform"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S41-21",
+   "lesson": 41,
+   "scene": "L41",
+   "word": "manner",
+   "kind": "word",
+   "pos": "名",
+   "meaning": "方法；態度",
+   "phrases": "",
+   "example": [
+    [
+     "The city changed its ",
+     false
+    ],
+    [
+     "manner",
+     true
+    ],
+    [
+     " of planting trees.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "市は木を植える",
+     false
+    ],
+    [
+     "方法",
+     true
+    ],
+    [
+     "を変えた。",
+     false
+    ]
+   ],
+   "answers": [
+    "manner"
+   ],
+   "clause": "The city changed its manner of planting trees",
+   "choice": "方法",
+   "wrong": [
+    "横断幕",
+    "習慣",
+    "結果"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "banner"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S41-22",
+   "lesson": 41,
+   "scene": "L41",
+   "word": "mode",
+   "kind": "word",
+   "pos": "名",
+   "meaning": "方式・様式",
+   "phrases": "",
+   "example": [
+    [
+     "The digital ",
+     false
+    ],
+    [
+     "mode",
+     true
+    ],
+    [
+     " shows every tree on a map.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "デジタルの",
+     false
+    ],
+    [
+     "方式",
+     true
+    ],
+    [
+     "は地図上にすべての木を示す。",
+     false
+    ]
+   ],
+   "answers": [
+    "mode"
+   ],
+   "clause": "The digital mode shows every tree on a map",
+   "choice": "方式",
+   "wrong": [
+    "模型",
+    "言語",
+    "速度"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "model"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S41-23",
+   "lesson": 41,
+   "scene": "L41",
+   "word": "machinery",
+   "kind": "word",
+   "pos": "名",
+   "meaning": "機械類",
+   "phrases": "",
+   "example": [
+    [
+     "Heavy ",
+     false
+    ],
+    [
+     "machinery",
+     true
+    ],
+    [
+     " can damage tree roots.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "重い",
+     false
+    ],
+    [
+     "機械類",
+     true
+    ],
+    [
+     "は木の根を傷つけることがある。",
+     false
+    ]
+   ],
+   "answers": [
+    "machinery"
+   ],
+   "clause": "Heavy machinery can damage tree roots",
+   "choice": "機械類",
+   "wrong": [
+    "工場",
+    "車",
+    "建物"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "factory"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S41-24",
+   "lesson": 41,
+   "scene": "L41",
+   "word": "foster",
+   "kind": "word",
+   "pos": "動",
+   "meaning": "育てる；促進する",
+   "phrases": "",
+   "example": [
+    [
+     "Green spaces ",
+     false
+    ],
+    [
+     "foster",
+     true
+    ],
+    [
+     " young trees.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "緑の空間は若い木を",
+     false
+    ],
+    [
+     "育てる",
+     true
+    ],
+    [
+     "。",
+     false
+    ]
+   ],
+   "answers": [
+    "foster"
+   ],
+   "clause": "Green spaces foster young trees",
+   "choice": "育てる",
+   "wrong": [
+    "提供する",
+    "減らす",
+    "捨てる"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "offer"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S41-25",
+   "lesson": 41,
+   "scene": "L41",
+   "word": "ecosystem",
+   "kind": "word",
+   "pos": "名",
+   "meaning": "生態系",
+   "phrases": "",
+   "example": [
+    [
+     "Trees support the city ",
+     false
+    ],
+    [
+     "ecosystem",
+     true
+    ],
+    [
+     ".",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "木は都市の",
+     false
+    ],
+    [
+     "生態系",
+     true
+    ],
+    [
+     "を支える。",
+     false
+    ]
+   ],
+   "answers": [
+    "ecosystem"
+   ],
+   "clause": "Trees support the city ecosystem",
+   "choice": "生態系",
+   "wrong": [
+    "制度",
+    "森",
+    "海"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "system"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S41-26",
+   "lesson": 41,
+   "scene": "L41",
+   "word": "biology",
+   "kind": "word",
+   "pos": "名",
+   "meaning": "生物学",
+   "phrases": "",
+   "example": [
+    [
+     "Biology",
+     true
+    ],
+    [
+     " explains how trees grow.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "生物学",
+     true
+    ],
+    [
+     "は木の育ち方を説明する。",
+     false
+    ]
+   ],
+   "answers": [
+    "Biology"
+   ],
+   "clause": "Biology explains how trees grow",
+   "choice": "生物学",
+   "wrong": [
+    "地質学",
+    "化学",
+    "物理"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "geology"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S41-27",
+   "lesson": 41,
+   "scene": "L41",
+   "word": "assign",
+   "kind": "word",
+   "pos": "動",
+   "meaning": "割り当てる；任命する",
+   "phrases": "",
+   "example": [
+    [
+     "The city ",
+     false
+    ],
+    [
+     "assigned",
+     true
+    ],
+    [
+     " each tree an ID.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "市は各木に番号を",
+     false
+    ],
+    [
+     "割り当てた",
+     true
+    ],
+    [
+     "。",
+     false
+    ]
+   ],
+   "answers": [
+    "assigned"
+   ],
+   "clause": "The city assigned each tree an ID",
+   "choice": "割り当てる",
+   "wrong": [
+    "署名する",
+    "取り消す",
+    "外す"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "sign"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S41-28",
+   "lesson": 41,
+   "scene": "L41",
+   "word": "aware",
+   "kind": "word",
+   "pos": "形",
+   "meaning": "気づいている",
+   "phrases": "",
+   "example": [
+    [
+     "Citizens are ",
+     false
+    ],
+    [
+     "aware",
+     true
+    ],
+    [
+     " of tree health.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "市民は木の健康に",
+     false
+    ],
+    [
+     "気づいている",
+     true
+    ],
+    [
+     "。",
+     false
+    ]
+   ],
+   "answers": [
+    "aware"
+   ],
+   "clause": "Citizens are aware of tree health",
+   "choice": "気づいている",
+   "wrong": [
+    "目覚めた",
+    "忙しい",
+    "無知な"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "awake"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S41-29",
+   "lesson": 41,
+   "scene": "L41",
+   "word": "conscious",
+   "kind": "word",
+   "pos": "形",
+   "meaning": "意識している・自覚した",
+   "phrases": "",
+   "example": [
+    [
+     "People became ",
+     false
+    ],
+    [
+     "conscious",
+     true
+    ],
+    [
+     " of green loss.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "人々は緑の喪失を",
+     false
+    ],
+    [
+     "自覚した",
+     true
+    ],
+    [
+     "。",
+     false
+    ]
+   ],
+   "answers": [
+    "conscious"
+   ],
+   "clause": "People became conscious of green loss",
+   "choice": "意識している",
+   "wrong": [
+    "注意深い",
+    "静かな",
+    "眠い"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "cautious"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S41-30",
+   "lesson": 41,
+   "scene": "L41",
+   "word": "conscience",
+   "kind": "word",
+   "pos": "名",
+   "meaning": "良心",
+   "phrases": "",
+   "example": [
+    [
+     "Conscience",
+     true
+    ],
+    [
+     " guides care for public trees.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "良心",
+     true
+    ],
+    [
+     "は公共の木への配慮を導く。",
+     false
+    ]
+   ],
+   "answers": [
+    "Conscience"
+   ],
+   "clause": "Conscience guides care for public trees",
+   "choice": "良心",
+   "wrong": [
+    "科学",
+    "感情",
+    "記憶"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "science"
     },
     {
      "type": "文脈",
@@ -44981,14 +75089,14 @@ var DECK = {
    "clause": "The city responds to emails about trees quickly",
    "choice": "答える",
    "wrong": [
-    "一致する",
+    "尊敬する",
     "送る",
     "無視する"
    ],
    "wrongTypes": [
     {
      "type": "形",
-     "note": "correspond"
+     "note": "respect"
     },
     {
      "type": "文脈",
@@ -45113,6 +75221,664 @@ var DECK = {
     {
      "type": "形",
      "note": "clever"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S42-12",
+   "lesson": 42,
+   "scene": "L42",
+   "word": "engage",
+   "kind": "word",
+   "pos": "動",
+   "meaning": "従事する；引き込む",
+   "phrases": "",
+   "example": [
+    [
+     "Residents ",
+     false
+    ],
+    [
+     "engage",
+     true
+    ],
+    [
+     " in tree care weekly.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "住民は毎週木の世話に",
+     false
+    ],
+    [
+     "従事する",
+     true
+    ],
+    [
+     "。",
+     false
+    ]
+   ],
+   "answers": [
+    "engage"
+   ],
+   "clause": "Residents engage in tree care weekly",
+   "choice": "従事する",
+   "wrong": [
+    "拡大する",
+    "始める",
+    "終える"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "enlarge"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S42-13",
+   "lesson": 42,
+   "scene": "L42",
+   "word": "divorce",
+   "kind": "word",
+   "pos": "名",
+   "meaning": "離婚",
+   "phrases": "",
+   "example": [
+    [
+     "Divorce",
+     true
+    ],
+    [
+     " changed her weekend routine.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "離婚",
+     true
+    ],
+    [
+     "は彼女の週末の習慣を変えた。",
+     false
+    ]
+   ],
+   "answers": [
+    "Divorce"
+   ],
+   "clause": "Divorce changed her weekend routine",
+   "choice": "離婚",
+   "wrong": [
+    "装置",
+    "結婚",
+    "家族"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "device"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S42-14",
+   "lesson": 42,
+   "scene": "L42",
+   "word": "hire",
+   "kind": "word",
+   "pos": "動",
+   "meaning": "雇う",
+   "phrases": "",
+   "example": [
+    [
+     "The city ",
+     false
+    ],
+    [
+     "hired",
+     true
+    ],
+    [
+     " tree experts.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "市は木の専門家を",
+     false
+    ],
+    [
+     "雇った",
+     true
+    ],
+    [
+     "。",
+     false
+    ]
+   ],
+   "answers": [
+    "hired"
+   ],
+   "clause": "The city hired tree experts",
+   "choice": "雇う",
+   "wrong": [
+    "解雇する",
+    "払う",
+    "辞める"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "fire"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S42-15",
+   "lesson": 42,
+   "scene": "L42",
+   "word": "yield",
+   "kind": "word",
+   "pos": "動",
+   "meaning": "生み出す；譲る",
+   "phrases": "",
+   "example": [
+    [
+     "Trees ",
+     false
+    ],
+    [
+     "yield",
+     true
+    ],
+    [
+     " shade and clean air.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "木は日陰ときれいな空気を",
+     false
+    ],
+    [
+     "生み出す",
+     true
+    ],
+    [
+     "。",
+     false
+    ]
+   ],
+   "answers": [
+    "yield"
+   ],
+   "clause": "Trees yield shade and clean air",
+   "choice": "生み出す",
+   "wrong": [
+    "建てる",
+    "育てる",
+    "受ける"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "build"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S42-16",
+   "lesson": 42,
+   "scene": "L42",
+   "word": "reply",
+   "kind": "word",
+   "pos": "動",
+   "meaning": "返事する・答える",
+   "phrases": "",
+   "example": [
+    [
+     "Volunteers ",
+     false
+    ],
+    [
+     "reply",
+     true
+    ],
+    [
+     " to tree questions online.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "ボランティアはオンラインで木の質問に",
+     false
+    ],
+    [
+     "返事する",
+     true
+    ],
+    [
+     "。",
+     false
+    ]
+   ],
+   "answers": [
+    "reply"
+   ],
+   "clause": "Volunteers reply to tree questions online",
+   "choice": "返事する",
+   "wrong": [
+    "申し込む",
+    "読む",
+    "黙る"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "apply"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S42-17",
+   "lesson": 42,
+   "scene": "L42",
+   "word": "correspond",
+   "kind": "word",
+   "pos": "動",
+   "meaning": "一致する；文通する",
+   "phrases": "",
+   "example": [
+    [
+     "The map ",
+     false
+    ],
+    [
+     "corresponds",
+     true
+    ],
+    [
+     " to real tree locations.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "地図は実際の木の場所と",
+     false
+    ],
+    [
+     "一致する",
+     true
+    ],
+    [
+     "。",
+     false
+    ]
+   ],
+   "answers": [
+    "corresponds"
+   ],
+   "clause": "The map corresponds to real tree locations",
+   "choice": "一致する",
+   "wrong": [
+    "直す",
+    "話す",
+    "違う"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "correct"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S42-18",
+   "lesson": 42,
+   "scene": "L42",
+   "word": "wipe",
+   "kind": "word",
+   "pos": "動",
+   "meaning": "拭く",
+   "phrases": "",
+   "example": [
+    [
+     "Wipe",
+     true
+    ],
+    [
+     " dust from young leaves gently.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "若い葉のほこりを優しく",
+     false
+    ],
+    [
+     "拭きなさい",
+     true
+    ],
+    [
+     "。",
+     false
+    ]
+   ],
+   "answers": [
+    "Wipe"
+   ],
+   "clause": "Wipe dust from young leaves gently",
+   "choice": "拭く",
+   "wrong": [
+    "書く",
+    "洗う",
+    "汚す"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "write"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S42-19",
+   "lesson": 42,
+   "scene": "L42",
+   "word": "polish",
+   "kind": "word",
+   "pos": "動",
+   "meaning": "磨く",
+   "phrases": "",
+   "example": [
+    [
+     "Workers ",
+     false
+    ],
+    [
+     "polish",
+     true
+    ],
+    [
+     " the park signs.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "労働者は公園の標識を",
+     false
+    ],
+    [
+     "磨く",
+     true
+    ],
+    [
+     "。",
+     false
+    ]
+   ],
+   "answers": [
+    "polish"
+   ],
+   "clause": "Workers polish the park signs",
+   "choice": "磨く",
+   "wrong": [
+    "出版する",
+    "飾る",
+    "壊す"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "publish"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S42-20",
+   "lesson": 42,
+   "scene": "L42",
+   "word": "sweep",
+   "kind": "word",
+   "pos": "動",
+   "meaning": "掃く",
+   "phrases": "",
+   "example": [
+    [
+     "Volunteers ",
+     false
+    ],
+    [
+     "sweep",
+     true
+    ],
+    [
+     " fallen leaves.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "ボランティアは落ち葉を",
+     false
+    ],
+    [
+     "掃く",
+     true
+    ],
+    [
+     "。",
+     false
+    ]
+   ],
+   "answers": [
+    "sweep"
+   ],
+   "clause": "Volunteers sweep fallen leaves",
+   "choice": "掃く",
+   "wrong": [
+    "眠る",
+    "運ぶ",
+    "散らす"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "sleep"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S42-21",
+   "lesson": 42,
+   "scene": "L42",
+   "word": "tidy",
+   "kind": "word",
+   "pos": "形",
+   "meaning": "整った・きちんとした",
+   "phrases": "",
+   "example": [
+    [
+     "A ",
+     false
+    ],
+    [
+     "tidy",
+     true
+    ],
+    [
+     " park welcomes families.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "整った",
+     true
+    ],
+    [
+     "公園は家族を迎える。",
+     false
+    ]
+   ],
+   "answers": [
+    "tidy"
+   ],
+   "clause": "A tidy park welcomes families",
+   "choice": "整った",
+   "wrong": [
+    "小さい",
+    "明るい",
+    "汚い"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "tiny"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S42-22",
+   "lesson": 42,
+   "scene": "L42",
+   "word": "neat",
+   "kind": "word",
+   "pos": "形",
+   "meaning": "きちんとした・整った",
+   "phrases": "",
+   "example": [
+    [
+     "Neat",
+     true
+    ],
+    [
+     " paths guide visitors through trees.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "きちんとした",
+     true
+    ],
+    [
+     "道は訪問者を木の間へ導く。",
+     false
+    ]
+   ],
+   "answers": [
+    "Neat"
+   ],
+   "clause": "Neat paths guide visitors through trees",
+   "choice": "きちんとした",
+   "wrong": [
+    "近い",
+    "暖かい",
+    "乱れた"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "near"
     },
     {
      "type": "文脈",
@@ -46152,7 +76918,7 @@ var DECK = {
    "choice": "伝統",
    "wrong": [
     "翻訳",
-    "楽しみ",
+    "流行",
     "仕事"
    ],
    "wrongTypes": [
@@ -46221,6 +76987,726 @@ var DECK = {
     {
      "type": "形",
      "note": "anywhere"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S43-19",
+   "lesson": 43,
+   "scene": "L43",
+   "word": "conventional",
+   "kind": "word",
+   "pos": "形",
+   "meaning": "従来の・慣習的な",
+   "phrases": "",
+   "example": [
+    [
+     "Conventional",
+     true
+    ],
+    [
+     " homes may lack cozy corners.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "従来の",
+     true
+    ],
+    [
+     "家は居心地よい隅を欠くことがある。",
+     false
+    ]
+   ],
+   "answers": [
+    "Conventional"
+   ],
+   "clause": "Conventional homes may lack cozy corners",
+   "choice": "従来の",
+   "wrong": [
+    "便利な",
+    "狭い",
+    "新しい"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "convenient"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S43-20",
+   "lesson": 43,
+   "scene": "L43",
+   "word": "notion",
+   "kind": "word",
+   "pos": "名",
+   "meaning": "考え・概念",
+   "phrases": "",
+   "example": [
+    [
+     "The ",
+     false
+    ],
+    [
+     "notion",
+     true
+    ],
+    [
+     " of hygge is comfort and warmth.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "ヒュッゲの",
+     false
+    ],
+    [
+     "考え",
+     true
+    ],
+    [
+     "は快適さと暖かさだ。",
+     false
+    ]
+   ],
+   "answers": [
+    "notion"
+   ],
+   "clause": "The notion of hygge is comfort and warmth",
+   "choice": "考え",
+   "wrong": [
+    "国家",
+    "夢",
+    "事実"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "nation"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S43-21",
+   "lesson": 43,
+   "scene": "L43",
+   "word": "delight",
+   "kind": "word",
+   "pos": "名",
+   "meaning": "喜び・楽しみ",
+   "phrases": "",
+   "example": [
+    [
+     "Warm light brings ",
+     false
+    ],
+    [
+     "delight",
+     true
+    ],
+    [
+     " in winter.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "暖かい光は冬に",
+     false
+    ],
+    [
+     "喜び",
+     true
+    ],
+    [
+     "をもたらす。",
+     false
+    ]
+   ],
+   "answers": [
+    "delight"
+   ],
+   "clause": "Warm light brings delight in winter",
+   "choice": "喜び",
+   "wrong": [
+    "光",
+    "音",
+    "悲しみ"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "light"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S43-22",
+   "lesson": 43,
+   "scene": "L43",
+   "word": "scream",
+   "kind": "word",
+   "pos": "動",
+   "meaning": "叫ぶ",
+   "phrases": "",
+   "example": [
+    [
+     "Children ",
+     false
+    ],
+    [
+     "screamed",
+     true
+    ],
+    [
+     " with joy in snow.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "子どもは雪の中で喜びで",
+     false
+    ],
+    [
+     "叫んだ",
+     true
+    ],
+    [
+     "。",
+     false
+    ]
+   ],
+   "answers": [
+    "screamed"
+   ],
+   "clause": "Children screamed with joy in snow",
+   "choice": "叫ぶ",
+   "wrong": [
+    "夢見る",
+    "笑う",
+    "黙る"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "dream"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S43-23",
+   "lesson": 43,
+   "scene": "L43",
+   "word": "regardless",
+   "kind": "word",
+   "pos": "副",
+   "meaning": "〜にかかわらず",
+   "phrases": "",
+   "example": [
+    [
+     "They gather ",
+     false
+    ],
+    [
+     "regardless",
+     true
+    ],
+    [
+     " of cold weather.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "彼らは寒い天気に",
+     false
+    ],
+    [
+     "かかわらず",
+     true
+    ],
+    [
+     "集まる。",
+     false
+    ]
+   ],
+   "answers": [
+    "regardless"
+   ],
+   "clause": "They gather regardless of cold weather",
+   "choice": "〜にかかわらず",
+   "wrong": [
+    "不注意に",
+    "すぐに",
+    "慎重に"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "carelessly"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S43-24",
+   "lesson": 43,
+   "scene": "L43",
+   "word": "indispensable",
+   "kind": "word",
+   "pos": "形",
+   "meaning": "不可欠な・欠かせない",
+   "phrases": "",
+   "example": [
+    [
+     "Candles are ",
+     false
+    ],
+    [
+     "indispensable",
+     true
+    ],
+    [
+     " for hygge.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "ろうそくはヒュッゲに",
+     false
+    ],
+    [
+     "不可欠",
+     true
+    ],
+    [
+     "だ。",
+     false
+    ]
+   ],
+   "answers": [
+    "indispensable"
+   ],
+   "clause": "Candles are indispensable for hygge",
+   "choice": "不可欠な",
+   "wrong": [
+    "独立した",
+    "大きい",
+    "不要な"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "independent"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S43-25",
+   "lesson": 43,
+   "scene": "L43",
+   "word": "switch",
+   "kind": "word",
+   "pos": "動",
+   "meaning": "切り替える；交換する",
+   "phrases": "",
+   "example": [
+    [
+     "They ",
+     false
+    ],
+    [
+     "switch",
+     true
+    ],
+    [
+     " to candles at night.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "彼らは夜、ろうそくに",
+     false
+    ],
+    [
+     "切り替える",
+     true
+    ],
+    [
+     "。",
+     false
+    ]
+   ],
+   "answers": [
+    "switch"
+   ],
+   "clause": "They switch to candles at night",
+   "choice": "切り替える",
+   "wrong": [
+    "見る",
+    "開く",
+    "閉じる"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "watch"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S43-26",
+   "lesson": 43,
+   "scene": "L43",
+   "word": "loose",
+   "kind": "word",
+   "pos": "形",
+   "meaning": "ゆるい；自由な",
+   "phrases": "",
+   "example": [
+    [
+     "Loose",
+     true
+    ],
+    [
+     " clothes help people relax.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "ゆるい",
+     true
+    ],
+    [
+     "服は人々のリラックスを助ける。",
+     false
+    ]
+   ],
+   "answers": [
+    "Loose"
+   ],
+   "clause": "Loose clothes help people relax",
+   "choice": "ゆるい",
+   "wrong": [
+    "近い",
+    "固い",
+    "重い"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "close"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S43-27",
+   "lesson": 43,
+   "scene": "L43",
+   "word": "originally",
+   "kind": "word",
+   "pos": "副",
+   "meaning": "もともと・最初は",
+   "phrases": "",
+   "example": [
+    [
+     "Hygge ",
+     false
+    ],
+    [
+     "originally",
+     true
+    ],
+    [
+     " meant well-being.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "ヒュッゲは",
+     false
+    ],
+    [
+     "もともと",
+     true
+    ],
+    [
+     "幸福を意味した。",
+     false
+    ]
+   ],
+   "answers": [
+    "originally"
+   ],
+   "clause": "Hygge originally meant well-being",
+   "choice": "もともと",
+   "wrong": [
+    "ついに",
+    "最近",
+    "やがて"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "finally"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S43-28",
+   "lesson": 43,
+   "scene": "L43",
+   "word": "ally",
+   "kind": "word",
+   "pos": "名",
+   "meaning": "同盟者・味方",
+   "phrases": "",
+   "example": [
+    [
+     "A good friend is an ",
+     false
+    ],
+    [
+     "ally",
+     true
+    ],
+    [
+     " in winter.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "よい友だちは冬の",
+     false
+    ],
+    [
+     "味方",
+     true
+    ],
+    [
+     "だ。",
+     false
+    ]
+   ],
+   "answers": [
+    "ally"
+   ],
+   "clause": "A good friend is an ally in winter",
+   "choice": "同盟者",
+   "wrong": [
+    "路地",
+    "敵",
+    "市民"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "alley"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S43-29",
+   "lesson": 43,
+   "scene": "L43",
+   "word": "federal",
+   "kind": "word",
+   "pos": "形",
+   "meaning": "連邦の",
+   "phrases": "",
+   "example": [
+    [
+     "Federal",
+     true
+    ],
+    [
+     " rules protect family holidays.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "連邦の",
+     true
+    ],
+    [
+     "規則は家族の休日を守る。",
+     false
+    ]
+   ],
+   "answers": [
+    "Federal"
+   ],
+   "clause": "Federal rules protect family holidays",
+   "choice": "連邦の",
+   "wrong": [
+    "一般の",
+    "地方の",
+    "外国の"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "general"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S43-30",
+   "lesson": 43,
+   "scene": "L43",
+   "word": "heritage",
+   "kind": "word",
+   "pos": "名",
+   "meaning": "遺産；伝統",
+   "phrases": "",
+   "example": [
+    [
+     "Hygge is part of Danish ",
+     false
+    ],
+    [
+     "heritage",
+     true
+    ],
+    [
+     ".",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "ヒュッゲはデンマークの",
+     false
+    ],
+    [
+     "遺産",
+     true
+    ],
+    [
+     "の一部だ。",
+     false
+    ]
+   ],
+   "answers": [
+    "heritage"
+   ],
+   "clause": "Hygge is part of Danish heritage",
+   "choice": "遺産",
+   "wrong": [
+    "小屋",
+    "自然",
+    "未来"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "cottage"
     },
     {
      "type": "文脈",
@@ -46721,6 +78207,424 @@ var DECK = {
    ]
   },
   {
+   "id": "S44-09",
+   "lesson": 44,
+   "scene": "L44",
+   "word": "pray",
+   "kind": "word",
+   "pos": "動",
+   "meaning": "祈る",
+   "phrases": "",
+   "example": [
+    [
+     "Families ",
+     false
+    ],
+    [
+     "pray",
+     true
+    ],
+    [
+     " before a cozy meal.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "家族は居心地よい食事の前に",
+     false
+    ],
+    [
+     "祈る",
+     true
+    ],
+    [
+     "。",
+     false
+    ]
+   ],
+   "answers": [
+    "pray"
+   ],
+   "clause": "Families pray before a cozy meal",
+   "choice": "祈る",
+   "wrong": [
+    "遊ぶ",
+    "歌う",
+    "働く"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "play"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S44-10",
+   "lesson": 44,
+   "scene": "L44",
+   "word": "beg",
+   "kind": "word",
+   "pos": "動",
+   "meaning": "頼む；物乞いする",
+   "phrases": "",
+   "example": [
+    [
+     "Children ",
+     false
+    ],
+    [
+     "beg",
+     true
+    ],
+    [
+     " for hot chocolate.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "子どもはホットチョコレートを",
+     false
+    ],
+    [
+     "頼む",
+     true
+    ],
+    [
+     "。",
+     false
+    ]
+   ],
+   "answers": [
+    "beg"
+   ],
+   "clause": "Children beg for hot chocolate",
+   "choice": "頼む",
+   "wrong": [
+    "掘る",
+    "与える",
+    "断る"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "dig"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S44-11",
+   "lesson": 44,
+   "scene": "L44",
+   "word": "integrate",
+   "kind": "word",
+   "pos": "動",
+   "meaning": "統合する・組み込む",
+   "phrases": "",
+   "example": [
+    [
+     "Designers ",
+     false
+    ],
+    [
+     "integrate",
+     true
+    ],
+    [
+     " wood and light in rooms.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "設計者は部屋で木と光を",
+     false
+    ],
+    [
+     "統合する",
+     true
+    ],
+    [
+     "。",
+     false
+    ]
+   ],
+   "answers": [
+    "integrate"
+   ],
+   "clause": "Designers integrate wood and light in rooms",
+   "choice": "統合する",
+   "wrong": [
+    "示す",
+    "分ける",
+    "壊す"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "indicate"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S44-12",
+   "lesson": 44,
+   "scene": "L44",
+   "word": "tremendous",
+   "kind": "word",
+   "pos": "形",
+   "meaning": "すごい；巨大な",
+   "phrases": "",
+   "example": [
+    [
+     "A ",
+     false
+    ],
+    [
+     "tremendous",
+     true
+    ],
+    [
+     " fire warmed the cabin.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "すごい",
+     true
+    ],
+    [
+     "火が小屋を暖めた。",
+     false
+    ]
+   ],
+   "answers": [
+    "tremendous"
+   ],
+   "clause": "A tremendous fire warmed the cabin",
+   "choice": "すごい",
+   "wrong": [
+    "危険な",
+    "新しい",
+    "小さい"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "dangerous"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S44-13",
+   "lesson": 44,
+   "scene": "L44",
+   "word": "miracle",
+   "kind": "word",
+   "pos": "名",
+   "meaning": "奇跡",
+   "phrases": "",
+   "example": [
+    [
+     "Snow felt like a ",
+     false
+    ],
+    [
+     "miracle",
+     true
+    ],
+    [
+     " that night.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "雪はその夜",
+     false
+    ],
+    [
+     "奇跡",
+     true
+    ],
+    [
+     "のように感じた。",
+     false
+    ]
+   ],
+   "answers": [
+    "miracle"
+   ],
+   "clause": "Snow felt like a miracle that night",
+   "choice": "奇跡",
+   "wrong": [
+    "鏡",
+    "夢",
+    "現実"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "mirror"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S44-14",
+   "lesson": 44,
+   "scene": "L44",
+   "word": "brilliant",
+   "kind": "word",
+   "pos": "形",
+   "meaning": "輝かしい；すばらしい",
+   "phrases": "",
+   "example": [
+    [
+     "Brilliant",
+     true
+    ],
+    [
+     " light filled the room.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "輝かしい",
+     true
+    ],
+    [
+     "光が部屋を満たした。",
+     false
+    ]
+   ],
+   "answers": [
+    "Brilliant"
+   ],
+   "clause": "Brilliant light filled the room",
+   "choice": "輝かしい",
+   "wrong": [
+    "支配的な",
+    "冷たい",
+    "平凡な"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "dominant"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S44-15",
+   "lesson": 44,
+   "scene": "L44",
+   "word": "flame",
+   "kind": "word",
+   "pos": "名",
+   "meaning": "炎",
+   "phrases": "",
+   "example": [
+    [
+     "The ",
+     false
+    ],
+    [
+     "flame",
+     true
+    ],
+    [
+     " danced in the fireplace.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "炎",
+     true
+    ],
+    [
+     "は暖炉で踊った。",
+     false
+    ]
+   ],
+   "answers": [
+    "flame"
+   ],
+   "clause": "The flame danced in the fireplace",
+   "choice": "炎",
+   "wrong": [
+    "枠",
+    "煙",
+    "水"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "frame"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
    "id": "S45-01",
    "lesson": 45,
    "scene": "L45",
@@ -47073,6 +78977,498 @@ var DECK = {
     {
      "type": "形",
      "note": "nearly"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S45-07",
+   "lesson": 45,
+   "scene": "L45",
+   "word": "vital",
+   "kind": "word",
+   "pos": "形",
+   "meaning": "重要な・不可欠な",
+   "phrases": "",
+   "example": [
+    [
+     "Rest is ",
+     false
+    ],
+    [
+     "vital",
+     true
+    ],
+    [
+     " for a cozy life.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "休息は居心地よい生活に",
+     false
+    ],
+    [
+     "重要",
+     true
+    ],
+    [
+     "だ。",
+     false
+    ]
+   ],
+   "answers": [
+    "vital"
+   ],
+   "clause": "Rest is vital for a cozy life",
+   "choice": "重要な",
+   "wrong": [
+    "最後の",
+    "小さい",
+    "普通の"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "final"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S45-08",
+   "lesson": 45,
+   "scene": "L45",
+   "word": "triumph",
+   "kind": "word",
+   "pos": "名",
+   "meaning": "勝利・成功",
+   "phrases": "",
+   "example": [
+    [
+     "Warmth is a small ",
+     false
+    ],
+    [
+     "triumph",
+     true
+    ],
+    [
+     " over winter.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "暖かさは冬に対する小さい",
+     false
+    ],
+    [
+     "勝利",
+     true
+    ],
+    [
+     "だ。",
+     false
+    ]
+   ],
+   "answers": [
+    "triumph"
+   ],
+   "clause": "Warmth is a small triumph over winter",
+   "choice": "勝利",
+   "wrong": [
+    "旅行",
+    "敗北",
+    "試合"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "trip"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S45-09",
+   "lesson": 45,
+   "scene": "L45",
+   "word": "conquer",
+   "kind": "word",
+   "pos": "動",
+   "meaning": "征服する・打ち勝つ",
+   "phrases": "",
+   "example": [
+    [
+     "Light can ",
+     false
+    ],
+    [
+     "conquer",
+     true
+    ],
+    [
+     " winter darkness.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "光は冬の暗さに",
+     false
+    ],
+    [
+     "打ち勝つ",
+     true
+    ],
+    [
+     "ことがある。",
+     false
+    ]
+   ],
+   "answers": [
+    "conquer"
+   ],
+   "clause": "Light can conquer winter darkness",
+   "choice": "征服する",
+   "wrong": [
+    "考える",
+    "逃げる",
+    "負ける"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "consider"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S45-10",
+   "lesson": 45,
+   "scene": "L45",
+   "word": "symbolic",
+   "kind": "word",
+   "pos": "形",
+   "meaning": "象徴的な",
+   "phrases": "",
+   "example": [
+    [
+     "A candle is ",
+     false
+    ],
+    [
+     "symbolic",
+     true
+    ],
+    [
+     " of hygge.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "ろうそくはヒュッゲを",
+     false
+    ],
+    [
+     "象徴する",
+     true
+    ],
+    [
+     "。",
+     false
+    ]
+   ],
+   "answers": [
+    "symbolic"
+   ],
+   "clause": "A candle is symbolic of hygge",
+   "choice": "象徴的な",
+   "wrong": [
+    "科学的な",
+    "古い",
+    "現実の"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "scientific"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S45-11",
+   "lesson": 45,
+   "scene": "L45",
+   "word": "embody",
+   "kind": "word",
+   "pos": "動",
+   "meaning": "体現する・具体化する",
+   "phrases": "",
+   "example": [
+    [
+     "The room ",
+     false
+    ],
+    [
+     "embodies",
+     true
+    ],
+    [
+     " comfort and calm.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "部屋は快適さと穏やかさを",
+     false
+    ],
+    [
+     "体現する",
+     true
+    ],
+    [
+     "。",
+     false
+    ]
+   ],
+   "answers": [
+    "embodies"
+   ],
+   "clause": "The room embodies comfort and calm",
+   "choice": "体現する",
+   "wrong": [
+    "雇う",
+    "変える",
+    "直す"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "employ"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S45-12",
+   "lesson": 45,
+   "scene": "L45",
+   "word": "compose",
+   "kind": "word",
+   "pos": "動",
+   "meaning": "構成する；作曲する",
+   "phrases": "",
+   "example": [
+    [
+     "Wood and wool ",
+     false
+    ],
+    [
+     "compose",
+     true
+    ],
+    [
+     " the cozy corner.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "木と羊毛が居心地よい隅を",
+     false
+    ],
+    [
+     "構成する",
+     true
+    ],
+    [
+     "。",
+     false
+    ]
+   ],
+   "answers": [
+    "compose"
+   ],
+   "clause": "Wood and wool compose the cozy corner",
+   "choice": "構成する",
+   "wrong": [
+    "競争する",
+    "読む",
+    "壊す"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "compete"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S45-13",
+   "lesson": 45,
+   "scene": "L45",
+   "word": "constitution",
+   "kind": "word",
+   "pos": "名",
+   "meaning": "憲法；構成",
+   "phrases": "",
+   "example": [
+    [
+     "The ",
+     false
+    ],
+    [
+     "constitution",
+     true
+    ],
+    [
+     " protects family life.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "憲法",
+     true
+    ],
+    [
+     "は家族生活を守る。",
+     false
+    ]
+   ],
+   "answers": [
+    "constitution"
+   ],
+   "clause": "The constitution protects family life",
+   "choice": "憲法",
+   "wrong": [
+    "制度",
+    "家庭",
+    "歴史"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "institution"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S45-14",
+   "lesson": 45,
+   "scene": "L45",
+   "word": "renew",
+   "kind": "word",
+   "pos": "動",
+   "meaning": "更新する・新しくする",
+   "phrases": "",
+   "example": [
+    [
+     "Winter rest can ",
+     false
+    ],
+    [
+     "renew",
+     true
+    ],
+    [
+     " energy.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "冬の休息はエネルギーを",
+     false
+    ],
+    [
+     "新しくする",
+     true
+    ],
+    [
+     "ことがある。",
+     false
+    ]
+   ],
+   "answers": [
+    "renew"
+   ],
+   "clause": "Winter rest can renew energy",
+   "choice": "更新する",
+   "wrong": [
+    "見直す",
+    "捨てる",
+    "終える"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "review"
     },
     {
      "type": "文脈",
@@ -47563,7 +79959,7 @@ var DECK = {
    "wrong": [
     "効果的な",
     "個人的な",
-    "主観的な"
+    "感情的な"
    ],
    "wrongTypes": [
     {
@@ -47748,7 +80144,7 @@ var DECK = {
    "choice": "外科医",
    "wrong": [
     "軍曹",
-    "患者",
+    "看護師",
     "手術"
    ],
    "wrongTypes": [
@@ -48247,6 +80643,1396 @@ var DECK = {
     {
      "type": "形",
      "note": "limb"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S46-20",
+   "lesson": 46,
+   "scene": "L46",
+   "word": "consistent",
+   "kind": "word",
+   "pos": "形",
+   "meaning": "一貫した・矛盾しない",
+   "phrases": "",
+   "example": [
+    [
+     "Consistent",
+     true
+    ],
+    [
+     " scoring builds trust.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "一貫した",
+     true
+    ],
+    [
+     "採点は信頼を築く。",
+     false
+    ]
+   ],
+   "answers": [
+    "Consistent"
+   ],
+   "clause": "Consistent scoring builds trust",
+   "choice": "一貫した",
+   "wrong": [
+    "絶え間ない",
+    "速い",
+    "不安定な"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "constant"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S46-21",
+   "lesson": 46,
+   "scene": "L46",
+   "word": "irregular",
+   "kind": "word",
+   "pos": "形",
+   "meaning": "不規則な・不定期な",
+   "phrases": "",
+   "example": [
+    [
+     "Irregular",
+     true
+    ],
+    [
+     " tests confuse students.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "不規則な",
+     true
+    ],
+    [
+     "テストは学生を混乱させる。",
+     false
+    ]
+   ],
+   "answers": [
+    "Irregular"
+   ],
+   "clause": "Irregular tests confuse students",
+   "choice": "不規則な",
+   "wrong": [
+    "規則正しい",
+    "普通の",
+    "正しい"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "regular"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S46-22",
+   "lesson": 46,
+   "scene": "L46",
+   "word": "pave",
+   "kind": "word",
+   "pos": "動",
+   "meaning": "舗装する",
+   "phrases": "",
+   "example": [
+    [
+     "Workers ",
+     false
+    ],
+    [
+     "paved",
+     true
+    ],
+    [
+     " the school path.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "労働者は学校の道を",
+     false
+    ],
+    [
+     "舗装した",
+     true
+    ],
+    [
+     "。",
+     false
+    ]
+   ],
+   "answers": [
+    "paved"
+   ],
+   "clause": "Workers paved the school path",
+   "choice": "舗装する",
+   "wrong": [
+    "救う",
+    "掘る",
+    "壊す"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "save"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S46-23",
+   "lesson": 46,
+   "scene": "L46",
+   "word": "pedestrian",
+   "kind": "word",
+   "pos": "名",
+   "meaning": "歩行者",
+   "phrases": "",
+   "example": [
+    [
+     "A ",
+     false
+    ],
+    [
+     "pedestrian",
+     true
+    ],
+    [
+     " crossed near the school.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "歩行者",
+     true
+    ],
+    [
+     "が学校近くを渡った。",
+     false
+    ]
+   ],
+   "answers": [
+    "pedestrian"
+   ],
+   "clause": "A pedestrian crossed near the school",
+   "choice": "歩行者",
+   "wrong": [
+    "菜食家",
+    "運転者",
+    "乗客"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "vegetarian"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S46-24",
+   "lesson": 46,
+   "scene": "L46",
+   "word": "stumble",
+   "kind": "word",
+   "pos": "動",
+   "meaning": "つまずく",
+   "phrases": "",
+   "example": [
+    [
+     "He ",
+     false
+    ],
+    [
+     "stumbled",
+     true
+    ],
+    [
+     " on the school path.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "彼は学校の道で",
+     false
+    ],
+    [
+     "つまずいた",
+     true
+    ],
+    [
+     "。",
+     false
+    ]
+   ],
+   "answers": [
+    "stumbled"
+   ],
+   "clause": "He stumbled on the school path",
+   "choice": "つまずく",
+   "wrong": [
+    "苦闘する",
+    "走る",
+    "立つ"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "struggle"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S46-25",
+   "lesson": 46,
+   "scene": "L46",
+   "word": "drag",
+   "kind": "word",
+   "pos": "動",
+   "meaning": "引きずる",
+   "phrases": "",
+   "example": [
+    [
+     "Low scores can ",
+     false
+    ],
+    [
+     "drag",
+     true
+    ],
+    [
+     " motivation down.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "低い点数は意欲を",
+     false
+    ],
+    [
+     "引きずり下ろす",
+     true
+    ],
+    [
+     "ことがある。",
+     false
+    ]
+   ],
+   "answers": [
+    "drag"
+   ],
+   "clause": "Low scores can drag motivation down",
+   "choice": "引きずる",
+   "wrong": [
+    "描く",
+    "押す",
+    "放す"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "draw"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S46-26",
+   "lesson": 46,
+   "scene": "L46",
+   "word": "crawl",
+   "kind": "word",
+   "pos": "動",
+   "meaning": "はう；ゆっくり進む",
+   "phrases": "",
+   "example": [
+    [
+     "The baby ",
+     false
+    ],
+    [
+     "crawled",
+     true
+    ],
+    [
+     " across the floor.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "赤ちゃんは床を",
+     false
+    ],
+    [
+     "はって",
+     true
+    ],
+    [
+     "進んだ。",
+     false
+    ]
+   ],
+   "answers": [
+    "crawled"
+   ],
+   "clause": "The baby crawled across the floor",
+   "choice": "はう",
+   "wrong": [
+    "登る",
+    "泳ぐ",
+    "飛ぶ"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "climb"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S46-27",
+   "lesson": 46,
+   "scene": "L46",
+   "word": "promote",
+   "kind": "word",
+   "pos": "動",
+   "meaning": "促進する；昇進させる",
+   "phrases": "",
+   "example": [
+    [
+     "Good feedback ",
+     false
+    ],
+    [
+     "promotes",
+     true
+    ],
+    [
+     " learning.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "よいフィードバックは学習を",
+     false
+    ],
+    [
+     "促進する",
+     true
+    ],
+    [
+     "。",
+     false
+    ]
+   ],
+   "answers": [
+    "promotes"
+   ],
+   "clause": "Good feedback promotes learning",
+   "choice": "促進する",
+   "wrong": [
+    "提案する",
+    "減らす",
+    "止める"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "propose"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S46-28",
+   "lesson": 46,
+   "scene": "L46",
+   "word": "wallet",
+   "kind": "word",
+   "pos": "名",
+   "meaning": "財布",
+   "phrases": "",
+   "example": [
+    [
+     "His ",
+     false
+    ],
+    [
+     "wallet",
+     true
+    ],
+    [
+     " held a report card.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "彼の",
+     false
+    ],
+    [
+     "財布",
+     true
+    ],
+    [
+     "には成績表が入っていた。",
+     false
+    ]
+   ],
+   "answers": [
+    "wallet"
+   ],
+   "clause": "His wallet held a report card",
+   "choice": "財布",
+   "wrong": [
+    "弾丸",
+    "かばん",
+    "鍵"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "bullet"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S46-29",
+   "lesson": 46,
+   "scene": "L46",
+   "word": "subjective",
+   "kind": "word",
+   "pos": "形",
+   "meaning": "主観的な",
+   "phrases": "",
+   "example": [
+    [
+     "Subjective",
+     true
+    ],
+    [
+     " grading can be unfair.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "主観的な",
+     true
+    ],
+    [
+     "採点は不公平なことがある。",
+     false
+    ]
+   ],
+   "answers": [
+    "Subjective"
+   ],
+   "clause": "Subjective grading can be unfair",
+   "choice": "主観的な",
+   "wrong": [
+    "かなりの",
+    "正直な",
+    "明るい"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "substantial"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S46-30",
+   "lesson": 46,
+   "scene": "L46",
+   "word": "motive",
+   "kind": "word",
+   "pos": "名",
+   "meaning": "動機",
+   "phrases": "",
+   "example": [
+    [
+     "Her ",
+     false
+    ],
+    [
+     "motive",
+     true
+    ],
+    [
+     " was to help students.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "彼女の",
+     false
+    ],
+    [
+     "動機",
+     true
+    ],
+    [
+     "は学生を助けることだった。",
+     false
+    ]
+   ],
+   "answers": [
+    "motive"
+   ],
+   "clause": "Her motive was to help students",
+   "choice": "動機",
+   "wrong": [
+    "モーター",
+    "行動",
+    "計画"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "motor"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S46-31",
+   "lesson": 46,
+   "scene": "L46",
+   "word": "incentive",
+   "kind": "word",
+   "pos": "名",
+   "meaning": "誘因・刺激",
+   "phrases": "",
+   "example": [
+    [
+     "Grades can be an ",
+     false
+    ],
+    [
+     "incentive",
+     true
+    ],
+    [
+     " to study.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "成績は勉強への",
+     false
+    ],
+    [
+     "誘因",
+     true
+    ],
+    [
+     "になることがある。",
+     false
+    ]
+   ],
+   "answers": [
+    "incentive"
+   ],
+   "clause": "Grades can be an incentive to study",
+   "choice": "誘因",
+   "wrong": [
+    "装置",
+    "罰",
+    "規則"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "device"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S46-32",
+   "lesson": 46,
+   "scene": "L46",
+   "word": "inspire",
+   "kind": "word",
+   "pos": "動",
+   "meaning": "鼓舞する・刺激する",
+   "phrases": "",
+   "example": [
+    [
+     "Fair evaluation ",
+     false
+    ],
+    [
+     "inspires",
+     true
+    ],
+    [
+     " effort.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "公平な評価は努力を",
+     false
+    ],
+    [
+     "鼓舞する",
+     true
+    ],
+    [
+     "。",
+     false
+    ]
+   ],
+   "answers": [
+    "inspires"
+   ],
+   "clause": "Fair evaluation inspires effort",
+   "choice": "鼓舞する",
+   "wrong": [
+    "尋ねる",
+    "教える",
+    "弱める"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "inquire"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S46-33",
+   "lesson": 46,
+   "scene": "L46",
+   "word": "option",
+   "kind": "word",
+   "pos": "名",
+   "meaning": "選択肢",
+   "phrases": "",
+   "example": [
+    [
+     "Students need another ",
+     false
+    ],
+    [
+     "option",
+     true
+    ],
+    [
+     ".",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "学生は別の",
+     false
+    ],
+    [
+     "選択肢",
+     true
+    ],
+    [
+     "を必要とする。",
+     false
+    ]
+   ],
+   "answers": [
+    "option"
+   ],
+   "clause": "Students need another option",
+   "choice": "選択肢",
+   "wrong": [
+    "意見",
+    "答え",
+    "問題"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "opinion"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S46-34",
+   "lesson": 46,
+   "scene": "L46",
+   "word": "vote",
+   "kind": "word",
+   "pos": "動",
+   "meaning": "投票する",
+   "phrases": "",
+   "example": [
+    [
+     "Teachers ",
+     false
+    ],
+    [
+     "vote",
+     true
+    ],
+    [
+     " on the new system.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "教師は新しい制度に",
+     false
+    ],
+    [
+     "投票する",
+     true
+    ],
+    [
+     "。",
+     false
+    ]
+   ],
+   "answers": [
+    "vote"
+   ],
+   "clause": "Teachers vote on the new system",
+   "choice": "投票する",
+   "wrong": [
+    "メモする",
+    "数える",
+    "変える"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "note"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S46-35",
+   "lesson": 46,
+   "scene": "L46",
+   "word": "poll",
+   "kind": "word",
+   "pos": "名",
+   "meaning": "世論調査；投票",
+   "phrases": "",
+   "example": [
+    [
+     "A ",
+     false
+    ],
+    [
+     "poll",
+     true
+    ],
+    [
+     " asked about grading.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "世論調査",
+     true
+    ],
+    [
+     "は採点について尋ねた。",
+     false
+    ]
+   ],
+   "answers": [
+    "poll"
+   ],
+   "clause": "A poll asked about grading",
+   "choice": "世論調査",
+   "wrong": [
+    "プール",
+    "新聞",
+    "順位"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "pool"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S46-36",
+   "lesson": 46,
+   "scene": "L46",
+   "word": "elect",
+   "kind": "word",
+   "pos": "動",
+   "meaning": "選ぶ・選挙する",
+   "phrases": "",
+   "example": [
+    [
+     "Students ",
+     false
+    ],
+    [
+     "elect",
+     true
+    ],
+    [
+     " class leaders.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "学生は学級のリーダーを",
+     false
+    ],
+    [
+     "選ぶ",
+     true
+    ],
+    [
+     "。",
+     false
+    ]
+   ],
+   "answers": [
+    "elect"
+   ],
+   "clause": "Students elect class leaders",
+   "choice": "選ぶ",
+   "wrong": [
+    "集める",
+    "調べる",
+    "外す"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "collect"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S46-37",
+   "lesson": 46,
+   "scene": "L46",
+   "word": "latter",
+   "kind": "word",
+   "pos": "形",
+   "meaning": "後者の・後半の",
+   "phrases": "",
+   "example": [
+    [
+     "The ",
+     false
+    ],
+    [
+     "latter",
+     true
+    ],
+    [
+     " test was fairer.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "後者の",
+     true
+    ],
+    [
+     "テストはより公平だった。",
+     false
+    ]
+   ],
+   "answers": [
+    "latter"
+   ],
+   "clause": "The latter test was fairer",
+   "choice": "後者の",
+   "wrong": [
+    "よりよい",
+    "中間の",
+    "最初の"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "better"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S46-38",
+   "lesson": 46,
+   "scene": "L46",
+   "word": "tolerate",
+   "kind": "word",
+   "pos": "動",
+   "meaning": "我慢する・許容する",
+   "phrases": "",
+   "example": [
+    [
+     "Schools should not ",
+     false
+    ],
+    [
+     "tolerate",
+     true
+    ],
+    [
+     " unfair grading.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "学校は不公平な採点を",
+     false
+    ],
+    [
+     "許容する",
+     true
+    ],
+    [
+     "べきではない。",
+     false
+    ]
+   ],
+   "answers": [
+    "tolerate"
+   ],
+   "clause": "Schools should not tolerate unfair grading",
+   "choice": "我慢する",
+   "wrong": [
+    "翻訳する",
+    "支える",
+    "怒る"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "translate"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S46-39",
+   "lesson": 46,
+   "scene": "L46",
+   "word": "endure",
+   "kind": "word",
+   "pos": "動",
+   "meaning": "耐える；持続する",
+   "phrases": "",
+   "example": [
+    [
+     "Students ",
+     false
+    ],
+    [
+     "endure",
+     true
+    ],
+    [
+     " pressure during exams.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "学生は試験中圧力に",
+     false
+    ],
+    [
+     "耐える",
+     true
+    ],
+    [
+     "。",
+     false
+    ]
+   ],
+   "answers": [
+    "endure"
+   ],
+   "clause": "Students endure pressure during exams",
+   "choice": "耐える",
+   "wrong": [
+    "確実にする",
+    "待つ",
+    "終わる"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "ensure"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S46-40",
+   "lesson": 46,
+   "scene": "L46",
+   "word": "temper",
+   "kind": "word",
+   "pos": "名",
+   "meaning": "気性；怒り",
+   "phrases": "",
+   "example": [
+    [
+     "A calm ",
+     false
+    ],
+    [
+     "temper",
+     true
+    ],
+    [
+     " helps fair grading.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "穏やかな",
+     false
+    ],
+    [
+     "気性",
+     true
+    ],
+    [
+     "は公平な採点を助ける。",
+     false
+    ]
+   ],
+   "answers": [
+    "temper"
+   ],
+   "clause": "A calm temper helps fair grading",
+   "choice": "気性",
+   "wrong": [
+    "温度",
+    "表情",
+    "冷静"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "temperature"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S46-41",
+   "lesson": 46,
+   "scene": "L46",
+   "word": "deny",
+   "kind": "word",
+   "pos": "動",
+   "meaning": "否定する；拒む",
+   "phrases": "",
+   "example": [
+    [
+     "Do not ",
+     false
+    ],
+    [
+     "deny",
+     true
+    ],
+    [
+     " student effort.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "学生の努力を",
+     false
+    ],
+    [
+     "否定する",
+     true
+    ],
+    [
+     "な。",
+     false
+    ]
+   ],
+   "answers": [
+    "deny"
+   ],
+   "clause": "Do not deny student effort",
+   "choice": "否定する",
+   "wrong": [
+    "遅らせる",
+    "認める",
+    "笑う"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "delay"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S46-42",
+   "lesson": 46,
+   "scene": "L46",
+   "word": "reject",
+   "kind": "word",
+   "pos": "動",
+   "meaning": "拒む・拒否する",
+   "phrases": "",
+   "example": [
+    [
+     "Teachers ",
+     false
+    ],
+    [
+     "rejected",
+     true
+    ],
+    [
+     " the unfair rule.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "教師は不公平な規則を",
+     false
+    ],
+    [
+     "拒んだ",
+     true
+    ],
+    [
+     "。",
+     false
+    ]
+   ],
+   "answers": [
+    "rejected"
+   ],
+   "clause": "Teachers rejected the unfair rule",
+   "choice": "拒む",
+   "wrong": [
+    "映す",
+    "受ける",
+    "呼ぶ"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "reflect"
     },
     {
      "type": "文脈",
@@ -48937,6 +82723,1040 @@ var DECK = {
    ]
   },
   {
+   "id": "S47-12",
+   "lesson": 47,
+   "scene": "L47",
+   "word": "shorten",
+   "kind": "word",
+   "pos": "動",
+   "meaning": "短くする",
+   "phrases": "",
+   "example": [
+    [
+     "Too much coffee may ",
+     false
+    ],
+    [
+     "shorten",
+     true
+    ],
+    [
+     " sleep.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "多すぎるコーヒーは睡眠を",
+     false
+    ],
+    [
+     "短くする",
+     true
+    ],
+    [
+     "ことがある。",
+     false
+    ]
+   ],
+   "answers": [
+    "shorten"
+   ],
+   "clause": "Too much coffee may shorten sleep",
+   "choice": "短くする",
+   "wrong": [
+    "研ぐ",
+    "延ばす",
+    "数える"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "sharpen"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S47-13",
+   "lesson": 47,
+   "scene": "L47",
+   "word": "hazard",
+   "kind": "word",
+   "pos": "名",
+   "meaning": "危険・危害",
+   "phrases": "",
+   "example": [
+    [
+     "Smoking is a health ",
+     false
+    ],
+    [
+     "hazard",
+     true
+    ],
+    [
+     ".",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "喫煙は健康の",
+     false
+    ],
+    [
+     "危険",
+     true
+    ],
+    [
+     "だ。",
+     false
+    ]
+   ],
+   "answers": [
+    "hazard"
+   ],
+   "clause": "Smoking is a health hazard",
+   "choice": "危険",
+   "wrong": [
+    "トカゲ",
+    "安全",
+    "利益"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "lizard"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S47-14",
+   "lesson": 47,
+   "scene": "L47",
+   "word": "scary",
+   "kind": "word",
+   "pos": "形",
+   "meaning": "怖い・恐ろしい",
+   "phrases": "",
+   "example": [
+    [
+     "Heart disease sounds ",
+     false
+    ],
+    [
+     "scary",
+     true
+    ],
+    [
+     ".",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "心臓病は",
+     false
+    ],
+    [
+     "怖く",
+     true
+    ],
+    [
+     "聞こえる。",
+     false
+    ]
+   ],
+   "answers": [
+    "scary"
+   ],
+   "clause": "Heart disease sounds scary",
+   "choice": "怖い",
+   "wrong": [
+    "残念な",
+    "明るい",
+    "楽しい"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "sorry"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S47-15",
+   "lesson": 47,
+   "scene": "L47",
+   "word": "entity",
+   "kind": "word",
+   "pos": "名",
+   "meaning": "実体・存在",
+   "phrases": "",
+   "example": [
+    [
+     "The heart is a complex ",
+     false
+    ],
+    [
+     "entity",
+     true
+    ],
+    [
+     ".",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "心臓は複雑な",
+     false
+    ],
+    [
+     "実体",
+     true
+    ],
+    [
+     "だ。",
+     false
+    ]
+   ],
+   "answers": [
+    "entity"
+   ],
+   "clause": "The heart is a complex entity",
+   "choice": "実体",
+   "wrong": [
+    "身元",
+    "機械",
+    "言葉"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "identity"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S47-16",
+   "lesson": 47,
+   "scene": "L47",
+   "word": "submit",
+   "kind": "word",
+   "pos": "動",
+   "meaning": "提出する；従う",
+   "phrases": "",
+   "example": [
+    [
+     "Patients ",
+     false
+    ],
+    [
+     "submit",
+     true
+    ],
+    [
+     " health reports.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "患者は健康報告を",
+     false
+    ],
+    [
+     "提出する",
+     true
+    ],
+    [
+     "。",
+     false
+    ]
+   ],
+   "answers": [
+    "submit"
+   ],
+   "clause": "Patients submit health reports",
+   "choice": "提出する",
+   "wrong": [
+    "認める",
+    "書く",
+    "受ける"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "admit"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S47-17",
+   "lesson": 47,
+   "scene": "L47",
+   "word": "conform",
+   "kind": "word",
+   "pos": "動",
+   "meaning": "従う；一致する",
+   "phrases": "",
+   "example": [
+    [
+     "Patients ",
+     false
+    ],
+    [
+     "conform",
+     true
+    ],
+    [
+     " to the treatment plan.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "患者は治療計画に",
+     false
+    ],
+    [
+     "従う",
+     true
+    ],
+    [
+     "。",
+     false
+    ]
+   ],
+   "answers": [
+    "conform"
+   ],
+   "clause": "Patients conform to the treatment plan",
+   "choice": "従う",
+   "wrong": [
+    "確認する",
+    "変える",
+    "拒む"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "confirm"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S47-18",
+   "lesson": 47,
+   "scene": "L47",
+   "word": "millennium",
+   "kind": "word",
+   "pos": "名",
+   "meaning": "千年",
+   "phrases": "",
+   "example": [
+    [
+     "Coffee spread over a ",
+     false
+    ],
+    [
+     "millennium",
+     true
+    ],
+    [
+     ".",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "コーヒーは",
+     false
+    ],
+    [
+     "千年",
+     true
+    ],
+    [
+     "かけて広がった。",
+     false
+    ]
+   ],
+   "answers": [
+    "millennium"
+   ],
+   "clause": "Coffee spread over a millennium",
+   "choice": "千年",
+   "wrong": [
+    "博物館",
+    "世紀",
+    "年"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "museum"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S47-19",
+   "lesson": 47,
+   "scene": "L47",
+   "word": "conference",
+   "kind": "word",
+   "pos": "名",
+   "meaning": "会議・協議会",
+   "phrases": "",
+   "example": [
+    [
+     "Doctors discussed coffee at a ",
+     false
+    ],
+    [
+     "conference",
+     true
+    ],
+    [
+     ".",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "医師は",
+     false
+    ],
+    [
+     "会議",
+     true
+    ],
+    [
+     "でコーヒーを議論した。",
+     false
+    ]
+   ],
+   "answers": [
+    "conference"
+   ],
+   "clause": "Doctors discussed coffee at a conference",
+   "choice": "会議",
+   "wrong": [
+    "違い",
+    "授業",
+    "試験"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "difference"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S47-20",
+   "lesson": 47,
+   "scene": "L47",
+   "word": "congress",
+   "kind": "word",
+   "pos": "名",
+   "meaning": "議会；大会",
+   "phrases": "",
+   "example": [
+    [
+     "Congress",
+     true
+    ],
+    [
+     " debated health policy.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "議会",
+     true
+    ],
+    [
+     "は健康政策を議論した。",
+     false
+    ]
+   ],
+   "answers": [
+    "Congress"
+   ],
+   "clause": "Congress debated health policy",
+   "choice": "議会",
+   "wrong": [
+    "進歩",
+    "会社",
+    "学校"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "progress"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S47-21",
+   "lesson": 47,
+   "scene": "L47",
+   "word": "competence",
+   "kind": "word",
+   "pos": "名",
+   "meaning": "能力・力量",
+   "phrases": "",
+   "example": [
+    [
+     "Doctor ",
+     false
+    ],
+    [
+     "competence",
+     true
+    ],
+    [
+     " affects treatment.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "医師の",
+     false
+    ],
+    [
+     "能力",
+     true
+    ],
+    [
+     "は治療に影響する。",
+     false
+    ]
+   ],
+   "answers": [
+    "competence"
+   ],
+   "clause": "Doctor competence affects treatment",
+   "choice": "能力",
+   "wrong": [
+    "自信",
+    "知識",
+    "経験"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "confidence"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S47-22",
+   "lesson": 47,
+   "scene": "L47",
+   "word": "fade",
+   "kind": "word",
+   "pos": "動",
+   "meaning": "薄れる・衰える",
+   "phrases": "",
+   "example": [
+    [
+     "Coffee effects ",
+     false
+    ],
+    [
+     "fade",
+     true
+    ],
+    [
+     " after hours.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "コーヒーの効果は数時間後",
+     false
+    ],
+    [
+     "薄れる",
+     true
+    ],
+    [
+     "。",
+     false
+    ]
+   ],
+   "answers": [
+    "fade"
+   ],
+   "clause": "Coffee effects fade after hours",
+   "choice": "薄れる",
+   "wrong": [
+    "取引する",
+    "増える",
+    "現れる"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "trade"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S47-23",
+   "lesson": 47,
+   "scene": "L47",
+   "word": "decay",
+   "kind": "word",
+   "pos": "動",
+   "meaning": "腐る・衰える",
+   "phrases": "",
+   "example": [
+    [
+     "Coffee beans ",
+     false
+    ],
+    [
+     "decay",
+     true
+    ],
+    [
+     " in wet air.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "コーヒー豆は湿った空気で",
+     false
+    ],
+    [
+     "腐る",
+     true
+    ],
+    [
+     "。",
+     false
+    ]
+   ],
+   "answers": [
+    "decay"
+   ],
+   "clause": "Coffee beans decay in wet air",
+   "choice": "腐る",
+   "wrong": [
+    "遅らせる",
+    "育つ",
+    "生まれる"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "delay"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S47-24",
+   "lesson": 47,
+   "scene": "L47",
+   "word": "devastate",
+   "kind": "word",
+   "pos": "動",
+   "meaning": "荒廃させる；打ちのめす",
+   "phrases": "",
+   "example": [
+    [
+     "Disease can ",
+     false
+    ],
+    [
+     "devastate",
+     true
+    ],
+    [
+     " a town.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "病気は町を",
+     false
+    ],
+    [
+     "荒廃させる",
+     true
+    ],
+    [
+     "ことがある。",
+     false
+    ]
+   ],
+   "answers": [
+    "devastate"
+   ],
+   "clause": "Disease can devastate a town",
+   "choice": "荒廃させる",
+   "wrong": [
+    "飾る",
+    "守る",
+    "直す"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "decorate"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S47-25",
+   "lesson": 47,
+   "scene": "L47",
+   "word": "advise",
+   "kind": "word",
+   "pos": "動",
+   "meaning": "助言する・勧める",
+   "phrases": "",
+   "example": [
+    [
+     "Doctors ",
+     false
+    ],
+    [
+     "advise",
+     true
+    ],
+    [
+     " less caffeine.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "医師はカフェインを減らすよう",
+     false
+    ],
+    [
+     "助言する",
+     true
+    ],
+    [
+     "。",
+     false
+    ]
+   ],
+   "answers": [
+    "advise"
+   ],
+   "clause": "Doctors advise less caffeine",
+   "choice": "助言する",
+   "wrong": [
+    "修正する",
+    "教える",
+    "聞く"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "revise"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S47-26",
+   "lesson": 47,
+   "scene": "L47",
+   "word": "dialogue",
+   "kind": "word",
+   "pos": "名",
+   "meaning": "対話・会話",
+   "phrases": "",
+   "example": [
+    [
+     "A ",
+     false
+    ],
+    [
+     "dialogue",
+     true
+    ],
+    [
+     " with doctors helps patients.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "医師との",
+     false
+    ],
+    [
+     "対話",
+     true
+    ],
+    [
+     "は患者を助ける。",
+     false
+    ]
+   ],
+   "answers": [
+    "dialogue"
+   ],
+   "clause": "A dialogue with doctors helps patients",
+   "choice": "対話",
+   "wrong": [
+    "目録",
+    "演説",
+    "質問"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "catalogue"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S47-27",
+   "lesson": 47,
+   "scene": "L47",
+   "word": "mutual",
+   "kind": "word",
+   "pos": "形",
+   "meaning": "相互の；共通の",
+   "phrases": "",
+   "example": [
+    [
+     "Mutual",
+     true
+    ],
+    [
+     " trust improves treatment.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "相互の",
+     true
+    ],
+    [
+     "信頼は治療を改善する。",
+     false
+    ]
+   ],
+   "answers": [
+    "Mutual"
+   ],
+   "clause": "Mutual trust improves treatment",
+   "choice": "相互の",
+   "wrong": [
+    "手動の",
+    "個人的な",
+    "一方的な"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "manual"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S47-28",
+   "lesson": 47,
+   "scene": "L47",
+   "word": "disastrous",
+   "kind": "word",
+   "pos": "形",
+   "meaning": "悲惨な・壊滅的な",
+   "phrases": "",
+   "example": [
+    [
+     "A ",
+     false
+    ],
+    [
+     "disastrous",
+     true
+    ],
+    [
+     " habit harms the heart.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "悲惨な",
+     true
+    ],
+    [
+     "習慣は心臓を傷つける。",
+     false
+    ]
+   ],
+   "answers": [
+    "disastrous"
+   ],
+   "clause": "A disastrous habit harms the heart",
+   "choice": "悲惨な",
+   "wrong": [
+    "危険な",
+    "新しい",
+    "良い"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "dangerous"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
    "id": "S48-01",
    "lesson": 48,
    "scene": "L48",
@@ -49165,7 +83985,7 @@ var DECK = {
    "clause": "The total number of patients was about 2",
    "choice": "合計の",
    "wrong": [
-    "完全な",
+    "小さな",
     "地元の",
     "最大の"
    ],
@@ -49739,6 +84559,684 @@ var DECK = {
    ]
   },
   {
+   "id": "S48-14",
+   "lesson": 48,
+   "scene": "L48",
+   "word": "altitude",
+   "kind": "word",
+   "pos": "名",
+   "meaning": "高度・高さ",
+   "phrases": "",
+   "example": [
+    [
+     "Coffee grows at high ",
+     false
+    ],
+    [
+     "altitude",
+     true
+    ],
+    [
+     ".",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "コーヒーは高い",
+     false
+    ],
+    [
+     "高度",
+     true
+    ],
+    [
+     "で育つ。",
+     false
+    ]
+   ],
+   "answers": [
+    "altitude"
+   ],
+   "clause": "Coffee grows at high altitude",
+   "choice": "高度",
+   "wrong": [
+    "態度",
+    "重さ",
+    "深さ"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "attitude"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S48-15",
+   "lesson": 48,
+   "scene": "L48",
+   "word": "overlook",
+   "kind": "word",
+   "pos": "動",
+   "meaning": "見落とす；見渡す",
+   "phrases": "",
+   "example": [
+    [
+     "Doctors must not ",
+     false
+    ],
+    [
+     "overlook",
+     true
+    ],
+    [
+     " symptoms.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "医師は症状を",
+     false
+    ],
+    [
+     "見落とす",
+     true
+    ],
+    [
+     "べきではない。",
+     false
+    ]
+   ],
+   "answers": [
+    "overlook"
+   ],
+   "clause": "Doctors must not overlook symptoms",
+   "choice": "見落とす",
+   "wrong": [
+    "焼きすぎる",
+    "見つける",
+    "変える"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "overcook"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S48-16",
+   "lesson": 48,
+   "scene": "L48",
+   "word": "register",
+   "kind": "word",
+   "pos": "動",
+   "meaning": "登録する；記録する",
+   "phrases": "",
+   "example": [
+    [
+     "Patients ",
+     false
+    ],
+    [
+     "register",
+     true
+    ],
+    [
+     " for the coffee study.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "患者はコーヒー研究に",
+     false
+    ],
+    [
+     "登録する",
+     true
+    ],
+    [
+     "。",
+     false
+    ]
+   ],
+   "answers": [
+    "register"
+   ],
+   "clause": "Patients register for the coffee study",
+   "choice": "登録する",
+   "wrong": [
+    "抵抗する",
+    "送る",
+    "消す"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "resist"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S48-17",
+   "lesson": 48,
+   "scene": "L48",
+   "word": "log",
+   "kind": "word",
+   "pos": "名",
+   "meaning": "記録；丸太",
+   "phrases": "",
+   "example": [
+    [
+     "A sleep ",
+     false
+    ],
+    [
+     "log",
+     true
+    ],
+    [
+     " shows caffeine effects.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "睡眠",
+     false
+    ],
+    [
+     "記録",
+     true
+    ],
+    [
+     "はカフェイン効果を示す。",
+     false
+    ]
+   ],
+   "answers": [
+    "log"
+   ],
+   "clause": "A sleep log shows caffeine effects",
+   "choice": "記録",
+   "wrong": [
+    "犬",
+    "写真",
+    "紙"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "dog"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S48-18",
+   "lesson": 48,
+   "scene": "L48",
+   "word": "intact",
+   "kind": "word",
+   "pos": "形",
+   "meaning": "損なわれていない・完全な",
+   "phrases": "",
+   "example": [
+    [
+     "The heart tissue remained ",
+     false
+    ],
+    [
+     "intact",
+     true
+    ],
+    [
+     ".",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "心臓の組織は",
+     false
+    ],
+    [
+     "損なわれていなかった",
+     true
+    ],
+    [
+     "。",
+     false
+    ]
+   ],
+   "answers": [
+    "intact"
+   ],
+   "clause": "The heart tissue remained intact",
+   "choice": "完全な",
+   "wrong": [
+    "活動的な",
+    "新しい",
+    "壊れた"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "active"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S48-19",
+   "lesson": 48,
+   "scene": "L48",
+   "word": "chest",
+   "kind": "word",
+   "pos": "名",
+   "meaning": "胸；箱",
+   "phrases": "",
+   "example": [
+    [
+     "Pain in the ",
+     false
+    ],
+    [
+     "chest",
+     true
+    ],
+    [
+     " needs care.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "胸",
+     true
+    ],
+    [
+     "の痛みは注意を必要とする。",
+     false
+    ]
+   ],
+   "answers": [
+    "chest"
+   ],
+   "clause": "Pain in the chest needs care",
+   "choice": "胸",
+   "wrong": [
+    "客",
+    "心臓",
+    "背中"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "guest"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S48-20",
+   "lesson": 48,
+   "scene": "L48",
+   "word": "meaningful",
+   "kind": "word",
+   "pos": "形",
+   "meaning": "意味のある；重要な",
+   "phrases": "",
+   "example": [
+    [
+     "The study found a ",
+     false
+    ],
+    [
+     "meaningful",
+     true
+    ],
+    [
+     " link.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "研究は",
+     false
+    ],
+    [
+     "意味のある",
+     true
+    ],
+    [
+     "関連を見つけた。",
+     false
+    ]
+   ],
+   "answers": [
+    "meaningful"
+   ],
+   "clause": "The study found a meaningful link",
+   "choice": "意味のある",
+   "wrong": [
+    "注意深い",
+    "難しい",
+    "無意味な"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "careful"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S48-21",
+   "lesson": 48,
+   "scene": "L48",
+   "word": "grave",
+   "kind": "word",
+   "pos": "形",
+   "meaning": "重大な・深刻な",
+   "phrases": "",
+   "example": [
+    [
+     "Heart disease is a ",
+     false
+    ],
+    [
+     "grave",
+     true
+    ],
+    [
+     " risk.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "心臓病は",
+     false
+    ],
+    [
+     "重大な",
+     true
+    ],
+    [
+     "危険だ。",
+     false
+    ]
+   ],
+   "answers": [
+    "grave"
+   ],
+   "clause": "Heart disease is a grave risk",
+   "choice": "重大な",
+   "wrong": [
+    "勇敢な",
+    "軽い",
+    "明るい"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "brave"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S48-22",
+   "lesson": 48,
+   "scene": "L48",
+   "word": "dementia",
+   "kind": "word",
+   "pos": "名",
+   "meaning": "認知症",
+   "phrases": "",
+   "example": [
+    [
+     "Coffee may affect ",
+     false
+    ],
+    [
+     "dementia",
+     true
+    ],
+    [
+     " risk.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "コーヒーは",
+     false
+    ],
+    [
+     "認知症",
+     true
+    ],
+    [
+     "の危険に影響することがある。",
+     false
+    ]
+   ],
+   "answers": [
+    "dementia"
+   ],
+   "clause": "Coffee may affect dementia risk",
+   "choice": "認知症",
+   "wrong": [
+    "直径",
+    "老化",
+    "記憶"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "diameter"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S48-23",
+   "lesson": 48,
+   "scene": "L48",
+   "word": "span",
+   "kind": "word",
+   "pos": "名",
+   "meaning": "期間；幅",
+   "phrases": "",
+   "example": [
+    [
+     "The ",
+     false
+    ],
+    [
+     "span",
+     true
+    ],
+    [
+     " of the study was ten years.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "研究の",
+     false
+    ],
+    [
+     "期間",
+     true
+    ],
+    [
+     "は10年だった。",
+     false
+    ]
+   ],
+   "answers": [
+    "span"
+   ],
+   "clause": "The span of the study was ten years",
+   "choice": "期間",
+   "wrong": [
+    "スプーン",
+    "距離",
+    "順番"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "spoon"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S48-24",
+   "lesson": 48,
+   "scene": "L48",
+   "word": "slot",
+   "kind": "word",
+   "pos": "名",
+   "meaning": "枠；隙間",
+   "phrases": "",
+   "example": [
+    [
+     "A time ",
+     false
+    ],
+    [
+     "slot",
+     true
+    ],
+    [
+     " was booked for a checkup.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "検診の時間",
+     false
+    ],
+    [
+     "枠",
+     true
+    ],
+    [
+     "が予約された。",
+     false
+    ]
+   ],
+   "answers": [
+    "slot"
+   ],
+   "clause": "A time slot was booked for a checkup",
+   "choice": "枠",
+   "wrong": [
+    "場所",
+    "部屋",
+    "機械"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "spot"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
    "id": "S49-01",
    "lesson": 49,
    "scene": "L49",
@@ -49963,14 +85461,14 @@ var DECK = {
    "clause": "The clinician advised patients to drink less coffee",
    "choice": "臨床医",
    "wrong": [
-    "診療所",
+    "皮肉屋",
     "研究者",
     "患者"
    ],
    "wrongTypes": [
     {
      "type": "形",
-     "note": "clinic"
+     "note": "cynic"
     },
     {
      "type": "文脈",
@@ -50033,6 +85531,614 @@ var DECK = {
     {
      "type": "形",
      "note": "announcement"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S49-06",
+   "lesson": 49,
+   "scene": "L49",
+   "word": "mold",
+   "kind": "word",
+   "pos": "名",
+   "meaning": "型；かび",
+   "phrases": "",
+   "example": [
+    [
+     "A ",
+     false
+    ],
+    [
+     "mold",
+     true
+    ],
+    [
+     " gives the cup its shape.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "型",
+     true
+    ],
+    [
+     "はカップに形を与える。",
+     false
+    ]
+   ],
+   "answers": [
+    "mold"
+   ],
+   "clause": "A mold gives the cup its shape",
+   "choice": "型",
+   "wrong": [
+    "金",
+    "土",
+    "石"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "gold"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S49-07",
+   "lesson": 49,
+   "scene": "L49",
+   "word": "bend",
+   "kind": "word",
+   "pos": "動",
+   "meaning": "曲げる；曲がる",
+   "phrases": "",
+   "example": [
+    [
+     "Do not ",
+     false
+    ],
+    [
+     "bend",
+     true
+    ],
+    [
+     " the rules of study.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "研究の規則を",
+     false
+    ],
+    [
+     "曲げる",
+     true
+    ],
+    [
+     "な。",
+     false
+    ]
+   ],
+   "answers": [
+    "bend"
+   ],
+   "clause": "Do not bend the rules of study",
+   "choice": "曲げる",
+   "wrong": [
+    "送る",
+    "伸ばす",
+    "切る"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "send"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S49-08",
+   "lesson": 49,
+   "scene": "L49",
+   "word": "twist",
+   "kind": "word",
+   "pos": "動",
+   "meaning": "ねじる・ひねる",
+   "phrases": "",
+   "example": [
+    [
+     "Do not ",
+     false
+    ],
+    [
+     "twist",
+     true
+    ],
+    [
+     " research results.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "研究結果を",
+     false
+    ],
+    [
+     "ねじる",
+     true
+    ],
+    [
+     "な。",
+     false
+    ]
+   ],
+   "answers": [
+    "twist"
+   ],
+   "clause": "Do not twist research results",
+   "choice": "ねじる",
+   "wrong": [
+    "一覧する",
+    "引く",
+    "押す"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "list"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S49-09",
+   "lesson": 49,
+   "scene": "L49",
+   "word": "curve",
+   "kind": "word",
+   "pos": "名",
+   "meaning": "曲線・カーブ",
+   "phrases": "",
+   "example": [
+    [
+     "The risk ",
+     false
+    ],
+    [
+     "curve",
+     true
+    ],
+    [
+     " rose sharply.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "危険の",
+     false
+    ],
+    [
+     "曲線",
+     true
+    ],
+    [
+     "は急に上がった。",
+     false
+    ]
+   ],
+   "answers": [
+    "curve"
+   ],
+   "clause": "The risk curve rose sharply",
+   "choice": "曲線",
+   "wrong": [
+    "洞窟",
+    "図形",
+    "角"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "cave"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S49-10",
+   "lesson": 49,
+   "scene": "L49",
+   "word": "carve",
+   "kind": "word",
+   "pos": "動",
+   "meaning": "彫る・刻む",
+   "phrases": "",
+   "example": [
+    [
+     "Workers ",
+     false
+    ],
+    [
+     "carve",
+     true
+    ],
+    [
+     " wood for cups.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "労働者はカップ用に木を",
+     false
+    ],
+    [
+     "彫る",
+     true
+    ],
+    [
+     "。",
+     false
+    ]
+   ],
+   "answers": [
+    "carve"
+   ],
+   "clause": "Workers carve wood for cups",
+   "choice": "彫る",
+   "wrong": [
+    "気遣う",
+    "描く",
+    "壊す"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "care"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S49-11",
+   "lesson": 49,
+   "scene": "L49",
+   "word": "vertical",
+   "kind": "word",
+   "pos": "形",
+   "meaning": "垂直の・縦の",
+   "phrases": "",
+   "example": [
+    [
+     "A ",
+     false
+    ],
+    [
+     "vertical",
+     true
+    ],
+    [
+     " line shows risk level.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "垂直の",
+     true
+    ],
+    [
+     "線は危険水準を示す。",
+     false
+    ]
+   ],
+   "answers": [
+    "vertical"
+   ],
+   "clause": "A vertical line shows risk level",
+   "choice": "垂直の",
+   "wrong": [
+    "医学の",
+    "水平の",
+    "斜めの"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "medical"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S49-12",
+   "lesson": 49,
+   "scene": "L49",
+   "word": "profound",
+   "kind": "word",
+   "pos": "形",
+   "meaning": "深い・深遠な",
+   "phrases": "",
+   "example": [
+    [
+     "Coffee has a ",
+     false
+    ],
+    [
+     "profound",
+     true
+    ],
+    [
+     " effect on sleep.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "コーヒーは睡眠に",
+     false
+    ],
+    [
+     "深い",
+     true
+    ],
+    [
+     "効果がある。",
+     false
+    ]
+   ],
+   "answers": [
+    "profound"
+   ],
+   "clause": "Coffee has a profound effect on sleep",
+   "choice": "深い",
+   "wrong": [
+    "自慢の",
+    "浅い",
+    "軽い"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "proud"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S49-13",
+   "lesson": 49,
+   "scene": "L49",
+   "word": "clinic",
+   "kind": "word",
+   "pos": "名",
+   "meaning": "診療所・医院",
+   "phrases": "",
+   "example": [
+    [
+     "The ",
+     false
+    ],
+    [
+     "clinic",
+     true
+    ],
+    [
+     " checks heart health.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "診療所",
+     true
+    ],
+    [
+     "は心臓の健康を調べる。",
+     false
+    ]
+   ],
+   "answers": [
+    "clinic"
+   ],
+   "clause": "The clinic checks heart health",
+   "choice": "診療所",
+   "wrong": [
+    "クリック",
+    "学校",
+    "薬局"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "click"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S49-14",
+   "lesson": 49,
+   "scene": "L49",
+   "word": "diagnose",
+   "kind": "word",
+   "pos": "動",
+   "meaning": "診断する",
+   "phrases": "",
+   "example": [
+    [
+     "Doctors ",
+     false
+    ],
+    [
+     "diagnose",
+     true
+    ],
+    [
+     " heart disease early.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "医師は心臓病を早く",
+     false
+    ],
+    [
+     "診断する",
+     true
+    ],
+    [
+     "。",
+     false
+    ]
+   ],
+   "answers": [
+    "diagnose"
+   ],
+   "clause": "Doctors diagnose heart disease early",
+   "choice": "診断する",
+   "wrong": [
+    "組織する",
+    "治す",
+    "予防する"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "organize"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S49-15",
+   "lesson": 49,
+   "scene": "L49",
+   "word": "scan",
+   "kind": "word",
+   "pos": "動",
+   "meaning": "走査する；ざっと見る",
+   "phrases": "",
+   "example": [
+    [
+     "Doctors ",
+     false
+    ],
+    [
+     "scan",
+     true
+    ],
+    [
+     " the heart carefully.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "医師は心臓を注意深く",
+     false
+    ],
+    [
+     "走査する",
+     true
+    ],
+    [
+     "。",
+     false
+    ]
+   ],
+   "answers": [
+    "scan"
+   ],
+   "clause": "Doctors scan the heart carefully",
+   "choice": "走査する",
+   "wrong": [
+    "計画する",
+    "読み上げる",
+    "書き写す"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "plan"
     },
     {
      "type": "文脈",
@@ -50274,8 +86380,8 @@ var DECK = {
    "choice": "革",
    "wrong": [
     "天気",
-    "毛皮",
-    "布"
+    "木材",
+    "紙"
    ],
    "wrongTypes": [
     {
@@ -50584,7 +86690,7 @@ var DECK = {
    "choice": "織る",
    "wrong": [
     "振る",
-    "染める",
+    "干す",
     "切る"
    ],
    "wrongTypes": [
@@ -50789,6 +86895,946 @@ var DECK = {
    ]
   },
   {
+   "id": "S50-13",
+   "lesson": 50,
+   "scene": "L50",
+   "word": "depart",
+   "kind": "word",
+   "pos": "動",
+   "meaning": "出発する・去る",
+   "phrases": "",
+   "example": [
+    [
+     "Eels ",
+     false
+    ],
+    [
+     "depart",
+     true
+    ],
+    [
+     " rivers for the sea.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "ウナギは川を",
+     false
+    ],
+    [
+     "去って",
+     true
+    ],
+    [
+     "海へ向かう。",
+     false
+    ]
+   ],
+   "answers": [
+    "depart"
+   ],
+   "clause": "Eels depart rivers for the sea",
+   "choice": "出発する",
+   "wrong": [
+    "頼る",
+    "着く",
+    "待つ"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "depend"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S50-14",
+   "lesson": 50,
+   "scene": "L50",
+   "word": "expedition",
+   "kind": "word",
+   "pos": "名",
+   "meaning": "探検・遠征",
+   "phrases": "",
+   "example": [
+    [
+     "An ",
+     false
+    ],
+    [
+     "expedition",
+     true
+    ],
+    [
+     " tracked young eels.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "探検",
+     true
+    ],
+    [
+     "は若いウナギを追った。",
+     false
+    ]
+   ],
+   "answers": [
+    "expedition"
+   ],
+   "clause": "An expedition tracked young eels",
+   "choice": "探検",
+   "wrong": [
+    "展示",
+    "隊員",
+    "研究"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "exhibition"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S50-15",
+   "lesson": 50,
+   "scene": "L50",
+   "word": "voyage",
+   "kind": "word",
+   "pos": "名",
+   "meaning": "航海・旅",
+   "phrases": "",
+   "example": [
+    [
+     "Eels make a long ",
+     false
+    ],
+    [
+     "voyage",
+     true
+    ],
+    [
+     ".",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "ウナギは長い",
+     false
+    ],
+    [
+     "航海",
+     true
+    ],
+    [
+     "をする。",
+     false
+    ]
+   ],
+   "answers": [
+    "voyage"
+   ],
+   "clause": "Eels make a long voyage",
+   "choice": "航海",
+   "wrong": [
+    "村",
+    "空",
+    "山"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "village"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S50-16",
+   "lesson": 50,
+   "scene": "L50",
+   "word": "primitive",
+   "kind": "word",
+   "pos": "形",
+   "meaning": "原始的な；素朴な",
+   "phrases": "",
+   "example": [
+    [
+     "Primitive",
+     true
+    ],
+    [
+     " tools caught eels long ago.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "原始的な",
+     true
+    ],
+    [
+     "道具は昔ウナギを捕まえた。",
+     false
+    ]
+   ],
+   "answers": [
+    "Primitive"
+   ],
+   "clause": "Primitive tools caught eels long ago",
+   "choice": "原始的な",
+   "wrong": [
+    "肯定的な",
+    "新しい",
+    "複雑な"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "positive"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S50-17",
+   "lesson": 50,
+   "scene": "L50",
+   "word": "archaeologist",
+   "kind": "word",
+   "pos": "名",
+   "meaning": "考古学者",
+   "phrases": "",
+   "example": [
+    [
+     "An ",
+     false
+    ],
+    [
+     "archaeologist",
+     true
+    ],
+    [
+     " found eel bones.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "考古学者",
+     true
+    ],
+    [
+     "はウナギの骨を見つけた。",
+     false
+    ]
+   ],
+   "answers": [
+    "archaeologist"
+   ],
+   "clause": "An archaeologist found eel bones",
+   "choice": "考古学者",
+   "wrong": [
+    "生物学者",
+    "教師",
+    "探検家"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "biologist"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S50-18",
+   "lesson": 50,
+   "scene": "L50",
+   "word": "fur",
+   "kind": "word",
+   "pos": "名",
+   "meaning": "毛皮",
+   "phrases": "",
+   "example": [
+    [
+     "Eels have no ",
+     false
+    ],
+    [
+     "fur",
+     true
+    ],
+    [
+     ".",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "ウナギには",
+     false
+    ],
+    [
+     "毛皮",
+     true
+    ],
+    [
+     "がない。",
+     false
+    ]
+   ],
+   "answers": [
+    "fur"
+   ],
+   "clause": "Eels have no fur",
+   "choice": "毛皮",
+   "wrong": [
+    "火",
+    "髪",
+    "綿"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "fire"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S50-19",
+   "lesson": 50,
+   "scene": "L50",
+   "word": "instrument",
+   "kind": "word",
+   "pos": "名",
+   "meaning": "器具；楽器",
+   "phrases": "",
+   "example": [
+    [
+     "A tracking ",
+     false
+    ],
+    [
+     "instrument",
+     true
+    ],
+    [
+     " follows eels.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "追跡",
+     false
+    ],
+    [
+     "器具",
+     true
+    ],
+    [
+     "はウナギを追う。",
+     false
+    ]
+   ],
+   "answers": [
+    "instrument"
+   ],
+   "clause": "A tracking instrument follows eels",
+   "choice": "器具",
+   "wrong": [
+    "文書",
+    "地図",
+    "音楽"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "document"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S50-20",
+   "lesson": 50,
+   "scene": "L50",
+   "word": "dirt",
+   "kind": "word",
+   "pos": "名",
+   "meaning": "土；汚れ",
+   "phrases": "",
+   "example": [
+    [
+     "Dirt",
+     true
+    ],
+    [
+     " covered the river bank.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "土",
+     true
+    ],
+    [
+     "が川岸を覆った。",
+     false
+    ]
+   ],
+   "answers": [
+    "Dirt"
+   ],
+   "clause": "Dirt covered the river bank",
+   "choice": "土",
+   "wrong": [
+    "シャツ",
+    "水",
+    "草"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "shirt"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S50-21",
+   "lesson": 50,
+   "scene": "L50",
+   "word": "clay",
+   "kind": "word",
+   "pos": "名",
+   "meaning": "粘土",
+   "phrases": "",
+   "example": [
+    [
+     "Clay",
+     true
+    ],
+    [
+     " lines the eel pond.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "粘土",
+     true
+    ],
+    [
+     "がウナギ池を覆う。",
+     false
+    ]
+   ],
+   "answers": [
+    "Clay"
+   ],
+   "clause": "Clay lines the eel pond",
+   "choice": "粘土",
+   "wrong": [
+    "日",
+    "岩",
+    "木"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "day"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S50-22",
+   "lesson": 50,
+   "scene": "L50",
+   "word": "tide",
+   "kind": "word",
+   "pos": "名",
+   "meaning": "潮・潮流",
+   "phrases": "",
+   "example": [
+    [
+     "The ",
+     false
+    ],
+    [
+     "tide",
+     true
+    ],
+    [
+     " carries young eels.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "潮",
+     true
+    ],
+    [
+     "は若いウナギを運ぶ。",
+     false
+    ]
+   ],
+   "answers": [
+    "tide"
+   ],
+   "clause": "The tide carries young eels",
+   "choice": "潮",
+   "wrong": [
+    "側",
+    "雨",
+    "雪"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "side"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S50-23",
+   "lesson": 50,
+   "scene": "L50",
+   "word": "textile",
+   "kind": "word",
+   "pos": "名",
+   "meaning": "織物・布",
+   "phrases": "",
+   "example": [
+    [
+     "Nets made of ",
+     false
+    ],
+    [
+     "textile",
+     true
+    ],
+    [
+     " trap eels.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "織物",
+     true
+    ],
+    [
+     "でできた網はウナギを捕まえる。",
+     false
+    ]
+   ],
+   "answers": [
+    "textile"
+   ],
+   "clause": "Nets made of textile trap eels",
+   "choice": "織物",
+   "wrong": [
+    "質感",
+    "糸",
+    "服"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "texture"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S50-24",
+   "lesson": 50,
+   "scene": "L50",
+   "word": "dye",
+   "kind": "word",
+   "pos": "動",
+   "meaning": "染める",
+   "phrases": "",
+   "example": [
+    [
+     "Workers ",
+     false
+    ],
+    [
+     "dye",
+     true
+    ],
+    [
+     " fishing nets dark.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "労働者は漁網を暗く",
+     false
+    ],
+    [
+     "染める",
+     true
+    ],
+    [
+     "。",
+     false
+    ]
+   ],
+   "answers": [
+    "dye"
+   ],
+   "clause": "Workers dye fishing nets dark",
+   "choice": "染める",
+   "wrong": [
+    "死ぬ",
+    "洗う",
+    "縫う"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "die"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S50-25",
+   "lesson": 50,
+   "scene": "L50",
+   "word": "currency",
+   "kind": "word",
+   "pos": "名",
+   "meaning": "通貨・貨幣",
+   "phrases": "",
+   "example": [
+    [
+     "Eel trade uses local ",
+     false
+    ],
+    [
+     "currency",
+     true
+    ],
+    [
+     ".",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "ウナギ取引は地元の",
+     false
+    ],
+    [
+     "通貨",
+     true
+    ],
+    [
+     "を使う。",
+     false
+    ]
+   ],
+   "answers": [
+    "currency"
+   ],
+   "clause": "Eel trade uses local currency",
+   "choice": "通貨",
+   "wrong": [
+    "代理店",
+    "価格",
+    "銀行"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "agency"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S50-26",
+   "lesson": 50,
+   "scene": "L50",
+   "word": "contemporary",
+   "kind": "word",
+   "pos": "形",
+   "meaning": "現代の；同時代の",
+   "phrases": "",
+   "example": [
+    [
+     "Contemporary",
+     true
+    ],
+    [
+     " studies track eel migration.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "現代の",
+     true
+    ],
+    [
+     "研究はウナギの移動を追う。",
+     false
+    ]
+   ],
+   "answers": [
+    "Contemporary"
+   ],
+   "clause": "Contemporary studies track eel migration",
+   "choice": "現代の",
+   "wrong": [
+    "一時的な",
+    "古い",
+    "将来の"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "temporary"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S50-27",
+   "lesson": 50,
+   "scene": "L50",
+   "word": "flee",
+   "kind": "word",
+   "pos": "動",
+   "meaning": "逃げる",
+   "phrases": "",
+   "example": [
+    [
+     "Eels ",
+     false
+    ],
+    [
+     "flee",
+     true
+    ],
+    [
+     " from bright light.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "ウナギは明るい光から",
+     false
+    ],
+    [
+     "逃げる",
+     true
+    ],
+    [
+     "。",
+     false
+    ]
+   ],
+   "answers": [
+    "flee"
+   ],
+   "clause": "Eels flee from bright light",
+   "choice": "逃げる",
+   "wrong": [
+    "感じる",
+    "隠れる",
+    "追う"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "feel"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S50-28",
+   "lesson": 50,
+   "scene": "L50",
+   "word": "refugee",
+   "kind": "word",
+   "pos": "名",
+   "meaning": "難民",
+   "phrases": "",
+   "example": [
+    [
+     "A ",
+     false
+    ],
+    [
+     "refugee",
+     true
+    ],
+    [
+     " camp stood by the river.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "難民",
+     true
+    ],
+    [
+     "キャンプが川辺にあった。",
+     false
+    ]
+   ],
+   "answers": [
+    "refugee"
+   ],
+   "clause": "A refugee camp stood by the river",
+   "choice": "難民",
+   "wrong": [
+    "審判",
+    "旅行者",
+    "市民"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "referee"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
    "id": "S51-01",
    "lesson": 51,
    "scene": "L51",
@@ -50831,14 +87877,14 @@ var DECK = {
    "clause": "The life cycle of the eel has several stages",
    "choice": "周期",
    "wrong": [
-    "円",
+    "竜巻",
     "順序",
     "期間"
    ],
    "wrongTypes": [
     {
      "type": "形",
-     "note": "circle"
+     "note": "cyclone"
     },
     {
      "type": "文脈",
@@ -51281,6 +88327,432 @@ var DECK = {
    ]
   },
   {
+   "id": "S51-09",
+   "lesson": 51,
+   "scene": "L51",
+   "word": "circle",
+   "kind": "word",
+   "pos": "名",
+   "meaning": "円・輪",
+   "phrases": "",
+   "example": [
+    [
+     "Eels swim in a ",
+     false
+    ],
+    [
+     "circle",
+     true
+    ],
+    [
+     " at night.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "ウナギは夜",
+     false
+    ],
+    [
+     "円",
+     true
+    ],
+    [
+     "を描いて泳ぐ。",
+     false
+    ]
+   ],
+   "answers": [
+    "circle"
+   ],
+   "clause": "Eels swim in a circle at night",
+   "choice": "円",
+   "wrong": [
+    "自転車",
+    "線",
+    "角"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "bicycle"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S51-10",
+   "lesson": 51,
+   "scene": "L51",
+   "word": "circulation",
+   "kind": "word",
+   "pos": "名",
+   "meaning": "循環；流通",
+   "phrases": "",
+   "example": [
+    [
+     "Blood ",
+     false
+    ],
+    [
+     "circulation",
+     true
+    ],
+    [
+     " keeps eels active.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "血液の",
+     false
+    ],
+    [
+     "循環",
+     true
+    ],
+    [
+     "はウナギを活発に保つ。",
+     false
+    ]
+   ],
+   "answers": [
+    "circulation"
+   ],
+   "clause": "Blood circulation keeps eels active",
+   "choice": "循環",
+   "wrong": [
+    "計算",
+    "圧力",
+    "停止"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "calculation"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S51-11",
+   "lesson": 51,
+   "scene": "L51",
+   "word": "voluntary",
+   "kind": "word",
+   "pos": "形",
+   "meaning": "自発的な；任意の",
+   "phrases": "",
+   "example": [
+    [
+     "Voluntary",
+     true
+    ],
+    [
+     " action protects eel rivers.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "自発的な",
+     true
+    ],
+    [
+     "行動はウナギの川を守る。",
+     false
+    ]
+   ],
+   "answers": [
+    "Voluntary"
+   ],
+   "clause": "Voluntary action protects eel rivers",
+   "choice": "自発的な",
+   "wrong": [
+    "必要な",
+    "安全な",
+    "強制的な"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "necessary"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S51-12",
+   "lesson": 51,
+   "scene": "L51",
+   "word": "pile",
+   "kind": "word",
+   "pos": "名",
+   "meaning": "山・積み重ね",
+   "phrases": "",
+   "example": [
+    [
+     "A ",
+     false
+    ],
+    [
+     "pile",
+     true
+    ],
+    [
+     " of nets lay by the river.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "網の",
+     false
+    ],
+    [
+     "山",
+     true
+    ],
+    [
+     "が川辺にあった。",
+     false
+    ]
+   ],
+   "answers": [
+    "pile"
+   ],
+   "clause": "A pile of nets lay by the river",
+   "choice": "山",
+   "wrong": [
+    "ファイル",
+    "影",
+    "壁"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "file"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S51-13",
+   "lesson": 51,
+   "scene": "L51",
+   "word": "array",
+   "kind": "word",
+   "pos": "名",
+   "meaning": "配列；勢ぞろい",
+   "phrases": "",
+   "example": [
+    [
+     "An ",
+     false
+    ],
+    [
+     "array",
+     true
+    ],
+    [
+     " of sensors lines the river.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "センサーの",
+     false
+    ],
+    [
+     "配列",
+     true
+    ],
+    [
+     "が川沿いに並ぶ。",
+     false
+    ]
+   ],
+   "answers": [
+    "array"
+   ],
+   "clause": "An array of sensors lines the river",
+   "choice": "配列",
+   "wrong": [
+    "矢",
+    "信号",
+    "箱"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "arrow"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S51-14",
+   "lesson": 51,
+   "scene": "L51",
+   "word": "handful",
+   "kind": "word",
+   "pos": "名",
+   "meaning": "一握り；少数",
+   "phrases": "",
+   "example": [
+    [
+     "He held a ",
+     false
+    ],
+    [
+     "handful",
+     true
+    ],
+    [
+     " of eel feed.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "彼はウナギの餌を",
+     false
+    ],
+    [
+     "一握り",
+     true
+    ],
+    [
+     "持っていた。",
+     false
+    ]
+   ],
+   "answers": [
+    "handful"
+   ],
+   "clause": "He held a handful of eel feed",
+   "choice": "一握り",
+   "wrong": [
+    "取っ手",
+    "家族",
+    "全体"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "handle"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S51-15",
+   "lesson": 51,
+   "scene": "L51",
+   "word": "resolve",
+   "kind": "word",
+   "pos": "動",
+   "meaning": "解決する；決心する",
+   "phrases": "",
+   "example": [
+    [
+     "Scientists partly ",
+     false
+    ],
+    [
+     "resolved",
+     true
+    ],
+    [
+     " the eel mystery.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "科学者はウナギの謎を部分的に",
+     false
+    ],
+    [
+     "解決した",
+     true
+    ],
+    [
+     "。",
+     false
+    ]
+   ],
+   "answers": [
+    "resolved"
+   ],
+   "clause": "Scientists partly resolved the eel mystery",
+   "choice": "解決する",
+   "wrong": [
+    "回転する",
+    "読む",
+    "忘れる"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "revolve"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
    "id": "S52-01",
    "lesson": 52,
    "scene": "L52",
@@ -51324,7 +88796,7 @@ var DECK = {
    "choice": "乗り出す",
    "wrong": [
     "ほえる",
-    "戻る",
+    "待つ",
     "止まる"
    ],
    "wrongTypes": [
@@ -51509,14 +88981,14 @@ var DECK = {
    "clause": "Young eels rise to the surface at night",
    "choice": "上がる",
    "wrong": [
-    "生じる",
+    "米",
     "隠れる",
     "沈む"
    ],
    "wrongTypes": [
     {
      "type": "形",
-     "note": "arise"
+     "note": "rice"
     },
     {
      "type": "文脈",
@@ -51571,14 +89043,14 @@ var DECK = {
    "clause": "The migration of eels is still a mystery",
    "choice": "移動",
    "wrong": [
-    "移住",
+    "動機",
     "産卵",
     "成長"
    ],
    "wrongTypes": [
     {
      "type": "形",
-     "note": "immigration"
+     "note": "motivation"
     },
     {
      "type": "文脈",
@@ -51883,7 +89355,7 @@ var DECK = {
    "wrong": [
     "運転する",
     "集まる",
-    "出発する"
+    "迷う"
    ],
    "wrongTypes": [
     {
@@ -51951,6 +89423,1222 @@ var DECK = {
     {
      "type": "形",
      "note": "lie"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S52-12",
+   "lesson": 52,
+   "scene": "L52",
+   "word": "sail",
+   "kind": "word",
+   "pos": "動",
+   "meaning": "航海する・帆走する",
+   "phrases": "",
+   "example": [
+    [
+     "Boats ",
+     false
+    ],
+    [
+     "sail",
+     true
+    ],
+    [
+     " across the dark sea.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "船は暗い海を",
+     false
+    ],
+    [
+     "航海する",
+     true
+    ],
+    [
+     "。",
+     false
+    ]
+   ],
+   "answers": [
+    "sail"
+   ],
+   "clause": "Boats sail across the dark sea",
+   "choice": "航海する",
+   "wrong": [
+    "売る",
+    "流れる",
+    "飛ぶ"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "sell"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S52-13",
+   "lesson": 52,
+   "scene": "L52",
+   "word": "navigate",
+   "kind": "word",
+   "pos": "動",
+   "meaning": "航行する；進路を定める",
+   "phrases": "",
+   "example": [
+    [
+     "Ships ",
+     false
+    ],
+    [
+     "navigate",
+     true
+    ],
+    [
+     " the dark sea safely.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "船は暗い海を安全に",
+     false
+    ],
+    [
+     "航行する",
+     true
+    ],
+    [
+     "。",
+     false
+    ]
+   ],
+   "answers": [
+    "navigate"
+   ],
+   "clause": "Ships navigate the dark sea safely",
+   "choice": "航行する",
+   "wrong": [
+    "祝う",
+    "探す",
+    "眠る"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "celebrate"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S52-14",
+   "lesson": 52,
+   "scene": "L52",
+   "word": "commute",
+   "kind": "word",
+   "pos": "動",
+   "meaning": "通勤する；往復する",
+   "phrases": "",
+   "example": [
+    [
+     "Workers ",
+     false
+    ],
+    [
+     "commute",
+     true
+    ],
+    [
+     " to the eel port.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "労働者はウナギの港へ",
+     false
+    ],
+    [
+     "通勤する",
+     true
+    ],
+    [
+     "。",
+     false
+    ]
+   ],
+   "answers": [
+    "commute"
+   ],
+   "clause": "Workers commute to the eel port",
+   "choice": "通勤する",
+   "wrong": [
+    "計算する",
+    "学ぶ",
+    "休む"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "compute"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S52-15",
+   "lesson": 52,
+   "scene": "L52",
+   "word": "luggage",
+   "kind": "word",
+   "pos": "名",
+   "meaning": "荷物",
+   "phrases": "",
+   "example": [
+    [
+     "Travelers carried ",
+     false
+    ],
+    [
+     "luggage",
+     true
+    ],
+    [
+     " to the port.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "旅行者は港へ",
+     false
+    ],
+    [
+     "荷物",
+     true
+    ],
+    [
+     "を運んだ。",
+     false
+    ]
+   ],
+   "answers": [
+    "luggage"
+   ],
+   "clause": "Travelers carried luggage to the port",
+   "choice": "荷物",
+   "wrong": [
+    "言語",
+    "箱",
+    "船"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "language"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S52-16",
+   "lesson": 52,
+   "scene": "L52",
+   "word": "arise",
+   "kind": "word",
+   "pos": "動",
+   "meaning": "生じる・起こる",
+   "phrases": "",
+   "example": [
+    [
+     "Questions ",
+     false
+    ],
+    [
+     "arise",
+     true
+    ],
+    [
+     " about eel migration.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "ウナギの移動について質問が",
+     false
+    ],
+    [
+     "生じる",
+     true
+    ],
+    [
+     "。",
+     false
+    ]
+   ],
+   "answers": [
+    "arise"
+   ],
+   "clause": "Questions arise about eel migration",
+   "choice": "生じる",
+   "wrong": [
+    "上げる",
+    "消える",
+    "終わる"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "raise"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S52-17",
+   "lesson": 52,
+   "scene": "L52",
+   "word": "soar",
+   "kind": "word",
+   "pos": "動",
+   "meaning": "舞い上がる・急上昇する",
+   "phrases": "",
+   "example": [
+    [
+     "Birds ",
+     false
+    ],
+    [
+     "soar",
+     true
+    ],
+    [
+     " into the morning sky.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "鳥は朝の空へ",
+     false
+    ],
+    [
+     "舞い上がる",
+     true
+    ],
+    [
+     "。",
+     false
+    ]
+   ],
+   "answers": [
+    "soar"
+   ],
+   "clause": "Birds soar into the morning sky",
+   "choice": "舞い上がる",
+   "wrong": [
+    "注ぐ",
+    "走る",
+    "落ちる"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "pour"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S52-18",
+   "lesson": 52,
+   "scene": "L52",
+   "word": "dawn",
+   "kind": "word",
+   "pos": "名",
+   "meaning": "夜明け",
+   "phrases": "",
+   "example": [
+    [
+     "Eels hide before ",
+     false
+    ],
+    [
+     "dawn",
+     true
+    ],
+    [
+     ".",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "ウナギは",
+     false
+    ],
+    [
+     "夜明け",
+     true
+    ],
+    [
+     "前に隠れる。",
+     false
+    ]
+   ],
+   "answers": [
+    "dawn"
+   ],
+   "clause": "Eels hide before dawn",
+   "choice": "夜明け",
+   "wrong": [
+    "芝生",
+    "夜",
+    "夕方"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "lawn"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S52-19",
+   "lesson": 52,
+   "scene": "L52",
+   "word": "immigration",
+   "kind": "word",
+   "pos": "名",
+   "meaning": "移住；入国",
+   "phrases": "",
+   "example": [
+    [
+     "Immigration",
+     true
+    ],
+    [
+     " changed the fishing port town.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "移住",
+     true
+    ],
+    [
+     "は漁港の町を変えた。",
+     false
+    ]
+   ],
+   "answers": [
+    "Immigration"
+   ],
+   "clause": "Immigration changed the fishing port town",
+   "choice": "移住",
+   "wrong": [
+    "想像",
+    "観光",
+    "出国"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "imagination"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S52-20",
+   "lesson": 52,
+   "scene": "L52",
+   "word": "inhabit",
+   "kind": "word",
+   "pos": "動",
+   "meaning": "住む・生息する",
+   "phrases": "",
+   "example": [
+    [
+     "Eels ",
+     false
+    ],
+    [
+     "inhabit",
+     true
+    ],
+    [
+     " dark river beds.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "ウナギは暗い川底に",
+     false
+    ],
+    [
+     "生息する",
+     true
+    ],
+    [
+     "。",
+     false
+    ]
+   ],
+   "answers": [
+    "inhabit"
+   ],
+   "clause": "Eels inhabit dark river beds",
+   "choice": "住む",
+   "wrong": [
+    "禁止する",
+    "働く",
+    "去る"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "prohibit"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S52-21",
+   "lesson": 52,
+   "scene": "L52",
+   "word": "habitat",
+   "kind": "word",
+   "pos": "名",
+   "meaning": "生息地",
+   "phrases": "",
+   "example": [
+    [
+     "This river is an eel ",
+     false
+    ],
+    [
+     "habitat",
+     true
+    ],
+    [
+     ".",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "この川はウナギの",
+     false
+    ],
+    [
+     "生息地",
+     true
+    ],
+    [
+     "だ。",
+     false
+    ]
+   ],
+   "answers": [
+    "habitat"
+   ],
+   "clause": "This river is an eel habitat",
+   "choice": "生息地",
+   "wrong": [
+    "習慣",
+    "巣",
+    "海"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "habit"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S52-22",
+   "lesson": 52,
+   "scene": "L52",
+   "word": "duty",
+   "kind": "word",
+   "pos": "名",
+   "meaning": "義務；職務",
+   "phrases": "",
+   "example": [
+    [
+     "Protecting rivers is our ",
+     false
+    ],
+    [
+     "duty",
+     true
+    ],
+    [
+     ".",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "川を守ることは私たちの",
+     false
+    ],
+    [
+     "義務",
+     true
+    ],
+    [
+     "だ。",
+     false
+    ]
+   ],
+   "answers": [
+    "duty"
+   ],
+   "clause": "Protecting rivers is our duty",
+   "choice": "義務",
+   "wrong": [
+    "美しさ",
+    "約束",
+    "権利"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "beauty"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S52-23",
+   "lesson": 52,
+   "scene": "L52",
+   "word": "compel",
+   "kind": "word",
+   "pos": "動",
+   "meaning": "強いる・余儀なくさせる",
+   "phrases": "",
+   "example": [
+    [
+     "Currents ",
+     false
+    ],
+    [
+     "compel",
+     true
+    ],
+    [
+     " eels to move.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "海流はウナギに移動を",
+     false
+    ],
+    [
+     "強いる",
+     true
+    ],
+    [
+     "。",
+     false
+    ]
+   ],
+   "answers": [
+    "compel"
+   ],
+   "clause": "Currents compel eels to move",
+   "choice": "強いる",
+   "wrong": [
+    "競争する",
+    "助ける",
+    "止める"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "compete"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S52-24",
+   "lesson": 52,
+   "scene": "L52",
+   "word": "evaporate",
+   "kind": "word",
+   "pos": "動",
+   "meaning": "蒸発する",
+   "phrases": "",
+   "example": [
+    [
+     "Pond water ",
+     false
+    ],
+    [
+     "evaporates",
+     true
+    ],
+    [
+     " in summer.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "池の水は夏に",
+     false
+    ],
+    [
+     "蒸発する",
+     true
+    ],
+    [
+     "。",
+     false
+    ]
+   ],
+   "answers": [
+    "evaporates"
+   ],
+   "clause": "Pond water evaporates in summer",
+   "choice": "蒸発する",
+   "wrong": [
+    "操作する",
+    "残る",
+    "凍る"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "operate"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S52-25",
+   "lesson": 52,
+   "scene": "L52",
+   "word": "steam",
+   "kind": "word",
+   "pos": "名",
+   "meaning": "蒸気",
+   "phrases": "",
+   "example": [
+    [
+     "Steam",
+     true
+    ],
+    [
+     " rose from the cooked eel.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "蒸気",
+     true
+    ],
+    [
+     "が調理したウナギから上がった。",
+     false
+    ]
+   ],
+   "answers": [
+    "Steam"
+   ],
+   "clause": "Steam rose from the cooked eel",
+   "choice": "蒸気",
+   "wrong": [
+    "流れ",
+    "煙",
+    "雨"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "stream"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S52-26",
+   "lesson": 52,
+   "scene": "L52",
+   "word": "bubble",
+   "kind": "word",
+   "pos": "名",
+   "meaning": "泡",
+   "phrases": "",
+   "example": [
+    [
+     "A ",
+     false
+    ],
+    [
+     "bubble",
+     true
+    ],
+    [
+     " rose in the river.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "泡",
+     true
+    ],
+    [
+     "が川の中を上がった。",
+     false
+    ]
+   ],
+   "answers": [
+    "bubble"
+   ],
+   "clause": "A bubble rose in the river",
+   "choice": "泡",
+   "wrong": [
+    "苦労",
+    "波",
+    "石"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "trouble"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S52-27",
+   "lesson": 52,
+   "scene": "L52",
+   "word": "sigh",
+   "kind": "word",
+   "pos": "動",
+   "meaning": "ため息をつく",
+   "phrases": "",
+   "example": [
+    [
+     "She ",
+     false
+    ],
+    [
+     "sighed",
+     true
+    ],
+    [
+     " beside the dry river.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "彼女は水のない川のそばで",
+     false
+    ],
+    [
+     "ため息をついた",
+     true
+    ],
+    [
+     "。",
+     false
+    ]
+   ],
+   "answers": [
+    "sighed"
+   ],
+   "clause": "She sighed beside the dry river",
+   "choice": "ため息をつく",
+   "wrong": [
+    "署名する",
+    "笑う",
+    "叫ぶ"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "sign"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S52-28",
+   "lesson": 52,
+   "scene": "L52",
+   "word": "destination",
+   "kind": "word",
+   "pos": "名",
+   "meaning": "目的地",
+   "phrases": "",
+   "example": [
+    [
+     "The sea is the eels' ",
+     false
+    ],
+    [
+     "destination",
+     true
+    ],
+    [
+     ".",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "海はウナギの",
+     false
+    ],
+    [
+     "目的地",
+     true
+    ],
+    [
+     "だ。",
+     false
+    ]
+   ],
+   "answers": [
+    "destination"
+   ],
+   "clause": "The sea is the eels' destination",
+   "choice": "目的地",
+   "wrong": [
+    "説明",
+    "出発点",
+    "港"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "explanation"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S52-29",
+   "lesson": 52,
+   "scene": "L52",
+   "word": "layer",
+   "kind": "word",
+   "pos": "名",
+   "meaning": "層",
+   "phrases": "",
+   "example": [
+    [
+     "A ",
+     false
+    ],
+    [
+     "layer",
+     true
+    ],
+    [
+     " of mud covers eggs.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "泥の",
+     false
+    ],
+    [
+     "層",
+     true
+    ],
+    [
+     "が卵を覆う。",
+     false
+    ]
+   ],
+   "answers": [
+    "layer"
+   ],
+   "clause": "A layer of mud covers eggs",
+   "choice": "層",
+   "wrong": [
+    "弁護士",
+    "表面",
+    "底"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "lawyer"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S52-30",
+   "lesson": 52,
+   "scene": "L52",
+   "word": "layout",
+   "kind": "word",
+   "pos": "名",
+   "meaning": "配置；設計図",
+   "phrases": "",
+   "example": [
+    [
+     "The pond ",
+     false
+    ],
+    [
+     "layout",
+     true
+    ],
+    [
+     " is simple and clear.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "池の",
+     false
+    ],
+    [
+     "配置",
+     true
+    ],
+    [
+     "は単純で分かりやすい。",
+     false
+    ]
+   ],
+   "answers": [
+    "layout"
+   ],
+   "clause": "The pond layout is simple and clear",
+   "choice": "配置",
+   "wrong": [
+    "払い戻し",
+    "形",
+    "地図"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "payout"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S52-31",
+   "lesson": 52,
+   "scene": "L52",
+   "word": "dispose",
+   "kind": "word",
+   "pos": "動",
+   "meaning": "処分する・捨てる",
+   "phrases": "",
+   "example": [
+    [
+     "Dispose",
+     true
+    ],
+    [
+     " of nets safely.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "網を安全に",
+     false
+    ],
+    [
+     "処分しなさい",
+     true
+    ],
+    [
+     "。",
+     false
+    ]
+   ],
+   "answers": [
+    "Dispose"
+   ],
+   "clause": "Dispose of nets safely",
+   "choice": "処分する",
+   "wrong": [
+    "提案する",
+    "集める",
+    "守る"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "propose"
     },
     {
      "type": "文脈",
@@ -52068,7 +90756,7 @@ var DECK = {
    "choice": "におい",
    "wrong": [
     "貝殻",
-    "感覚",
+    "声",
     "色"
    ],
    "wrongTypes": [
@@ -52695,6 +91383,1044 @@ var DECK = {
    ]
   },
   {
+   "id": "S53-13",
+   "lesson": 53,
+   "scene": "L53",
+   "word": "shortly",
+   "kind": "word",
+   "pos": "副",
+   "meaning": "まもなく；短く",
+   "phrases": "",
+   "example": [
+    [
+     "The scent faded ",
+     false
+    ],
+    [
+     "shortly",
+     true
+    ],
+    [
+     " after lunch.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "香りは昼食後",
+     false
+    ],
+    [
+     "まもなく",
+     true
+    ],
+    [
+     "薄れた。",
+     false
+    ]
+   ],
+   "answers": [
+    "shortly"
+   ],
+   "clause": "The scent faded shortly after lunch",
+   "choice": "まもなく",
+   "wrong": [
+    "確かに",
+    "ゆっくり",
+    "永遠に"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "surely"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S53-14",
+   "lesson": 53,
+   "scene": "L53",
+   "word": "immediate",
+   "kind": "word",
+   "pos": "形",
+   "meaning": "即座の；直接の",
+   "phrases": "",
+   "example": [
+    [
+     "An ",
+     false
+    ],
+    [
+     "immediate",
+     true
+    ],
+    [
+     " reaction followed the scent.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "香りの後に",
+     false
+    ],
+    [
+     "即座の",
+     true
+    ],
+    [
+     "反応が続いた。",
+     false
+    ]
+   ],
+   "answers": [
+    "immediate"
+   ],
+   "clause": "An immediate reaction followed the scent",
+   "choice": "即座の",
+   "wrong": [
+    "中間の",
+    "古い",
+    "遅い"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "intermediate"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S53-15",
+   "lesson": 53,
+   "scene": "L53",
+   "word": "import",
+   "kind": "word",
+   "pos": "動",
+   "meaning": "輸入する",
+   "phrases": "",
+   "example": [
+    [
+     "Japan ",
+     false
+    ],
+    [
+     "imports",
+     true
+    ],
+    [
+     " perfume ingredients.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "日本は香水の材料を",
+     false
+    ],
+    [
+     "輸入する",
+     true
+    ],
+    [
+     "。",
+     false
+    ]
+   ],
+   "answers": [
+    "imports"
+   ],
+   "clause": "Japan imports perfume ingredients",
+   "choice": "輸入する",
+   "wrong": [
+    "与える",
+    "売る",
+    "貸す"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "impart"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S53-16",
+   "lesson": 53,
+   "scene": "L53",
+   "word": "export",
+   "kind": "word",
+   "pos": "動",
+   "meaning": "輸出する",
+   "phrases": "",
+   "example": [
+    [
+     "France ",
+     false
+    ],
+    [
+     "exports",
+     true
+    ],
+    [
+     " fragrant oils.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "フランスは香りの油を",
+     false
+    ],
+    [
+     "輸出する",
+     true
+    ],
+    [
+     "。",
+     false
+    ]
+   ],
+   "answers": [
+    "exports"
+   ],
+   "clause": "France exports fragrant oils",
+   "choice": "輸出する",
+   "wrong": [
+    "報告する",
+    "買う",
+    "借りる"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "report"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S53-17",
+   "lesson": 53,
+   "scene": "L53",
+   "word": "vehicle",
+   "kind": "word",
+   "pos": "名",
+   "meaning": "乗り物・車両",
+   "phrases": "",
+   "example": [
+    [
+     "A ",
+     false
+    ],
+    [
+     "vehicle",
+     true
+    ],
+    [
+     " carried scented flowers.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "乗り物",
+     true
+    ],
+    [
+     "が香りの花を運んだ。",
+     false
+    ]
+   ],
+   "answers": [
+    "vehicle"
+   ],
+   "clause": "A vehicle carried scented flowers",
+   "choice": "乗り物",
+   "wrong": [
+    "周期",
+    "空",
+    "箱"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "cycle"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S53-18",
+   "lesson": 53,
+   "scene": "L53",
+   "word": "automobile",
+   "kind": "word",
+   "pos": "名",
+   "meaning": "自動車",
+   "phrases": "",
+   "example": [
+    [
+     "An ",
+     false
+    ],
+    [
+     "automobile",
+     true
+    ],
+    [
+     " passed the flower shop.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "自動車",
+     true
+    ],
+    [
+     "が花屋を通り過ぎた。",
+     false
+    ]
+   ],
+   "answers": [
+    "automobile"
+   ],
+   "clause": "An automobile passed the flower shop",
+   "choice": "自動車",
+   "wrong": [
+    "携帯電話",
+    "船",
+    "列車"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "mobile"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S53-19",
+   "lesson": 53,
+   "scene": "L53",
+   "word": "aboard",
+   "kind": "word",
+   "pos": "副",
+   "meaning": "乗って・船上に",
+   "phrases": "",
+   "example": [
+    [
+     "Passengers went ",
+     false
+    ],
+    [
+     "aboard",
+     true
+    ],
+    [
+     " with scented flowers.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "乗客は香りの花を持って",
+     false
+    ],
+    [
+     "乗った",
+     true
+    ],
+    [
+     "。",
+     false
+    ]
+   ],
+   "answers": [
+    "aboard"
+   ],
+   "clause": "Passengers went aboard with scented flowers",
+   "choice": "乗って",
+   "wrong": [
+    "海外へ",
+    "外へ",
+    "下へ"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "abroad"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S53-20",
+   "lesson": 53,
+   "scene": "L53",
+   "word": "minimize",
+   "kind": "word",
+   "pos": "動",
+   "meaning": "最小限にする",
+   "phrases": "",
+   "example": [
+    [
+     "Minimize",
+     true
+    ],
+    [
+     " strong scents in class.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "教室で強い香りを",
+     false
+    ],
+    [
+     "最小限にしなさい",
+     true
+    ],
+    [
+     "。",
+     false
+    ]
+   ],
+   "answers": [
+    "Minimize"
+   ],
+   "clause": "Minimize strong scents in class",
+   "choice": "最小限にする",
+   "wrong": [
+    "最大化する",
+    "増やす",
+    "隠す"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "maximize"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S53-21",
+   "lesson": 53,
+   "scene": "L53",
+   "word": "molecule",
+   "kind": "word",
+   "pos": "名",
+   "meaning": "分子",
+   "phrases": "",
+   "example": [
+    [
+     "A scent ",
+     false
+    ],
+    [
+     "molecule",
+     true
+    ],
+    [
+     " reaches the nose.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "香りの",
+     false
+    ],
+    [
+     "分子",
+     true
+    ],
+    [
+     "は鼻に届く。",
+     false
+    ]
+   ],
+   "answers": [
+    "molecule"
+   ],
+   "clause": "A scent molecule reaches the nose",
+   "choice": "分子",
+   "wrong": [
+    "筋肉",
+    "液体",
+    "細胞"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "muscle"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S53-22",
+   "lesson": 53,
+   "scene": "L53",
+   "word": "amusement",
+   "kind": "word",
+   "pos": "名",
+   "meaning": "楽しみ・娯楽",
+   "phrases": "",
+   "example": [
+    [
+     "The scent game gave us ",
+     false
+    ],
+    [
+     "amusement",
+     true
+    ],
+    [
+     ".",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "香りのゲームは私たちに",
+     false
+    ],
+    [
+     "楽しみ",
+     true
+    ],
+    [
+     "を与えた。",
+     false
+    ]
+   ],
+   "answers": [
+    "amusement"
+   ],
+   "clause": "The scent game gave us amusement",
+   "choice": "楽しみ",
+   "wrong": [
+    "議論",
+    "仕事",
+    "悲しみ"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "argument"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S53-23",
+   "lesson": 53,
+   "scene": "L53",
+   "word": "refresh",
+   "kind": "word",
+   "pos": "動",
+   "meaning": "さわやかにする；更新する",
+   "phrases": "",
+   "example": [
+    [
+     "Citrus scent can ",
+     false
+    ],
+    [
+     "refresh",
+     true
+    ],
+    [
+     " tired students.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "柑橘の香りは疲れた生徒を",
+     false
+    ],
+    [
+     "さわやかにする",
+     true
+    ],
+    [
+     "ことがある。",
+     false
+    ]
+   ],
+   "answers": [
+    "refresh"
+   ],
+   "clause": "Citrus scent can refresh tired students",
+   "choice": "さわやかにする",
+   "wrong": [
+    "反映する",
+    "疲れさせる",
+    "消す"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "reflect"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S53-24",
+   "lesson": 53,
+   "scene": "L53",
+   "word": "resume",
+   "kind": "word",
+   "pos": "動",
+   "meaning": "再開する",
+   "phrases": "",
+   "example": [
+    [
+     "She ",
+     false
+    ],
+    [
+     "resumed",
+     true
+    ],
+    [
+     " smelling the flower.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "彼女は花をかぐことを",
+     false
+    ],
+    [
+     "再開した",
+     true
+    ],
+    [
+     "。",
+     false
+    ]
+   ],
+   "answers": [
+    "resumed"
+   ],
+   "clause": "She resumed smelling the flower",
+   "choice": "再開する",
+   "wrong": [
+    "仮定する",
+    "楽しむ",
+    "終える"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "assume"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S53-25",
+   "lesson": 53,
+   "scene": "L53",
+   "word": "district",
+   "kind": "word",
+   "pos": "名",
+   "meaning": "地区・地域",
+   "phrases": "",
+   "example": [
+    [
+     "The flower ",
+     false
+    ],
+    [
+     "district",
+     true
+    ],
+    [
+     " smelled sweet.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "花の",
+     false
+    ],
+    [
+     "地区",
+     true
+    ],
+    [
+     "は甘く香った。",
+     false
+    ]
+   ],
+   "answers": [
+    "district"
+   ],
+   "clause": "The flower district smelled sweet",
+   "choice": "地区",
+   "wrong": [
+    "砂漠",
+    "都市",
+    "国"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "desert"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S53-26",
+   "lesson": 53,
+   "scene": "L53",
+   "word": "sensible",
+   "kind": "word",
+   "pos": "形",
+   "meaning": "分別のある・賢明な",
+   "phrases": "",
+   "example": [
+    [
+     "A ",
+     false
+    ],
+    [
+     "sensible",
+     true
+    ],
+    [
+     " person tests scents carefully.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "分別のある",
+     true
+    ],
+    [
+     "人は香りを注意深く試す。",
+     false
+    ]
+   ],
+   "answers": [
+    "sensible"
+   ],
+   "clause": "A sensible person tests scents carefully",
+   "choice": "分別のある",
+   "wrong": [
+    "敏感な",
+    "静かな",
+    "愚かな"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "sensitive"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S53-27",
+   "lesson": 53,
+   "scene": "L53",
+   "word": "nonsense",
+   "kind": "word",
+   "pos": "名",
+   "meaning": "無意味・ばかげたこと",
+   "phrases": "",
+   "example": [
+    [
+     "That scent claim is ",
+     false
+    ],
+    [
+     "nonsense",
+     true
+    ],
+    [
+     ".",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "その香りの主張は",
+     false
+    ],
+    [
+     "無意味",
+     true
+    ],
+    [
+     "だ。",
+     false
+    ]
+   ],
+   "answers": [
+    "nonsense"
+   ],
+   "clause": "That scent claim is nonsense",
+   "choice": "無意味",
+   "wrong": [
+    "無実",
+    "真実",
+    "言葉"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "innocence"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S53-28",
+   "lesson": 53,
+   "scene": "L53",
+   "word": "drift",
+   "kind": "word",
+   "pos": "動",
+   "meaning": "漂う・流れる",
+   "phrases": "",
+   "example": [
+    [
+     "Scent ",
+     false
+    ],
+    [
+     "drifted",
+     true
+    ],
+    [
+     " through the room.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "香りは部屋の中を",
+     false
+    ],
+    [
+     "漂った",
+     true
+    ],
+    [
+     "。",
+     false
+    ]
+   ],
+   "answers": [
+    "drifted"
+   ],
+   "clause": "Scent drifted through the room",
+   "choice": "漂う",
+   "wrong": [
+    "持ち上げる",
+    "現れる",
+    "残る"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "lift"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S53-29",
+   "lesson": 53,
+   "scene": "L53",
+   "word": "swing",
+   "kind": "word",
+   "pos": "動",
+   "meaning": "揺れる；振る",
+   "phrases": "",
+   "example": [
+    [
+     "Branches ",
+     false
+    ],
+    [
+     "swing",
+     true
+    ],
+    [
+     " in scented wind.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "枝は香りの風に",
+     false
+    ],
+    [
+     "揺れる",
+     true
+    ],
+    [
+     "。",
+     false
+    ]
+   ],
+   "answers": [
+    "swing"
+   ],
+   "clause": "Branches swing in scented wind",
+   "choice": "揺れる",
+   "wrong": [
+    "歌う",
+    "落ちる",
+    "止まる"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "sing"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
    "id": "S54-01",
    "lesson": 54,
    "scene": "L54",
@@ -52739,7 +92465,7 @@ var DECK = {
    "wrong": [
     "正しい",
     "強い",
-    "特別な"
+    "遠い"
    ],
    "wrongTypes": [
     {
@@ -53345,14 +93071,14 @@ var DECK = {
    "clause": "I remember the smell of my grandmother's kitchen",
    "choice": "覚えている",
    "wrong": [
-    "思い出させる",
+    "残る",
     "懐かしむ",
     "知る"
    ],
    "wrongTypes": [
     {
      "type": "形",
-     "note": "remind"
+     "note": "remain"
     },
     {
      "type": "文脈",
@@ -53473,6 +93199,874 @@ var DECK = {
     {
      "type": "形",
      "note": "movement"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S54-14",
+   "lesson": 54,
+   "scene": "L54",
+   "word": "administer",
+   "kind": "word",
+   "pos": "動",
+   "meaning": "管理する；投与する",
+   "phrases": "",
+   "example": [
+    [
+     "Staff ",
+     false
+    ],
+    [
+     "administer",
+     true
+    ],
+    [
+     " the scent program carefully.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "職員は香りのプログラムを注意深く",
+     false
+    ],
+    [
+     "管理する",
+     true
+    ],
+    [
+     "。",
+     false
+    ]
+   ],
+   "answers": [
+    "administer"
+   ],
+   "clause": "Staff administer the scent program carefully",
+   "choice": "管理する",
+   "wrong": [
+    "称賛する",
+    "止める",
+    "教える"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "admire"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S54-15",
+   "lesson": 54,
+   "scene": "L54",
+   "word": "supervise",
+   "kind": "word",
+   "pos": "動",
+   "meaning": "監督する",
+   "phrases": "",
+   "example": [
+    [
+     "Teachers ",
+     false
+    ],
+    [
+     "supervise",
+     true
+    ],
+    [
+     " scent experiments.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "教師は香りの実験を",
+     false
+    ],
+    [
+     "監督する",
+     true
+    ],
+    [
+     "。",
+     false
+    ]
+   ],
+   "answers": [
+    "supervise"
+   ],
+   "clause": "Teachers supervise scent experiments",
+   "choice": "監督する",
+   "wrong": [
+    "驚かせる",
+    "参加する",
+    "離れる"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "surprise"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S54-16",
+   "lesson": 54,
+   "scene": "L54",
+   "word": "confront",
+   "kind": "word",
+   "pos": "動",
+   "meaning": "直面する・立ち向かう",
+   "phrases": "",
+   "example": [
+    [
+     "Patients ",
+     false
+    ],
+    [
+     "confront",
+     true
+    ],
+    [
+     " lost memories.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "患者は失われた記憶に",
+     false
+    ],
+    [
+     "直面する",
+     true
+    ],
+    [
+     "。",
+     false
+    ]
+   ],
+   "answers": [
+    "confront"
+   ],
+   "clause": "Patients confront lost memories",
+   "choice": "直面する",
+   "wrong": [
+    "確認する",
+    "避ける",
+    "逃げる"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "confirm"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S54-17",
+   "lesson": 54,
+   "scene": "L54",
+   "word": "counter",
+   "kind": "word",
+   "pos": "名",
+   "meaning": "カウンター；反撃",
+   "phrases": "",
+   "example": [
+    [
+     "A scent ",
+     false
+    ],
+    [
+     "counter",
+     true
+    ],
+    [
+     " stood in the shop.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "香りの",
+     false
+    ],
+    [
+     "カウンター",
+     true
+    ],
+    [
+     "が店にあった。",
+     false
+    ]
+   ],
+   "answers": [
+    "counter"
+   ],
+   "clause": "A scent counter stood in the shop",
+   "choice": "カウンター",
+   "wrong": [
+    "国",
+    "棚",
+    "扉"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "country"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S54-18",
+   "lesson": 54,
+   "scene": "L54",
+   "word": "reverse",
+   "kind": "word",
+   "pos": "動",
+   "meaning": "逆にする・反転する",
+   "phrases": "",
+   "example": [
+    [
+     "They ",
+     false
+    ],
+    [
+     "reverse",
+     true
+    ],
+    [
+     " the scent order in tests.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "彼らはテストで香りの順序を",
+     false
+    ],
+    [
+     "逆にする",
+     true
+    ],
+    [
+     "。",
+     false
+    ]
+   ],
+   "answers": [
+    "reverse"
+   ],
+   "clause": "They reverse the scent order in tests",
+   "choice": "逆にする",
+   "wrong": [
+    "見直す",
+    "数える",
+    "続ける"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "review"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S54-19",
+   "lesson": 54,
+   "scene": "L54",
+   "word": "rebel",
+   "kind": "word",
+   "pos": "動",
+   "meaning": "反抗する",
+   "phrases": "",
+   "example": [
+    [
+     "Teens may ",
+     false
+    ],
+    [
+     "rebel",
+     true
+    ],
+    [
+     " against strong scents.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "十代は強い香りに",
+     false
+    ],
+    [
+     "反抗する",
+     true
+    ],
+    [
+     "ことがある。",
+     false
+    ]
+   ],
+   "answers": [
+    "rebel"
+   ],
+   "clause": "Teens may rebel against strong scents",
+   "choice": "反抗する",
+   "wrong": [
+    "明かす",
+    "従う",
+    "眠る"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "reveal"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S54-20",
+   "lesson": 54,
+   "scene": "L54",
+   "word": "revolt",
+   "kind": "word",
+   "pos": "名",
+   "meaning": "反乱・反抗",
+   "phrases": "",
+   "example": [
+    [
+     "A ",
+     false
+    ],
+    [
+     "revolt",
+     true
+    ],
+    [
+     " began over perfume rules.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "香水規則をめぐり",
+     false
+    ],
+    [
+     "反乱",
+     true
+    ],
+    [
+     "が始まった。",
+     false
+    ]
+   ],
+   "answers": [
+    "revolt"
+   ],
+   "clause": "A revolt began over perfume rules",
+   "choice": "反乱",
+   "wrong": [
+    "結果",
+    "平和",
+    "会議"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "result"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S54-21",
+   "lesson": 54,
+   "scene": "L54",
+   "word": "scope",
+   "kind": "word",
+   "pos": "名",
+   "meaning": "範囲；視野",
+   "phrases": "",
+   "example": [
+    [
+     "The ",
+     false
+    ],
+    [
+     "scope",
+     true
+    ],
+    [
+     " of scent memory is wide.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "香り記憶の",
+     false
+    ],
+    [
+     "範囲",
+     true
+    ],
+    [
+     "は広い。",
+     false
+    ]
+   ],
+   "answers": [
+    "scope"
+   ],
+   "clause": "The scope of scent memory is wide",
+   "choice": "範囲",
+   "wrong": [
+    "希望",
+    "限界",
+    "中心"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "hope"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S54-22",
+   "lesson": 54,
+   "scene": "L54",
+   "word": "sphere",
+   "kind": "word",
+   "pos": "名",
+   "meaning": "球；領域",
+   "phrases": "",
+   "example": [
+    [
+     "A glass ",
+     false
+    ],
+    [
+     "sphere",
+     true
+    ],
+    [
+     " contains scented oil.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "ガラスの",
+     false
+    ],
+    [
+     "球",
+     true
+    ],
+    [
+     "は香りの油を含む。",
+     false
+    ]
+   ],
+   "answers": [
+    "sphere"
+   ],
+   "clause": "A glass sphere contains scented oil",
+   "choice": "球",
+   "wrong": [
+    "槍",
+    "箱",
+    "円"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "spear"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S54-23",
+   "lesson": 54,
+   "scene": "L54",
+   "word": "hemisphere",
+   "kind": "word",
+   "pos": "名",
+   "meaning": "半球",
+   "phrases": "",
+   "example": [
+    [
+     "Flowers bloom differently in each ",
+     false
+    ],
+    [
+     "hemisphere",
+     true
+    ],
+    [
+     ".",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "花は",
+     false
+    ],
+    [
+     "半球",
+     true
+    ],
+    [
+     "ごとに異なって咲く。",
+     false
+    ]
+   ],
+   "answers": [
+    "hemisphere"
+   ],
+   "clause": "Flowers bloom differently in each hemisphere",
+   "choice": "半球",
+   "wrong": [
+    "雰囲気",
+    "地球",
+    "地域"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "atmosphere"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S54-24",
+   "lesson": 54,
+   "scene": "L54",
+   "word": "remind",
+   "kind": "word",
+   "pos": "動",
+   "meaning": "思い出させる",
+   "phrases": "",
+   "example": [
+    [
+     "Lavender ",
+     false
+    ],
+    [
+     "reminds",
+     true
+    ],
+    [
+     " me of my grandmother.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "ラベンダーは私に祖母を",
+     false
+    ],
+    [
+     "思い出させる",
+     true
+    ],
+    [
+     "。",
+     false
+    ]
+   ],
+   "answers": [
+    "reminds"
+   ],
+   "clause": "Lavender reminds me of my grandmother",
+   "choice": "思い出させる",
+   "wrong": [
+    "見つける",
+    "忘れさせる",
+    "笑わせる"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "find"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S54-25",
+   "lesson": 54,
+   "scene": "L54",
+   "word": "token",
+   "kind": "word",
+   "pos": "名",
+   "meaning": "しるし；記念品",
+   "phrases": "",
+   "example": [
+    [
+     "A scented ribbon was a ",
+     false
+    ],
+    [
+     "token",
+     true
+    ],
+    [
+     " of love.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "香りのリボンは愛の",
+     false
+    ],
+    [
+     "しるし",
+     true
+    ],
+    [
+     "だった。",
+     false
+    ]
+   ],
+   "answers": [
+    "token"
+   ],
+   "clause": "A scented ribbon was a token of love",
+   "choice": "しるし",
+   "wrong": [
+    "タオル",
+    "鍵",
+    "手紙"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "towel"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S54-26",
+   "lesson": 54,
+   "scene": "L54",
+   "word": "briefly",
+   "kind": "word",
+   "pos": "副",
+   "meaning": "短く・簡単に",
+   "phrases": "",
+   "example": [
+    [
+     "She spoke ",
+     false
+    ],
+    [
+     "briefly",
+     true
+    ],
+    [
+     " about the rose.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "彼女はバラについて",
+     false
+    ],
+    [
+     "短く",
+     true
+    ],
+    [
+     "話した。",
+     false
+    ]
+   ],
+   "answers": [
+    "briefly"
+   ],
+   "clause": "She spoke briefly about the rose",
+   "choice": "短く",
+   "wrong": [
+    "明るく",
+    "長く",
+    "静かに"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "brightly"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S54-27",
+   "lesson": 54,
+   "scene": "L54",
+   "word": "temporary",
+   "kind": "word",
+   "pos": "形",
+   "meaning": "一時的な",
+   "phrases": "",
+   "example": [
+    [
+     "Scent memory can be ",
+     false
+    ],
+    [
+     "temporary",
+     true
+    ],
+    [
+     ".",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "香りの記憶は",
+     false
+    ],
+    [
+     "一時的",
+     true
+    ],
+    [
+     "なことがある。",
+     false
+    ]
+   ],
+   "answers": [
+    "temporary"
+   ],
+   "clause": "Scent memory can be temporary",
+   "choice": "一時的な",
+   "wrong": [
+    "現代の",
+    "永遠の",
+    "大きい"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "contemporary"
     },
     {
      "type": "文脈",
@@ -53653,7 +94247,7 @@ var DECK = {
    "wrong": [
     "出版の",
     "大きな",
-    "私的な"
+    "狭い"
    ],
    "wrongTypes": [
     {
@@ -54469,6 +95063,892 @@ var DECK = {
    ]
   },
   {
+   "id": "S55-17",
+   "lesson": 55,
+   "scene": "L55",
+   "word": "landscape",
+   "kind": "word",
+   "pos": "名",
+   "meaning": "風景・景観",
+   "phrases": "",
+   "example": [
+    [
+     "The ",
+     false
+    ],
+    [
+     "landscape",
+     true
+    ],
+    [
+     " looked magical at dusk.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "風景",
+     true
+    ],
+    [
+     "は夕暮れに魔法のように見えた。",
+     false
+    ]
+   ],
+   "answers": [
+    "landscape"
+   ],
+   "clause": "The landscape looked magical at dusk",
+   "choice": "風景",
+   "wrong": [
+    "逃走",
+    "空",
+    "海"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "escape"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S55-18",
+   "lesson": 55,
+   "scene": "L55",
+   "word": "scene",
+   "kind": "word",
+   "pos": "名",
+   "meaning": "場面・光景",
+   "phrases": "",
+   "example": [
+    [
+     "The fairy ",
+     false
+    ],
+    [
+     "scene",
+     true
+    ],
+    [
+     " amazed readers.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "妖精の",
+     false
+    ],
+    [
+     "場面",
+     true
+    ],
+    [
+     "は読者を驚かせた。",
+     false
+    ]
+   ],
+   "answers": [
+    "scene"
+   ],
+   "clause": "The fairy scene amazed readers",
+   "choice": "場面",
+   "wrong": [
+    "科学",
+    "庭",
+    "話"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "science"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S55-19",
+   "lesson": 55,
+   "scene": "L55",
+   "word": "private",
+   "kind": "word",
+   "pos": "形",
+   "meaning": "私的な・個人の",
+   "phrases": "",
+   "example": [
+    [
+     "A ",
+     false
+    ],
+    [
+     "private",
+     true
+    ],
+    [
+     " garden hid the fairies.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "私的な",
+     true
+    ],
+    [
+     "庭が妖精を隠した。",
+     false
+    ]
+   ],
+   "answers": [
+    "private"
+   ],
+   "clause": "A private garden hid the fairies",
+   "choice": "私的な",
+   "wrong": [
+    "静かな",
+    "危険な",
+    "高価な"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "quiet"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S55-20",
+   "lesson": 55,
+   "scene": "L55",
+   "word": "authentic",
+   "kind": "word",
+   "pos": "形",
+   "meaning": "本物の・真正の",
+   "phrases": "",
+   "example": [
+    [
+     "Was the photo ",
+     false
+    ],
+    [
+     "authentic",
+     true
+    ],
+    [
+     "?",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "写真は",
+     false
+    ],
+    [
+     "本物",
+     true
+    ],
+    [
+     "だったか。",
+     false
+    ]
+   ],
+   "answers": [
+    "authentic"
+   ],
+   "clause": "Was the photo authentic",
+   "choice": "本物の",
+   "wrong": [
+    "運動の",
+    "高い",
+    "安い"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "athletic"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S55-21",
+   "lesson": 55,
+   "scene": "L55",
+   "word": "fancy",
+   "kind": "word",
+   "pos": "形",
+   "meaning": "凝った；空想の",
+   "phrases": "",
+   "example": [
+    [
+     "Fancy",
+     true
+    ],
+    [
+     " wings decorated the fairies.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "凝った",
+     true
+    ],
+    [
+     "翼が妖精を飾った。",
+     false
+    ]
+   ],
+   "answers": [
+    "Fancy"
+   ],
+   "clause": "Fancy wings decorated the fairies",
+   "choice": "凝った",
+   "wrong": [
+    "かすかな",
+    "軽い",
+    "現実の"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "faint"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S55-22",
+   "lesson": 55,
+   "scene": "L55",
+   "word": "sophisticated",
+   "kind": "word",
+   "pos": "形",
+   "meaning": "洗練された・高度な",
+   "phrases": "",
+   "example": [
+    [
+     "A ",
+     false
+    ],
+    [
+     "sophisticated",
+     true
+    ],
+    [
+     " camera took the photo.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "高度な",
+     true
+    ],
+    [
+     "カメラが写真を撮った。",
+     false
+    ]
+   ],
+   "answers": [
+    "sophisticated"
+   ],
+   "clause": "A sophisticated camera took the photo",
+   "choice": "洗練された",
+   "wrong": [
+    "献身的な",
+    "古い",
+    "単純な"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "dedicated"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S55-23",
+   "lesson": 55,
+   "scene": "L55",
+   "word": "refine",
+   "kind": "word",
+   "pos": "動",
+   "meaning": "洗練する；精製する",
+   "phrases": "",
+   "example": [
+    [
+     "She ",
+     false
+    ],
+    [
+     "refined",
+     true
+    ],
+    [
+     " the fairy drawing.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "彼女は妖精の絵を",
+     false
+    ],
+    [
+     "洗練した",
+     true
+    ],
+    [
+     "。",
+     false
+    ]
+   ],
+   "answers": [
+    "refined"
+   ],
+   "clause": "She refined the fairy drawing",
+   "choice": "洗練する",
+   "wrong": [
+    "定義する",
+    "売る",
+    "壊す"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "define"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S55-24",
+   "lesson": 55,
+   "scene": "L55",
+   "word": "outstanding",
+   "kind": "word",
+   "pos": "形",
+   "meaning": "際立った；未払いの",
+   "phrases": "",
+   "example": [
+    [
+     "An ",
+     false
+    ],
+    [
+     "outstanding",
+     true
+    ],
+    [
+     " photo spread worldwide.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "際立った",
+     true
+    ],
+    [
+     "写真が世界に広がった。",
+     false
+    ]
+   ],
+   "answers": [
+    "outstanding"
+   ],
+   "clause": "An outstanding photo spread worldwide",
+   "choice": "際立った",
+   "wrong": [
+    "立ったままの",
+    "強い",
+    "弱い"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "standing"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S55-25",
+   "lesson": 55,
+   "scene": "L55",
+   "word": "trait",
+   "kind": "word",
+   "pos": "名",
+   "meaning": "特徴・特性",
+   "phrases": "",
+   "example": [
+    [
+     "Wings were a fairy ",
+     false
+    ],
+    [
+     "trait",
+     true
+    ],
+    [
+     ".",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "翼は妖精の",
+     false
+    ],
+    [
+     "特徴",
+     true
+    ],
+    [
+     "だった。",
+     false
+    ]
+   ],
+   "answers": [
+    "trait"
+   ],
+   "clause": "Wings were a fairy trait",
+   "choice": "特徴",
+   "wrong": [
+    "列車",
+    "色",
+    "名前"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "train"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S55-26",
+   "lesson": 55,
+   "scene": "L55",
+   "word": "attribute",
+   "kind": "word",
+   "pos": "名",
+   "meaning": "属性・特質",
+   "phrases": "",
+   "example": [
+    [
+     "Beauty was an ",
+     false
+    ],
+    [
+     "attribute",
+     true
+    ],
+    [
+     " of fairies.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "美しさは妖精の",
+     false
+    ],
+    [
+     "属性",
+     true
+    ],
+    [
+     "だった。",
+     false
+    ]
+   ],
+   "answers": [
+    "attribute"
+   ],
+   "clause": "Beauty was an attribute of fairies",
+   "choice": "属性",
+   "wrong": [
+    "賛辞",
+    "笑顔",
+    "欠点"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "tribute"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S55-27",
+   "lesson": 55,
+   "scene": "L55",
+   "word": "profile",
+   "kind": "word",
+   "pos": "名",
+   "meaning": "横顔；人物像",
+   "phrases": "",
+   "example": [
+    [
+     "The fairy ",
+     false
+    ],
+    [
+     "profile",
+     true
+    ],
+    [
+     " looked human.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "妖精の",
+     false
+    ],
+    [
+     "横顔",
+     true
+    ],
+    [
+     "は人間のように見えた。",
+     false
+    ]
+   ],
+   "answers": [
+    "profile"
+   ],
+   "clause": "The fairy profile looked human",
+   "choice": "横顔",
+   "wrong": [
+    "ファイル",
+    "髪",
+    "姿"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "file"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S55-28",
+   "lesson": 55,
+   "scene": "L55",
+   "word": "colony",
+   "kind": "word",
+   "pos": "名",
+   "meaning": "植民地；集団",
+   "phrases": "",
+   "example": [
+    [
+     "Settlers built a ",
+     false
+    ],
+    [
+     "colony",
+     true
+    ],
+    [
+     " near the fairy stream.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "入植者は妖精の小川近くに",
+     false
+    ],
+    [
+     "植民地",
+     true
+    ],
+    [
+     "を作った。",
+     false
+    ]
+   ],
+   "answers": [
+    "colony"
+   ],
+   "clause": "Settlers built a colony near the fairy stream",
+   "choice": "植民地",
+   "wrong": [
+    "儀式",
+    "町",
+    "家族"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "ceremony"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S55-29",
+   "lesson": 55,
+   "scene": "L55",
+   "word": "beauty",
+   "kind": "word",
+   "pos": "名",
+   "meaning": "美しさ・美",
+   "phrases": "",
+   "example": [
+    [
+     "Beauty",
+     true
+    ],
+    [
+     " made people believe in fairies.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "美しさ",
+     true
+    ],
+    [
+     "は人々に妖精を信じさせた。",
+     false
+    ]
+   ],
+   "answers": [
+    "Beauty"
+   ],
+   "clause": "Beauty made people believe in fairies",
+   "choice": "美しさ",
+   "wrong": [
+    "義務",
+    "光",
+    "醜さ"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "duty"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S55-30",
+   "lesson": 55,
+   "scene": "L55",
+   "word": "grace",
+   "kind": "word",
+   "pos": "名",
+   "meaning": "優雅さ；恵み",
+   "phrases": "",
+   "example": [
+    [
+     "Grace",
+     true
+    ],
+    [
+     " filled every fairy movement.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "優雅さ",
+     true
+    ],
+    [
+     "が妖精のあらゆる動きに満ちていた。",
+     false
+    ]
+   ],
+   "answers": [
+    "Grace"
+   ],
+   "clause": "Grace filled every fairy movement",
+   "choice": "優雅さ",
+   "wrong": [
+    "場所",
+    "速さ",
+    "力"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "place"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S55-31",
+   "lesson": 55,
+   "scene": "L55",
+   "word": "magnificent",
+   "kind": "word",
+   "pos": "形",
+   "meaning": "壮大な・すばらしい",
+   "phrases": "",
+   "example": [
+    [
+     "A ",
+     false
+    ],
+    [
+     "magnificent",
+     true
+    ],
+    [
+     " garden surrounded them.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "壮大な",
+     true
+    ],
+    [
+     "庭が彼らを囲んだ。",
+     false
+    ]
+   ],
+   "answers": [
+    "magnificent"
+   ],
+   "clause": "A magnificent garden surrounded them",
+   "choice": "壮大な",
+   "wrong": [
+    "重要な",
+    "明るい",
+    "暗い"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "significant"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
    "id": "S56-01",
    "lesson": 56,
    "scene": "L56",
@@ -54949,6 +96429,308 @@ var DECK = {
     {
      "type": "形",
      "note": "understanding"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S56-09",
+   "lesson": 56,
+   "scene": "L56",
+   "word": "rumor",
+   "kind": "word",
+   "pos": "名",
+   "meaning": "うわさ",
+   "phrases": "",
+   "example": [
+    [
+     "A ",
+     false
+    ],
+    [
+     "rumor",
+     true
+    ],
+    [
+     " spread about fairy photos.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "妖精写真の",
+     false
+    ],
+    [
+     "うわさ",
+     true
+    ],
+    [
+     "が広がった。",
+     false
+    ]
+   ],
+   "answers": [
+    "rumor"
+   ],
+   "clause": "A rumor spread about fairy photos",
+   "choice": "うわさ",
+   "wrong": [
+    "ユーモア",
+    "疑い",
+    "事実"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "humor"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S56-10",
+   "lesson": 56,
+   "scene": "L56",
+   "word": "implicit",
+   "kind": "word",
+   "pos": "形",
+   "meaning": "暗黙の・含意された",
+   "phrases": "",
+   "example": [
+    [
+     "An ",
+     false
+    ],
+    [
+     "implicit",
+     true
+    ],
+    [
+     " claim hid in the photo.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "暗黙の",
+     true
+    ],
+    [
+     "主張が写真に隠れた。",
+     false
+    ]
+   ],
+   "answers": [
+    "implicit"
+   ],
+   "clause": "An implicit claim hid in the photo",
+   "choice": "暗黙の",
+   "wrong": [
+    "明示的な",
+    "明らかな",
+    "偽の"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "explicit"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S56-11",
+   "lesson": 56,
+   "scene": "L56",
+   "word": "indication",
+   "kind": "word",
+   "pos": "名",
+   "meaning": "兆候；表示",
+   "phrases": "",
+   "example": [
+    [
+     "There was no ",
+     false
+    ],
+    [
+     "indication",
+     true
+    ],
+    [
+     " of real fairies.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "実在の妖精の",
+     false
+    ],
+    [
+     "兆候",
+     true
+    ],
+    [
+     "はなかった。",
+     false
+    ]
+   ],
+   "answers": [
+    "indication"
+   ],
+   "clause": "There was no indication of real fairies",
+   "choice": "兆候",
+   "wrong": [
+    "教育",
+    "写真",
+    "疑問"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "education"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S56-12",
+   "lesson": 56,
+   "scene": "L56",
+   "word": "faith",
+   "kind": "word",
+   "pos": "名",
+   "meaning": "信頼；信仰",
+   "phrases": "",
+   "example": [
+    [
+     "Faith",
+     true
+    ],
+    [
+     " in fairies moved readers.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "妖精への",
+     false
+    ],
+    [
+     "信頼",
+     true
+    ],
+    [
+     "は読者を動かした。",
+     false
+    ]
+   ],
+   "answers": [
+    "Faith"
+   ],
+   "clause": "Faith in fairies moved readers",
+   "choice": "信頼",
+   "wrong": [
+    "運命",
+    "希望",
+    "知識"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "fate"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S56-13",
+   "lesson": 56,
+   "scene": "L56",
+   "word": "arrest",
+   "kind": "word",
+   "pos": "動",
+   "meaning": "逮捕する",
+   "phrases": "",
+   "example": [
+    [
+     "Police did not ",
+     false
+    ],
+    [
+     "arrest",
+     true
+    ],
+    [
+     " the girls.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "警察は少女たちを",
+     false
+    ],
+    [
+     "逮捕しなかった",
+     true
+    ],
+    [
+     "。",
+     false
+    ]
+   ],
+   "answers": [
+    "arrest"
+   ],
+   "clause": "Police did not arrest the girls",
+   "choice": "逮捕する",
+   "wrong": [
+    "休む",
+    "調べる",
+    "放す"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "rest"
     },
     {
      "type": "文脈",
@@ -55891,6 +97673,978 @@ var DECK = {
    ]
   },
   {
+   "id": "S57-16",
+   "lesson": 57,
+   "scene": "L57",
+   "word": "fascinating",
+   "kind": "word",
+   "pos": "形",
+   "meaning": "魅惑的な・興味深い",
+   "phrases": "",
+   "example": [
+    [
+     "The ",
+     false
+    ],
+    [
+     "fascinating",
+     true
+    ],
+    [
+     " photos attracted crowds.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "魅惑的な",
+     true
+    ],
+    [
+     "写真は群衆を引きつけた。",
+     false
+    ]
+   ],
+   "answers": [
+    "fascinating"
+   ],
+   "clause": "The fascinating photos attracted crowds",
+   "choice": "魅惑的な",
+   "wrong": [
+    "支配的な",
+    "普通の",
+    "退屈な"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "dominant"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S57-17",
+   "lesson": 57,
+   "scene": "L57",
+   "word": "tempt",
+   "kind": "word",
+   "pos": "動",
+   "meaning": "誘惑する・引きつける",
+   "phrases": "",
+   "example": [
+    [
+     "Fame can ",
+     false
+    ],
+    [
+     "tempt",
+     true
+    ],
+    [
+     " young photographers.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "名声は若い写真家を",
+     false
+    ],
+    [
+     "誘惑する",
+     true
+    ],
+    [
+     "ことがある。",
+     false
+    ]
+   ],
+   "answers": [
+    "tempt"
+   ],
+   "clause": "Fame can tempt young photographers",
+   "choice": "誘惑する",
+   "wrong": [
+    "寺",
+    "止める",
+    "守る"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "temple"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S57-18",
+   "lesson": 57,
+   "scene": "L57",
+   "word": "ritual",
+   "kind": "word",
+   "pos": "名",
+   "meaning": "儀式",
+   "phrases": "",
+   "example": [
+    [
+     "A garden ",
+     false
+    ],
+    [
+     "ritual",
+     true
+    ],
+    [
+     " welcomed fairies.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "庭の",
+     false
+    ],
+    [
+     "儀式",
+     true
+    ],
+    [
+     "は妖精を迎えた。",
+     false
+    ]
+   ],
+   "answers": [
+    "ritual"
+   ],
+   "clause": "A garden ritual welcomed fairies",
+   "choice": "儀式",
+   "wrong": [
+    "祭り",
+    "踊り",
+    "仕事"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "festival"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S57-19",
+   "lesson": 57,
+   "scene": "L57",
+   "word": "reception",
+   "kind": "word",
+   "pos": "名",
+   "meaning": "受付；歓迎会",
+   "phrases": "",
+   "example": [
+    [
+     "Photographers waited at ",
+     false
+    ],
+    [
+     "reception",
+     true
+    ],
+    [
+     ".",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "写真家は",
+     false
+    ],
+    [
+     "受付",
+     true
+    ],
+    [
+     "で待った。",
+     false
+    ]
+   ],
+   "answers": [
+    "reception"
+   ],
+   "clause": "Photographers waited at reception",
+   "choice": "受付",
+   "wrong": [
+    "知覚",
+    "食事",
+    "出発"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "perception"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S57-20",
+   "lesson": 57,
+   "scene": "L57",
+   "word": "trial",
+   "kind": "word",
+   "pos": "名",
+   "meaning": "裁判；試み",
+   "phrases": "",
+   "example": [
+    [
+     "The ",
+     false
+    ],
+    [
+     "trial",
+     true
+    ],
+    [
+     " drew many reporters.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "裁判",
+     true
+    ],
+    [
+     "は多くの記者を引きつけた。",
+     false
+    ]
+   ],
+   "answers": [
+    "trial"
+   ],
+   "clause": "The trial drew many reporters",
+   "choice": "裁判",
+   "wrong": [
+    "旅行",
+    "群衆",
+    "結果"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "travel"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S57-21",
+   "lesson": 57,
+   "scene": "L57",
+   "word": "penalty",
+   "kind": "word",
+   "pos": "名",
+   "meaning": "罰・刑罰",
+   "phrases": "",
+   "example": [
+    [
+     "No ",
+     false
+    ],
+    [
+     "penalty",
+     true
+    ],
+    [
+     " followed the hoax.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "いたずらの後",
+     false
+    ],
+    [
+     "罰",
+     true
+    ],
+    [
+     "はなかった。",
+     false
+    ]
+   ],
+   "answers": [
+    "penalty"
+   ],
+   "clause": "No penalty followed the hoax",
+   "choice": "罰",
+   "wrong": [
+    "王族",
+    "賞",
+    "規則"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "royalty"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S57-22",
+   "lesson": 57,
+   "scene": "L57",
+   "word": "punish",
+   "kind": "word",
+   "pos": "動",
+   "meaning": "罰する",
+   "phrases": "",
+   "example": [
+    [
+     "Adults did not ",
+     false
+    ],
+    [
+     "punish",
+     true
+    ],
+    [
+     " the girls.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "大人は少女たちを",
+     false
+    ],
+    [
+     "罰しなかった",
+     true
+    ],
+    [
+     "。",
+     false
+    ]
+   ],
+   "answers": [
+    "punish"
+   ],
+   "clause": "Adults did not punish the girls",
+   "choice": "罰する",
+   "wrong": [
+    "出版する",
+    "許す",
+    "褒める"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "publish"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S57-23",
+   "lesson": 57,
+   "scene": "L57",
+   "word": "disclose",
+   "kind": "word",
+   "pos": "動",
+   "meaning": "明らかにする・開示する",
+   "phrases": "",
+   "example": [
+    [
+     "They ",
+     false
+    ],
+    [
+     "disclosed",
+     true
+    ],
+    [
+     " the trick later.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "彼らは後で仕掛けを",
+     false
+    ],
+    [
+     "明らかにした",
+     true
+    ],
+    [
+     "。",
+     false
+    ]
+   ],
+   "answers": [
+    "disclosed"
+   ],
+   "clause": "They disclosed the trick later",
+   "choice": "明らかにする",
+   "wrong": [
+    "閉じる",
+    "忘れる",
+    "捨てる"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "close"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S57-24",
+   "lesson": 57,
+   "scene": "L57",
+   "word": "enclose",
+   "kind": "word",
+   "pos": "動",
+   "meaning": "囲む；同封する",
+   "phrases": "",
+   "example": [
+    [
+     "Trees ",
+     false
+    ],
+    [
+     "enclose",
+     true
+    ],
+    [
+     " the fairy garden.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "木が妖精の庭を",
+     false
+    ],
+    [
+     "囲む",
+     true
+    ],
+    [
+     "。",
+     false
+    ]
+   ],
+   "answers": [
+    "enclose"
+   ],
+   "clause": "Trees enclose the fairy garden",
+   "choice": "囲む",
+   "wrong": [
+    "結論づける",
+    "開く",
+    "壊す"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "conclude"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S57-25",
+   "lesson": 57,
+   "scene": "L57",
+   "word": "sanctuary",
+   "kind": "word",
+   "pos": "名",
+   "meaning": "聖域；避難所",
+   "phrases": "",
+   "example": [
+    [
+     "The garden was a fairy ",
+     false
+    ],
+    [
+     "sanctuary",
+     true
+    ],
+    [
+     ".",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "庭は妖精の",
+     false
+    ],
+    [
+     "聖域",
+     true
+    ],
+    [
+     "だった。",
+     false
+    ]
+   ],
+   "answers": [
+    "sanctuary"
+   ],
+   "clause": "The garden was a fairy sanctuary",
+   "choice": "聖域",
+   "wrong": [
+    "世紀",
+    "家",
+    "危険"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "century"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S57-26",
+   "lesson": 57,
+   "scene": "L57",
+   "word": "resort",
+   "kind": "word",
+   "pos": "動",
+   "meaning": "頼る・訴える",
+   "phrases": "",
+   "example": [
+    [
+     "They ",
+     false
+    ],
+    [
+     "resorted",
+     true
+    ],
+    [
+     " to paper cutouts.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "彼らは紙の切り抜きに",
+     false
+    ],
+    [
+     "頼った",
+     true
+    ],
+    [
+     "。",
+     false
+    ]
+   ],
+   "answers": [
+    "resorted"
+   ],
+   "clause": "They resorted to paper cutouts",
+   "choice": "頼る",
+   "wrong": [
+    "報告する",
+    "避ける",
+    "逃げる"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "report"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S57-27",
+   "lesson": 57,
+   "scene": "L57",
+   "word": "relieve",
+   "kind": "word",
+   "pos": "動",
+   "meaning": "和らげる；安心させる",
+   "phrases": "",
+   "example": [
+    [
+     "Truth ",
+     false
+    ],
+    [
+     "relieved",
+     true
+    ],
+    [
+     " people's worries.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "真実は人々の心配を",
+     false
+    ],
+    [
+     "和らげた",
+     true
+    ],
+    [
+     "。",
+     false
+    ]
+   ],
+   "answers": [
+    "relieved"
+   ],
+   "clause": "Truth relieved people's worries",
+   "choice": "和らげる",
+   "wrong": [
+    "信じる",
+    "増やす",
+    "残す"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "believe"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S57-28",
+   "lesson": 57,
+   "scene": "L57",
+   "word": "desperate",
+   "kind": "word",
+   "pos": "形",
+   "meaning": "必死の・絶望的な",
+   "phrases": "",
+   "example": [
+    [
+     "Desperate",
+     true
+    ],
+    [
+     " fans sought fairy proof.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "必死の",
+     true
+    ],
+    [
+     "ファンは妖精の証拠を求めた。",
+     false
+    ]
+   ],
+   "answers": [
+    "Desperate"
+   ],
+   "clause": "Desperate fans sought fairy proof",
+   "choice": "必死の",
+   "wrong": [
+    "別々の",
+    "冷静な",
+    "満足な"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "separate"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S57-29",
+   "lesson": 57,
+   "scene": "L57",
+   "word": "grief",
+   "kind": "word",
+   "pos": "名",
+   "meaning": "悲しみ・深い悲嘆",
+   "phrases": "",
+   "example": [
+    [
+     "Grief",
+     true
+    ],
+    [
+     " spread after the hoax.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "いたずらの後、",
+     false
+    ],
+    [
+     "悲しみ",
+     true
+    ],
+    [
+     "が広がった。",
+     false
+    ]
+   ],
+   "answers": [
+    "Grief"
+   ],
+   "clause": "Grief spread after the hoax",
+   "choice": "悲しみ",
+   "wrong": [
+    "信念",
+    "笑い",
+    "怒り"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "belief"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S57-30",
+   "lesson": 57,
+   "scene": "L57",
+   "word": "unlock",
+   "kind": "word",
+   "pos": "動",
+   "meaning": "開ける；解き明かす",
+   "phrases": "",
+   "example": [
+    [
+     "She ",
+     false
+    ],
+    [
+     "unlocked",
+     true
+    ],
+    [
+     " the garden gate.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "彼女は庭の門を",
+     false
+    ],
+    [
+     "開けた",
+     true
+    ],
+    [
+     "。",
+     false
+    ]
+   ],
+   "answers": [
+    "unlocked"
+   ],
+   "clause": "She unlocked the garden gate",
+   "choice": "開ける",
+   "wrong": [
+    "鍵をかける",
+    "直す",
+    "磨く"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "lock"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S57-31",
+   "lesson": 57,
+   "scene": "L57",
+   "word": "accidentally",
+   "kind": "word",
+   "pos": "副",
+   "meaning": "偶然に；うっかり",
+   "phrases": "",
+   "example": [
+    [
+     "She ",
+     false
+    ],
+    [
+     "accidentally",
+     true
+    ],
+    [
+     " found the paper wings.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "彼女は",
+     false
+    ],
+    [
+     "偶然に",
+     true
+    ],
+    [
+     "紙の翼を見つけた。",
+     false
+    ]
+   ],
+   "answers": [
+    "accidentally"
+   ],
+   "clause": "She accidentally found the paper wings",
+   "choice": "偶然に",
+   "wrong": [
+    "意図的に",
+    "慎重に",
+    "速く"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "intentionally"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
    "id": "S58-01",
    "lesson": 58,
    "scene": "L58",
@@ -56561,6 +99315,1016 @@ var DECK = {
     {
      "type": "形",
      "note": "partial"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S58-12",
+   "lesson": 58,
+   "scene": "L58",
+   "word": "mill",
+   "kind": "word",
+   "pos": "名",
+   "meaning": "工場；粉ひき場",
+   "phrases": "",
+   "example": [
+    [
+     "The old ",
+     false
+    ],
+    [
+     "mill",
+     true
+    ],
+    [
+     " became a game center.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "古い",
+     false
+    ],
+    [
+     "工場",
+     true
+    ],
+    [
+     "はゲームセンターになった。",
+     false
+    ]
+   ],
+   "answers": [
+    "mill"
+   ],
+   "clause": "The old mill became a game center",
+   "choice": "工場",
+   "wrong": [
+    "丘",
+    "店",
+    "農場"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "hill"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S58-13",
+   "lesson": 58,
+   "scene": "L58",
+   "word": "grind",
+   "kind": "word",
+   "pos": "動",
+   "meaning": "すりつぶす；繰り返す",
+   "phrases": "",
+   "example": [
+    [
+     "She ",
+     false
+    ],
+    [
+     "grinds",
+     true
+    ],
+    [
+     " coffee beans every morning.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "彼女は毎朝コーヒー豆を",
+     false
+    ],
+    [
+     "すりつぶす",
+     true
+    ],
+    [
+     "。",
+     false
+    ]
+   ],
+   "answers": [
+    "grinds"
+   ],
+   "clause": "She grinds coffee beans every morning",
+   "choice": "すりつぶす",
+   "wrong": [
+    "見つける",
+    "休む",
+    "終える"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "find"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S58-14",
+   "lesson": 58,
+   "scene": "L58",
+   "word": "assemble",
+   "kind": "word",
+   "pos": "動",
+   "meaning": "組み立てる；集まる",
+   "phrases": "",
+   "example": [
+    [
+     "Teams ",
+     false
+    ],
+    [
+     "assemble",
+     true
+    ],
+    [
+     " a robot for points.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "チームはポイントのためにロボットを",
+     false
+    ],
+    [
+     "組み立てる",
+     true
+    ],
+    [
+     "。",
+     false
+    ]
+   ],
+   "answers": [
+    "assemble"
+   ],
+   "clause": "Teams assemble a robot for points",
+   "choice": "組み立てる",
+   "wrong": [
+    "似ている",
+    "散らす",
+    "壊す"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "resemble"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S58-15",
+   "lesson": 58,
+   "scene": "L58",
+   "word": "trivial",
+   "kind": "word",
+   "pos": "形",
+   "meaning": "ささいな・取るに足りない",
+   "phrases": "",
+   "example": [
+    [
+     "Trivial",
+     true
+    ],
+    [
+     " tasks earn small points.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "ささいな",
+     true
+    ],
+    [
+     "課題は小さいポイントを得る。",
+     false
+    ]
+   ],
+   "answers": [
+    "Trivial"
+   ],
+   "clause": "Trivial tasks earn small points",
+   "choice": "ささいな",
+   "wrong": [
+    "試験の",
+    "重要な",
+    "重い"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "trial"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S58-16",
+   "lesson": 58,
+   "scene": "L58",
+   "word": "luxury",
+   "kind": "word",
+   "pos": "名",
+   "meaning": "贅沢；高級品",
+   "phrases": "",
+   "example": [
+    [
+     "A hot bath is a small ",
+     false
+    ],
+    [
+     "luxury",
+     true
+    ],
+    [
+     ".",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "温かい風呂は小さな",
+     false
+    ],
+    [
+     "贅沢",
+     true
+    ],
+    [
+     "だ。",
+     false
+    ]
+   ],
+   "answers": [
+    "luxury"
+   ],
+   "clause": "A hot bath is a small luxury",
+   "choice": "贅沢",
+   "wrong": [
+    "歴史",
+    "必要品",
+    "遊び"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "history"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S58-17",
+   "lesson": 58,
+   "scene": "L58",
+   "word": "prosperity",
+   "kind": "word",
+   "pos": "名",
+   "meaning": "繁栄・豊かさ",
+   "phrases": "",
+   "example": [
+    [
+     "Prosperity",
+     true
+    ],
+    [
+     " looks like a high game score.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "繁栄",
+     true
+    ],
+    [
+     "は高いゲーム得点のように見える。",
+     false
+    ]
+   ],
+   "answers": [
+    "Prosperity"
+   ],
+   "clause": "Prosperity looks like a high game score",
+   "choice": "繁栄",
+   "wrong": [
+    "財産",
+    "貧困",
+    "健康"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "property"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S58-18",
+   "lesson": 58,
+   "scene": "L58",
+   "word": "inner",
+   "kind": "word",
+   "pos": "形",
+   "meaning": "内側の；内面の",
+   "phrases": "",
+   "example": [
+    [
+     "The ",
+     false
+    ],
+    [
+     "inner",
+     true
+    ],
+    [
+     " room stored game prizes.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "内側の",
+     true
+    ],
+    [
+     "部屋はゲームの賞品を保管した。",
+     false
+    ]
+   ],
+   "answers": [
+    "inner"
+   ],
+   "clause": "The inner room stored game prizes",
+   "choice": "内側の",
+   "wrong": [
+    "薄い",
+    "外側の",
+    "大きな"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "thin"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S58-19",
+   "lesson": 58,
+   "scene": "L58",
+   "word": "interior",
+   "kind": "word",
+   "pos": "名",
+   "meaning": "内部；内装",
+   "phrases": "",
+   "example": [
+    [
+     "The ",
+     false
+    ],
+    [
+     "interior",
+     true
+    ],
+    [
+     " of the game room was bright.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "ゲーム部屋の",
+     false
+    ],
+    [
+     "内部",
+     true
+    ],
+    [
+     "は明るかった。",
+     false
+    ]
+   ],
+   "answers": [
+    "interior"
+   ],
+   "clause": "The interior of the game room was bright",
+   "choice": "内部",
+   "wrong": [
+    "先輩",
+    "外側",
+    "表面"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "senior"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S58-20",
+   "lesson": 58,
+   "scene": "L58",
+   "word": "pension",
+   "kind": "word",
+   "pos": "名",
+   "meaning": "年金",
+   "phrases": "",
+   "example": [
+    [
+     "A ",
+     false
+    ],
+    [
+     "pension",
+     true
+    ],
+    [
+     " is not a game reward.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "年金",
+     true
+    ],
+    [
+     "はゲームの報酬ではない。",
+     false
+    ]
+   ],
+   "answers": [
+    "pension"
+   ],
+   "clause": "A pension is not a game reward",
+   "choice": "年金",
+   "wrong": [
+    "緊張",
+    "給料",
+    "税金"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "tension"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S58-21",
+   "lesson": 58,
+   "scene": "L58",
+   "word": "revenue",
+   "kind": "word",
+   "pos": "名",
+   "meaning": "収入・収益",
+   "phrases": "",
+   "example": [
+    [
+     "App ",
+     false
+    ],
+    [
+     "revenue",
+     true
+    ],
+    [
+     " rose with points.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "アプリの",
+     false
+    ],
+    [
+     "収益",
+     true
+    ],
+    [
+     "はポイントで上がった。",
+     false
+    ]
+   ],
+   "answers": [
+    "revenue"
+   ],
+   "clause": "App revenue rose with points",
+   "choice": "収入",
+   "wrong": [
+    "復讐",
+    "費用",
+    "利益"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "revenge"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S58-22",
+   "lesson": 58,
+   "scene": "L58",
+   "word": "surplus",
+   "kind": "word",
+   "pos": "名",
+   "meaning": "余り・余剰",
+   "phrases": "",
+   "example": [
+    [
+     "A point ",
+     false
+    ],
+    [
+     "surplus",
+     true
+    ],
+    [
+     " gave her a bonus.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "ポイントの",
+     false
+    ],
+    [
+     "余り",
+     true
+    ],
+    [
+     "は彼女にボーナスを与えた。",
+     false
+    ]
+   ],
+   "answers": [
+    "surplus"
+   ],
+   "clause": "A point surplus gave her a bonus",
+   "choice": "余り",
+   "wrong": [
+    "地面",
+    "損失",
+    "全体"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "surface"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S58-23",
+   "lesson": 58,
+   "scene": "L58",
+   "word": "deficit",
+   "kind": "word",
+   "pos": "名",
+   "meaning": "不足；赤字",
+   "phrases": "",
+   "example": [
+    [
+     "A point ",
+     false
+    ],
+    [
+     "deficit",
+     true
+    ],
+    [
+     " made her walk more.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "ポイントの",
+     false
+    ],
+    [
+     "不足",
+     true
+    ],
+    [
+     "は彼女をもっと歩かせた。",
+     false
+    ]
+   ],
+   "answers": [
+    "deficit"
+   ],
+   "clause": "A point deficit made her walk more",
+   "choice": "不足",
+   "wrong": [
+    "恩恵",
+    "貯金",
+    "平均"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "benefit"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S58-24",
+   "lesson": 58,
+   "scene": "L58",
+   "word": "margin",
+   "kind": "word",
+   "pos": "名",
+   "meaning": "余白；差",
+   "phrases": "",
+   "example": [
+    [
+     "Write your score in the ",
+     false
+    ],
+    [
+     "margin",
+     true
+    ],
+    [
+     ".",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "得点を",
+     false
+    ],
+    [
+     "余白",
+     true
+    ],
+    [
+     "に書きなさい。",
+     false
+    ]
+   ],
+   "answers": [
+    "margin"
+   ],
+   "clause": "Write your score in the margin",
+   "choice": "余白",
+   "wrong": [
+    "エンジン",
+    "中心",
+    "表"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "engine"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S58-25",
+   "lesson": 58,
+   "scene": "L58",
+   "word": "deposit",
+   "kind": "word",
+   "pos": "名",
+   "meaning": "預金；保証金",
+   "phrases": "",
+   "example": [
+    [
+     "A bank ",
+     false
+    ],
+    [
+     "deposit",
+     true
+    ],
+    [
+     " can earn points.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "銀行",
+     false
+    ],
+    [
+     "預金",
+     true
+    ],
+    [
+     "はポイントを得ることがある。",
+     false
+    ]
+   ],
+   "answers": [
+    "deposit"
+   ],
+   "clause": "A bank deposit can earn points",
+   "choice": "預金",
+   "wrong": [
+    "反対",
+    "借金",
+    "現金"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "opposite"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S58-26",
+   "lesson": 58,
+   "scene": "L58",
+   "word": "interpersonal",
+   "kind": "word",
+   "pos": "形",
+   "meaning": "対人関係の",
+   "phrases": "",
+   "example": [
+    [
+     "Interpersonal",
+     true
+    ],
+    [
+     " skills grow through games.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "対人関係の",
+     true
+    ],
+    [
+     "技能はゲームを通して育つ。",
+     false
+    ]
+   ],
+   "answers": [
+    "Interpersonal"
+   ],
+   "clause": "Interpersonal skills grow through games",
+   "choice": "対人関係の",
+   "wrong": [
+    "個人的な",
+    "機械の",
+    "自然の"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "personal"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S58-27",
+   "lesson": 58,
+   "scene": "L58",
+   "word": "personnel",
+   "kind": "word",
+   "pos": "名",
+   "meaning": "職員；人事",
+   "phrases": "",
+   "example": [
+    [
+     "Personnel",
+     true
+    ],
+    [
+     " received activity points.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "職員",
+     true
+    ],
+    [
+     "は活動ポイントを受けた。",
+     false
+    ]
+   ],
+   "answers": [
+    "Personnel"
+   ],
+   "clause": "Personnel received activity points",
+   "choice": "職員",
+   "wrong": [
+    "性格",
+    "顧客",
+    "家族"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "personality"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S58-28",
+   "lesson": 58,
+   "scene": "L58",
+   "word": "officer",
+   "kind": "word",
+   "pos": "名",
+   "meaning": "役員；警官",
+   "phrases": "",
+   "example": [
+    [
+     "An ",
+     false
+    ],
+    [
+     "officer",
+     true
+    ],
+    [
+     " tracked team points.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "役員",
+     true
+    ],
+    [
+     "はチームポイントを追った。",
+     false
+    ]
+   ],
+   "answers": [
+    "officer"
+   ],
+   "clause": "An officer tracked team points",
+   "choice": "役員",
+   "wrong": [
+    "事務所",
+    "労働者",
+    "市民"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "office"
     },
     {
      "type": "文脈",
@@ -57255,6 +101019,1008 @@ var DECK = {
    ]
   },
   {
+   "id": "S59-12",
+   "lesson": 59,
+   "scene": "L59",
+   "word": "willing",
+   "kind": "word",
+   "pos": "形",
+   "meaning": "進んで〜する・快く",
+   "phrases": "",
+   "example": [
+    [
+     "Players are ",
+     false
+    ],
+    [
+     "willing",
+     true
+    ],
+    [
+     " to walk daily.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "プレイヤーは毎日",
+     false
+    ],
+    [
+     "進んで",
+     true
+    ],
+    [
+     "歩く。",
+     false
+    ]
+   ],
+   "answers": [
+    "willing"
+   ],
+   "clause": "Players are willing to walk daily",
+   "choice": "進んで〜する",
+   "wrong": [
+    "勝っている",
+    "自由な",
+    "嫌な"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "winning"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S59-13",
+   "lesson": 59,
+   "scene": "L59",
+   "word": "reluctant",
+   "kind": "word",
+   "pos": "形",
+   "meaning": "気が進まない・しぶしぶの",
+   "phrases": "",
+   "example": [
+    [
+     "Some are ",
+     false
+    ],
+    [
+     "reluctant",
+     true
+    ],
+    [
+     " to share scores.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "得点を共有するのに",
+     false
+    ],
+    [
+     "気が進まない",
+     true
+    ],
+    [
+     "人もいる。",
+     false
+    ]
+   ],
+   "answers": [
+    "reluctant"
+   ],
+   "clause": "Some are reluctant to share scores",
+   "choice": "気が進まない",
+   "wrong": [
+    "豊富な",
+    "喜んだ",
+    "満足な"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "abundant"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S59-14",
+   "lesson": 59,
+   "scene": "L59",
+   "word": "enthusiasm",
+   "kind": "word",
+   "pos": "名",
+   "meaning": "熱意・熱狂",
+   "phrases": "",
+   "example": [
+    [
+     "Enthusiasm",
+     true
+    ],
+    [
+     " grew with daily badges.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "熱意",
+     true
+    ],
+    [
+     "は毎日のバッジで育った。",
+     false
+    ]
+   ],
+   "answers": [
+    "Enthusiasm"
+   ],
+   "clause": "Enthusiasm grew with daily badges",
+   "choice": "熱意",
+   "wrong": [
+    "博物館",
+    "退屈",
+    "恐れ"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "museum"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S59-15",
+   "lesson": 59,
+   "scene": "L59",
+   "word": "passion",
+   "kind": "word",
+   "pos": "名",
+   "meaning": "情熱・熱愛",
+   "phrases": "",
+   "example": [
+    [
+     "Her ",
+     false
+    ],
+    [
+     "passion",
+     true
+    ],
+    [
+     " was collecting badges.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "彼女の",
+     false
+    ],
+    [
+     "情熱",
+     true
+    ],
+    [
+     "はバッジ集めだった。",
+     false
+    ]
+   ],
+   "answers": [
+    "passion"
+   ],
+   "clause": "Her passion was collecting badges",
+   "choice": "情熱",
+   "wrong": [
+    "使命",
+    "仕事",
+    "冷静"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "mission"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S59-16",
+   "lesson": 59,
+   "scene": "L59",
+   "word": "ambition",
+   "kind": "word",
+   "pos": "名",
+   "meaning": "野心・大望",
+   "phrases": "",
+   "example": [
+    [
+     "Ambition",
+     true
+    ],
+    [
+     " drove point hunting.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "野心",
+     true
+    ],
+    [
+     "はポイント探しを進めた。",
+     false
+    ]
+   ],
+   "answers": [
+    "Ambition"
+   ],
+   "clause": "Ambition drove point hunting",
+   "choice": "野心",
+   "wrong": [
+    "伝統",
+    "計画",
+    "休息"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "tradition"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S59-17",
+   "lesson": 59,
+   "scene": "L59",
+   "word": "ongoing",
+   "kind": "word",
+   "pos": "形",
+   "meaning": "進行中の・継続中の",
+   "phrases": "",
+   "example": [
+    [
+     "An ",
+     false
+    ],
+    [
+     "ongoing",
+     true
+    ],
+    [
+     " challenge builds habits.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "進行中の",
+     true
+    ],
+    [
+     "挑戦は習慣を作る。",
+     false
+    ]
+   ],
+   "answers": [
+    "ongoing"
+   ],
+   "clause": "An ongoing challenge builds habits",
+   "choice": "進行中の",
+   "wrong": [
+    "長い",
+    "終わった",
+    "新しい"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "long"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S59-18",
+   "lesson": 59,
+   "scene": "L59",
+   "word": "accelerate",
+   "kind": "word",
+   "pos": "動",
+   "meaning": "加速する・早める",
+   "phrases": "",
+   "example": [
+    [
+     "Points ",
+     false
+    ],
+    [
+     "accelerate",
+     true
+    ],
+    [
+     " habit formation.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "ポイントは習慣形成を",
+     false
+    ],
+    [
+     "加速する",
+     true
+    ],
+    [
+     "。",
+     false
+    ]
+   ],
+   "answers": [
+    "accelerate"
+   ],
+   "clause": "Points accelerate habit formation",
+   "choice": "加速する",
+   "wrong": [
+    "祝う",
+    "遅らせる",
+    "止める"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "celebrate"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S59-19",
+   "lesson": 59,
+   "scene": "L59",
+   "word": "pace",
+   "kind": "word",
+   "pos": "名",
+   "meaning": "速さ・ペース",
+   "phrases": "",
+   "example": [
+    [
+     "A steady ",
+     false
+    ],
+    [
+     "pace",
+     true
+    ],
+    [
+     " beats rushing.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "安定した",
+     false
+    ],
+    [
+     "速さ",
+     true
+    ],
+    [
+     "は急ぐことに勝る。",
+     false
+    ]
+   ],
+   "answers": [
+    "pace"
+   ],
+   "clause": "A steady pace beats rushing",
+   "choice": "速さ",
+   "wrong": [
+    "場所",
+    "距離",
+    "時間"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "place"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S59-20",
+   "lesson": 59,
+   "scene": "L59",
+   "word": "prompt",
+   "kind": "word",
+   "pos": "形",
+   "meaning": "迅速な・即座の",
+   "phrases": "",
+   "example": [
+    [
+     "Prompt",
+     true
+    ],
+    [
+     " rewards encourage action.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "迅速な",
+     true
+    ],
+    [
+     "報酬は行動を促す。",
+     false
+    ]
+   ],
+   "answers": [
+    "Prompt"
+   ],
+   "clause": "Prompt rewards encourage action",
+   "choice": "迅速な",
+   "wrong": [
+    "現在の",
+    "遅い",
+    "明るい"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "present"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S59-21",
+   "lesson": 59,
+   "scene": "L59",
+   "word": "disadvantage",
+   "kind": "word",
+   "pos": "名",
+   "meaning": "不利な点・欠点",
+   "phrases": "",
+   "example": [
+    [
+     "Losing time is a ",
+     false
+    ],
+    [
+     "disadvantage",
+     true
+    ],
+    [
+     ".",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "時間を失うことは",
+     false
+    ],
+    [
+     "不利な点",
+     true
+    ],
+    [
+     "だ。",
+     false
+    ]
+   ],
+   "answers": [
+    "disadvantage"
+   ],
+   "clause": "Losing time is a disadvantage",
+   "choice": "不利な点",
+   "wrong": [
+    "不一致",
+    "決まり",
+    "利益"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "disagreement"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S59-22",
+   "lesson": 59,
+   "scene": "L59",
+   "word": "drawback",
+   "kind": "word",
+   "pos": "名",
+   "meaning": "欠点・難点",
+   "phrases": "",
+   "example": [
+    [
+     "A ",
+     false
+    ],
+    [
+     "drawback",
+     true
+    ],
+    [
+     " is lost free time.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "欠点",
+     true
+    ],
+    [
+     "は失われた自由時間だ。",
+     false
+    ]
+   ],
+   "answers": [
+    "drawback"
+   ],
+   "clause": "A drawback is lost free time",
+   "choice": "欠点",
+   "wrong": [
+    "引き分け",
+    "希望",
+    "報酬"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "draw"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S59-23",
+   "lesson": 59,
+   "scene": "L59",
+   "word": "coupon",
+   "kind": "word",
+   "pos": "名",
+   "meaning": "クーポン・割引券",
+   "phrases": "",
+   "example": [
+    [
+     "She earned a ",
+     false
+    ],
+    [
+     "coupon",
+     true
+    ],
+    [
+     " for daily walking.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "彼女は毎日の歩行で",
+     false
+    ],
+    [
+     "クーポン",
+     true
+    ],
+    [
+     "を得た。",
+     false
+    ]
+   ],
+   "answers": [
+    "coupon"
+   ],
+   "clause": "She earned a coupon for daily walking",
+   "choice": "クーポン",
+   "wrong": [
+    "協力",
+    "現金",
+    "賞"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "cooperation"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S59-24",
+   "lesson": 59,
+   "scene": "L59",
+   "word": "entitle",
+   "kind": "word",
+   "pos": "動",
+   "meaning": "権利を与える；題する",
+   "phrases": "",
+   "example": [
+    [
+     "Points ",
+     false
+    ],
+    [
+     "entitle",
+     true
+    ],
+    [
+     " users to prizes.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "ポイントは利用者に賞の",
+     false
+    ],
+    [
+     "権利を与える",
+     true
+    ],
+    [
+     "。",
+     false
+    ]
+   ],
+   "answers": [
+    "entitle"
+   ],
+   "clause": "Points entitle users to prizes",
+   "choice": "権利を与える",
+   "wrong": [
+    "定住する",
+    "禁止する",
+    "払う"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "settle"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S59-25",
+   "lesson": 59,
+   "scene": "L59",
+   "word": "humble",
+   "kind": "word",
+   "pos": "形",
+   "meaning": "謙虚な；質素な",
+   "phrases": "",
+   "example": [
+    [
+     "A ",
+     false
+    ],
+    [
+     "humble",
+     true
+    ],
+    [
+     " player shares rewards.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "謙虚な",
+     true
+    ],
+    [
+     "プレイヤーは報酬を分ける。",
+     false
+    ]
+   ],
+   "answers": [
+    "humble"
+   ],
+   "clause": "A humble player shares rewards",
+   "choice": "謙虚な",
+   "wrong": [
+    "人間の",
+    "誇らしい",
+    "有名な"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "human"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S59-26",
+   "lesson": 59,
+   "scene": "L59",
+   "word": "modest",
+   "kind": "word",
+   "pos": "形",
+   "meaning": "控えめな；質素な",
+   "phrases": "",
+   "example": [
+    [
+     "Modest",
+     true
+    ],
+    [
+     " goals keep games healthy.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "控えめな",
+     true
+    ],
+    [
+     "目標はゲームを健康に保つ。",
+     false
+    ]
+   ],
+   "answers": [
+    "Modest"
+   ],
+   "clause": "Modest goals keep games healthy",
+   "choice": "控えめな",
+   "wrong": [
+    "最新の",
+    "大きな",
+    "派手な"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "latest"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S59-27",
+   "lesson": 59,
+   "scene": "L59",
+   "word": "miserable",
+   "kind": "word",
+   "pos": "形",
+   "meaning": "惨めな・悲惨な",
+   "phrases": "",
+   "example": [
+    [
+     "Miserable",
+     true
+    ],
+    [
+     " players lose motivation.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "惨めな",
+     true
+    ],
+    [
+     "プレイヤーは意欲を失う。",
+     false
+    ]
+   ],
+   "answers": [
+    "Miserable"
+   ],
+   "clause": "Miserable players lose motivation",
+   "choice": "惨めな",
+   "wrong": [
+    "快適な",
+    "幸せな",
+    "暖かい"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "comfortable"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S59-28",
+   "lesson": 59,
+   "scene": "L59",
+   "word": "inherit",
+   "kind": "word",
+   "pos": "動",
+   "meaning": "受け継ぐ；相続する",
+   "phrases": "",
+   "example": [
+    [
+     "Children ",
+     false
+    ],
+    [
+     "inherit",
+     true
+    ],
+    [
+     " gaming habits.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "子どもはゲーム習慣を",
+     false
+    ],
+    [
+     "受け継ぐ",
+     true
+    ],
+    [
+     "。",
+     false
+    ]
+   ],
+   "answers": [
+    "inherit"
+   ],
+   "clause": "Children inherit gaming habits",
+   "choice": "受け継ぐ",
+   "wrong": [
+    "展示する",
+    "捨てる",
+    "買う"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "exhibit"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
    "id": "S60-01",
    "lesson": 60,
    "scene": "L60",
@@ -57813,6 +102579,288 @@ var DECK = {
    ]
   },
   {
+   "id": "S60-10",
+   "lesson": 60,
+   "scene": "L60",
+   "word": "negative",
+   "kind": "word",
+   "pos": "形",
+   "meaning": "否定的な；負の",
+   "phrases": "",
+   "example": [
+    [
+     "Negative",
+     true
+    ],
+    [
+     " comments discourage players.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "否定的な",
+     true
+    ],
+    [
+     "コメントはプレイヤーを落胆させる。",
+     false
+    ]
+   ],
+   "answers": [
+    "Negative"
+   ],
+   "clause": "Negative comments discourage players",
+   "choice": "否定的な",
+   "wrong": [
+    "相対的な",
+    "肯定的な",
+    "中立の"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "relative"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S60-11",
+   "lesson": 60,
+   "scene": "L60",
+   "word": "fund",
+   "kind": "word",
+   "pos": "名",
+   "meaning": "資金；基金",
+   "phrases": "",
+   "example": [
+    [
+     "A ",
+     false
+    ],
+    [
+     "fund",
+     true
+    ],
+    [
+     " supports health games.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "資金",
+     true
+    ],
+    [
+     "は健康ゲームを支える。",
+     false
+    ]
+   ],
+   "answers": [
+    "fund"
+   ],
+   "clause": "A fund supports health games",
+   "choice": "資金",
+   "wrong": [
+    "土地",
+    "借金",
+    "価格"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "land"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S60-12",
+   "lesson": 60,
+   "scene": "L60",
+   "word": "invention",
+   "kind": "word",
+   "pos": "名",
+   "meaning": "発明・発明品",
+   "phrases": "",
+   "example": [
+    [
+     "Gamification is a modern ",
+     false
+    ],
+    [
+     "invention",
+     true
+    ],
+    [
+     ".",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "ゲーム化は現代の",
+     false
+    ],
+    [
+     "発明",
+     true
+    ],
+    [
+     "だ。",
+     false
+    ]
+   ],
+   "answers": [
+    "invention"
+   ],
+   "clause": "Gamification is a modern invention",
+   "choice": "発明",
+   "wrong": [
+    "意図",
+    "発見",
+    "伝統"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "intention"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S60-13",
+   "lesson": 60,
+   "scene": "L60",
+   "word": "intensive",
+   "kind": "word",
+   "pos": "形",
+   "meaning": "集中的な・徹底的な",
+   "phrases": "",
+   "example": [
+    [
+     "Intensive",
+     true
+    ],
+    [
+     " play can exhaust users.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "集中的な",
+     true
+    ],
+    [
+     "遊びは利用者を疲れさせることがある。",
+     false
+    ]
+   ],
+   "answers": [
+    "Intensive"
+   ],
+   "clause": "Intensive play can exhaust users",
+   "choice": "集中的な",
+   "wrong": [
+    "高価な",
+    "軽い",
+    "短い"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "expensive"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S60-14",
+   "lesson": 60,
+   "scene": "L60",
+   "word": "aspiration",
+   "kind": "word",
+   "pos": "名",
+   "meaning": "熱望・大志",
+   "phrases": "",
+   "example": [
+    [
+     "Aspiration",
+     true
+    ],
+    [
+     " fuels daily challenges.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "熱望",
+     true
+    ],
+    [
+     "は毎日の挑戦を進める。",
+     false
+    ]
+   ],
+   "answers": [
+    "Aspiration"
+   ],
+   "clause": "Aspiration fuels daily challenges",
+   "choice": "熱望",
+   "wrong": [
+    "呼吸",
+    "計画",
+    "満足"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "respiration"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
    "id": "S61-01",
    "lesson": 61,
    "scene": "L61",
@@ -58291,7 +103339,7 @@ var DECK = {
    "wrong": [
     "説得する",
     "記録する",
-    "隠す"
+    "測る"
    ],
    "wrongTypes": [
     {
@@ -58677,6 +103725,904 @@ var DECK = {
    ]
   },
   {
+   "id": "S61-15",
+   "lesson": 61,
+   "scene": "L61",
+   "word": "displace",
+   "kind": "word",
+   "pos": "動",
+   "meaning": "取って代わる；追い出す",
+   "phrases": "",
+   "example": [
+    [
+     "Screens may ",
+     false
+    ],
+    [
+     "displace",
+     true
+    ],
+    [
+     " printed books.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "画面は印刷本に",
+     false
+    ],
+    [
+     "取って代わる",
+     true
+    ],
+    [
+     "ことがある。",
+     false
+    ]
+   ],
+   "answers": [
+    "displace"
+   ],
+   "clause": "Screens may displace printed books",
+   "choice": "取って代わる",
+   "wrong": [
+    "置く",
+    "読む",
+    "残す"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "place"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S61-16",
+   "lesson": 61,
+   "scene": "L61",
+   "word": "substitute",
+   "kind": "word",
+   "pos": "動",
+   "meaning": "代わりに使う・置き換える",
+   "phrases": "",
+   "example": [
+    [
+     "Readers ",
+     false
+    ],
+    [
+     "substitute",
+     true
+    ],
+    [
+     " e-books for paper books.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "読者は電子書籍を紙の本の",
+     false
+    ],
+    [
+     "代わりに使う",
+     true
+    ],
+    [
+     "。",
+     false
+    ]
+   ],
+   "answers": [
+    "substitute"
+   ],
+   "clause": "Readers substitute e-books for paper books",
+   "choice": "代わりに使う",
+   "wrong": [
+    "提出する",
+    "買う",
+    "売る"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "submit"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S61-17",
+   "lesson": 61,
+   "scene": "L61",
+   "word": "agent",
+   "kind": "word",
+   "pos": "名",
+   "meaning": "代理人；作用因",
+   "phrases": "",
+   "example": [
+    [
+     "An ",
+     false
+    ],
+    [
+     "agent",
+     true
+    ],
+    [
+     " sold the book rights.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "代理人",
+     true
+    ],
+    [
+     "が本の権利を売った。",
+     false
+    ]
+   ],
+   "answers": [
+    "agent"
+   ],
+   "clause": "An agent sold the book rights",
+   "choice": "代理人",
+   "wrong": [
+    "天使",
+    "作家",
+    "読者"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "angel"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S61-18",
+   "lesson": 61,
+   "scene": "L61",
+   "word": "agency",
+   "kind": "word",
+   "pos": "名",
+   "meaning": "代理店・機関",
+   "phrases": "",
+   "example": [
+    [
+     "A literary ",
+     false
+    ],
+    [
+     "agency",
+     true
+    ],
+    [
+     " helps authors.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "文学",
+     false
+    ],
+    [
+     "代理店",
+     true
+    ],
+    [
+     "は作家を助ける。",
+     false
+    ]
+   ],
+   "answers": [
+    "agency"
+   ],
+   "clause": "A literary agency helps authors",
+   "choice": "代理店",
+   "wrong": [
+    "緊急",
+    "出版社",
+    "図書館"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "emergency"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S61-19",
+   "lesson": 61,
+   "scene": "L61",
+   "word": "adequate",
+   "kind": "word",
+   "pos": "形",
+   "meaning": "十分な・適切な",
+   "phrases": "",
+   "example": [
+    [
+     "Adequate",
+     true
+    ],
+    [
+     " light helps reading.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "十分な",
+     true
+    ],
+    [
+     "光は読書を助ける。",
+     false
+    ]
+   ],
+   "answers": [
+    "Adequate"
+   ],
+   "clause": "Adequate light helps reading",
+   "choice": "十分な",
+   "wrong": [
+    "正確な",
+    "明るい",
+    "弱い"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "accurate"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S61-20",
+   "lesson": 61,
+   "scene": "L61",
+   "word": "abundant",
+   "kind": "word",
+   "pos": "形",
+   "meaning": "豊富な・たくさんある",
+   "phrases": "",
+   "example": [
+    [
+     "Abundant",
+     true
+    ],
+    [
+     " books fill online stores.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "豊富な",
+     true
+    ],
+    [
+     "本がオンライン店を満たす。",
+     false
+    ]
+   ],
+   "answers": [
+    "Abundant"
+   ],
+   "clause": "Abundant books fill online stores",
+   "choice": "豊富な",
+   "wrong": [
+    "気が進まない",
+    "新しい",
+    "少ない"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "reluctant"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S61-21",
+   "lesson": 61,
+   "scene": "L61",
+   "word": "transition",
+   "kind": "word",
+   "pos": "名",
+   "meaning": "移行・変化",
+   "phrases": "",
+   "example": [
+    [
+     "The ",
+     false
+    ],
+    [
+     "transition",
+     true
+    ],
+    [
+     " to e-books continues.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "電子書籍への",
+     false
+    ],
+    [
+     "移行",
+     true
+    ],
+    [
+     "は続く。",
+     false
+    ]
+   ],
+   "answers": [
+    "transition"
+   ],
+   "clause": "The transition to e-books continues",
+   "choice": "移行",
+   "wrong": [
+    "翻訳",
+    "印刷",
+    "販売"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "translation"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S61-22",
+   "lesson": 61,
+   "scene": "L61",
+   "word": "aesthetic",
+   "kind": "word",
+   "pos": "形",
+   "meaning": "美的な・美学の",
+   "phrases": "",
+   "example": [
+    [
+     "Book design has ",
+     false
+    ],
+    [
+     "aesthetic",
+     true
+    ],
+    [
+     " value.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "本のデザインには",
+     false
+    ],
+    [
+     "美的な",
+     true
+    ],
+    [
+     "価値がある。",
+     false
+    ]
+   ],
+   "answers": [
+    "aesthetic"
+   ],
+   "clause": "Book design has aesthetic value",
+   "choice": "美的な",
+   "wrong": [
+    "運動の",
+    "実用的な",
+    "醜い"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "athletic"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S61-23",
+   "lesson": 61,
+   "scene": "L61",
+   "word": "economics",
+   "kind": "word",
+   "pos": "名",
+   "meaning": "経済学",
+   "phrases": "",
+   "example": [
+    [
+     "Economics",
+     true
+    ],
+    [
+     " explains book prices.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "経済学",
+     true
+    ],
+    [
+     "は本の価格を説明する。",
+     false
+    ]
+   ],
+   "answers": [
+    "Economics"
+   ],
+   "clause": "Economics explains book prices",
+   "choice": "経済学",
+   "wrong": [
+    "電子工学",
+    "歴史",
+    "文学"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "electronics"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S61-24",
+   "lesson": 61,
+   "scene": "L61",
+   "word": "Christian",
+   "kind": "word",
+   "pos": "名",
+   "meaning": "キリスト教徒",
+   "phrases": "",
+   "example": [
+    [
+     "A ",
+     false
+    ],
+    [
+     "Christian",
+     true
+    ],
+    [
+     " reader studied the Bible.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "キリスト教徒",
+     true
+    ],
+    [
+     "の読者は聖書を学んだ。",
+     false
+    ]
+   ],
+   "answers": [
+    "Christian"
+   ],
+   "clause": "A Christian reader studied the Bible",
+   "choice": "キリスト教徒",
+   "wrong": [
+    "質問",
+    "教師",
+    "学生"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "question"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S61-25",
+   "lesson": 61,
+   "scene": "L61",
+   "word": "solid",
+   "kind": "word",
+   "pos": "形",
+   "meaning": "固体の；しっかりした",
+   "phrases": "",
+   "example": [
+    [
+     "Ink becomes ",
+     false
+    ],
+    [
+     "solid",
+     true
+    ],
+    [
+     " on paper.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "インクは紙の上で",
+     false
+    ],
+    [
+     "固体",
+     true
+    ],
+    [
+     "になる。",
+     false
+    ]
+   ],
+   "answers": [
+    "solid"
+   ],
+   "clause": "Ink becomes solid on paper",
+   "choice": "固体の",
+   "wrong": [
+    "孤独な",
+    "軽い",
+    "薄い"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "solitary"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S61-26",
+   "lesson": 61,
+   "scene": "L61",
+   "word": "liquid",
+   "kind": "word",
+   "pos": "名",
+   "meaning": "液体",
+   "phrases": "",
+   "example": [
+    [
+     "The ",
+     false
+    ],
+    [
+     "liquid",
+     true
+    ],
+    [
+     " in the pen is ink.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "ペンの中の",
+     false
+    ],
+    [
+     "液体",
+     true
+    ],
+    [
+     "はインクだ。",
+     false
+    ]
+   ],
+   "answers": [
+    "liquid"
+   ],
+   "clause": "The liquid in the pen is ink",
+   "choice": "液体",
+   "wrong": [
+    "酒",
+    "気体",
+    "紙"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "liquor"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S61-27",
+   "lesson": 61,
+   "scene": "L61",
+   "word": "disguise",
+   "kind": "word",
+   "pos": "動",
+   "meaning": "変装する；偽る",
+   "phrases": "",
+   "example": [
+    [
+     "Readers ",
+     false
+    ],
+    [
+     "disguise",
+     true
+    ],
+    [
+     " themselves as characters.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "読者は登場人物に",
+     false
+    ],
+    [
+     "変装する",
+     true
+    ],
+    [
+     "。",
+     false
+    ]
+   ],
+   "answers": [
+    "disguise"
+   ],
+   "clause": "Readers disguise themselves as characters",
+   "choice": "変装する",
+   "wrong": [
+    "軽蔑する",
+    "飾る",
+    "示す"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "despise"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S61-28",
+   "lesson": 61,
+   "scene": "L61",
+   "word": "conceal",
+   "kind": "word",
+   "pos": "動",
+   "meaning": "隠す・秘密にする",
+   "phrases": "",
+   "example": [
+    [
+     "Screens ",
+     false
+    ],
+    [
+     "conceal",
+     true
+    ],
+    [
+     " page numbers.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "画面はページ番号を",
+     false
+    ],
+    [
+     "隠す",
+     true
+    ],
+    [
+     "。",
+     false
+    ]
+   ],
+   "answers": [
+    "conceal"
+   ],
+   "clause": "Screens conceal page numbers",
+   "choice": "隠す",
+   "wrong": [
+    "明かす",
+    "広げる",
+    "開く"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "reveal"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S61-29",
+   "lesson": 61,
+   "scene": "L61",
+   "word": "uncover",
+   "kind": "word",
+   "pos": "動",
+   "meaning": "明らかにする；覆いを取る",
+   "phrases": "",
+   "example": [
+    [
+     "Research ",
+     false
+    ],
+    [
+     "uncovered",
+     true
+    ],
+    [
+     " reading habits.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "研究は読書習慣を",
+     false
+    ],
+    [
+     "明らかにした",
+     true
+    ],
+    [
+     "。",
+     false
+    ]
+   ],
+   "answers": [
+    "uncovered"
+   ],
+   "clause": "Research uncovered reading habits",
+   "choice": "明らかにする",
+   "wrong": [
+    "覆う",
+    "閉じる",
+    "忘れる"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "cover"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
    "id": "S62-01",
    "lesson": 62,
    "scene": "L62",
@@ -58719,14 +104665,14 @@ var DECK = {
    "clause": "Making books by hand is an old craft",
    "choice": "工芸",
    "wrong": [
-    "下書き",
+    "いかだ",
     "遊び",
     "趣味"
    ],
    "wrongTypes": [
     {
      "type": "形",
-     "note": "draft"
+     "note": "raft"
     },
     {
      "type": "文脈",
@@ -59037,6 +104983,540 @@ var DECK = {
     {
      "type": "形",
      "note": "source"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S62-07",
+   "lesson": 62,
+   "scene": "L62",
+   "word": "sculpture",
+   "kind": "word",
+   "pos": "名",
+   "meaning": "彫刻",
+   "phrases": "",
+   "example": [
+    [
+     "A ",
+     false
+    ],
+    [
+     "sculpture",
+     true
+    ],
+    [
+     " stood in the library.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "彫刻",
+     true
+    ],
+    [
+     "が図書館にあった。",
+     false
+    ]
+   ],
+   "answers": [
+    "sculpture"
+   ],
+   "clause": "A sculpture stood in the library",
+   "choice": "彫刻",
+   "wrong": [
+    "文化",
+    "絵",
+    "本"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "culture"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S62-08",
+   "lesson": 62,
+   "scene": "L62",
+   "word": "masterpiece",
+   "kind": "word",
+   "pos": "名",
+   "meaning": "傑作",
+   "phrases": "",
+   "example": [
+    [
+     "The novel is a ",
+     false
+    ],
+    [
+     "masterpiece",
+     true
+    ],
+    [
+     ".",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "その小説は",
+     false
+    ],
+    [
+     "傑作",
+     true
+    ],
+    [
+     "だ。",
+     false
+    ]
+   ],
+   "answers": [
+    "masterpiece"
+   ],
+   "clause": "The novel is a masterpiece",
+   "choice": "傑作",
+   "wrong": [
+    "主人",
+    "失敗作",
+    "短編"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "master"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S62-09",
+   "lesson": 62,
+   "scene": "L62",
+   "word": "press",
+   "kind": "word",
+   "pos": "名",
+   "meaning": "印刷機；報道",
+   "phrases": "",
+   "example": [
+    [
+     "The ",
+     false
+    ],
+    [
+     "press",
+     true
+    ],
+    [
+     " printed many books.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "印刷機",
+     true
+    ],
+    [
+     "は多くの本を印刷した。",
+     false
+    ]
+   ],
+   "answers": [
+    "press"
+   ],
+   "clause": "The press printed many books",
+   "choice": "印刷機",
+   "wrong": [
+    "ドレス",
+    "紙",
+    "店"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "dress"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S62-10",
+   "lesson": 62,
+   "scene": "L62",
+   "word": "edit",
+   "kind": "word",
+   "pos": "動",
+   "meaning": "編集する",
+   "phrases": "",
+   "example": [
+    [
+     "Editors ",
+     false
+    ],
+    [
+     "edit",
+     true
+    ],
+    [
+     " manuscripts carefully.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "編集者は原稿を注意深く",
+     false
+    ],
+    [
+     "編集する",
+     true
+    ],
+    [
+     "。",
+     false
+    ]
+   ],
+   "answers": [
+    "edit"
+   ],
+   "clause": "Editors edit manuscripts carefully",
+   "choice": "編集する",
+   "wrong": [
+    "出る",
+    "送る",
+    "読む"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "exit"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S62-11",
+   "lesson": 62,
+   "scene": "L62",
+   "word": "revise",
+   "kind": "word",
+   "pos": "動",
+   "meaning": "修正する・改訂する",
+   "phrases": "",
+   "example": [
+    [
+     "Authors ",
+     false
+    ],
+    [
+     "revise",
+     true
+    ],
+    [
+     " drafts online.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "作家は下書きをオンラインで",
+     false
+    ],
+    [
+     "修正する",
+     true
+    ],
+    [
+     "。",
+     false
+    ]
+   ],
+   "answers": [
+    "revise"
+   ],
+   "clause": "Authors revise drafts online",
+   "choice": "修正する",
+   "wrong": [
+    "逆転する",
+    "捨てる",
+    "出版する"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "reverse"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S62-12",
+   "lesson": 62,
+   "scene": "L62",
+   "word": "draft",
+   "kind": "word",
+   "pos": "名",
+   "meaning": "下書き・草稿",
+   "phrases": "",
+   "example": [
+    [
+     "A ",
+     false
+    ],
+    [
+     "draft",
+     true
+    ],
+    [
+     " became a famous book.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "下書き",
+     true
+    ],
+    [
+     "が有名な本になった。",
+     false
+    ]
+   ],
+   "answers": [
+    "draft"
+   ],
+   "clause": "A draft became a famous book",
+   "choice": "下書き",
+   "wrong": [
+    "漂流",
+    "完成品",
+    "手紙"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "drift"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S62-13",
+   "lesson": 62,
+   "scene": "L62",
+   "word": "lazy",
+   "kind": "word",
+   "pos": "形",
+   "meaning": "怠けた；のんびりした",
+   "phrases": "",
+   "example": [
+    [
+     "A ",
+     false
+    ],
+    [
+     "lazy",
+     true
+    ],
+    [
+     " reader avoids long books.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "怠けた",
+     true
+    ],
+    [
+     "読者は長い本を避ける。",
+     false
+    ]
+   ],
+   "answers": [
+    "lazy"
+   ],
+   "clause": "A lazy reader avoids long books",
+   "choice": "怠けた",
+   "wrong": [
+    "霧の",
+    "忙しい",
+    "速い"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "hazy"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S62-14",
+   "lesson": 62,
+   "scene": "L62",
+   "word": "sole",
+   "kind": "word",
+   "pos": "形",
+   "meaning": "唯一の・ただ一つの",
+   "phrases": "",
+   "example": [
+    [
+     "The ",
+     false
+    ],
+    [
+     "sole",
+     true
+    ],
+    [
+     " copy stayed in the library.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "唯一の",
+     true
+    ],
+    [
+     "写しが図書館に残った。",
+     false
+    ]
+   ],
+   "answers": [
+    "sole"
+   ],
+   "clause": "The sole copy stayed in the library",
+   "choice": "唯一の",
+   "wrong": [
+    "全体の",
+    "最初の",
+    "多くの"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "whole"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S62-15",
+   "lesson": 62,
+   "scene": "L62",
+   "word": "discourse",
+   "kind": "word",
+   "pos": "名",
+   "meaning": "議論・談話",
+   "phrases": "",
+   "example": [
+    [
+     "Discourse",
+     true
+    ],
+    [
+     " about books moved online.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "本についての",
+     false
+    ],
+    [
+     "議論",
+     true
+    ],
+    [
+     "はオンラインへ移った。",
+     false
+    ]
+   ],
+   "answers": [
+    "Discourse"
+   ],
+   "clause": "Discourse about books moved online",
+   "choice": "議論",
+   "wrong": [
+    "資源",
+    "沈黙",
+    "歌"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "resource"
     },
     {
      "type": "文脈",
@@ -59669,6 +106149,1152 @@ var DECK = {
    ]
   },
   {
+   "id": "S63-11",
+   "lesson": 63,
+   "scene": "L63",
+   "word": "utilize",
+   "kind": "word",
+   "pos": "動",
+   "meaning": "利用する・活用する",
+   "phrases": "",
+   "example": [
+    [
+     "Athletes ",
+     false
+    ],
+    [
+     "utilize",
+     true
+    ],
+    [
+     " media for equality.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "選手は平等のためにメディアを",
+     false
+    ],
+    [
+     "利用する",
+     true
+    ],
+    [
+     "。",
+     false
+    ]
+   ],
+   "answers": [
+    "utilize"
+   ],
+   "clause": "Athletes utilize media for equality",
+   "choice": "利用する",
+   "wrong": [
+    "殺菌する",
+    "避ける",
+    "捨てる"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "sterilize"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S63-12",
+   "lesson": 63,
+   "scene": "L63",
+   "word": "exploit",
+   "kind": "word",
+   "pos": "動",
+   "meaning": "搾取する；利用する",
+   "phrases": "",
+   "example": [
+    [
+     "Sponsors must not ",
+     false
+    ],
+    [
+     "exploit",
+     true
+    ],
+    [
+     " athletes.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "スポンサーは選手を",
+     false
+    ],
+    [
+     "搾取する",
+     true
+    ],
+    [
+     "べきではない。",
+     false
+    ]
+   ],
+   "answers": [
+    "exploit"
+   ],
+   "clause": "Sponsors must not exploit athletes",
+   "choice": "搾取する",
+   "wrong": [
+    "探検する",
+    "守る",
+    "払う"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "explore"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S63-13",
+   "lesson": 63,
+   "scene": "L63",
+   "word": "exert",
+   "kind": "word",
+   "pos": "動",
+   "meaning": "発揮する・及ぼす",
+   "phrases": "",
+   "example": [
+    [
+     "Players ",
+     false
+    ],
+    [
+     "exert",
+     true
+    ],
+    [
+     " power in pay talks.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "選手は賃金交渉で力を",
+     false
+    ],
+    [
+     "発揮する",
+     true
+    ],
+    [
+     "。",
+     false
+    ]
+   ],
+   "answers": [
+    "exert"
+   ],
+   "clause": "Players exert power in pay talks",
+   "choice": "発揮する",
+   "wrong": [
+    "輸出する",
+    "隠す",
+    "受ける"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "export"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S63-14",
+   "lesson": 63,
+   "scene": "L63",
+   "word": "negotiate",
+   "kind": "word",
+   "pos": "動",
+   "meaning": "交渉する",
+   "phrases": "",
+   "example": [
+    [
+     "Unions ",
+     false
+    ],
+    [
+     "negotiate",
+     true
+    ],
+    [
+     " equal pay.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "組合は平等な賃金を",
+     false
+    ],
+    [
+     "交渉する",
+     true
+    ],
+    [
+     "。",
+     false
+    ]
+   ],
+   "answers": [
+    "negotiate"
+   ],
+   "clause": "Unions negotiate equal pay",
+   "choice": "交渉する",
+   "wrong": [
+    "祝う",
+    "決める",
+    "拒む"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "celebrate"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S63-15",
+   "lesson": 63,
+   "scene": "L63",
+   "word": "consult",
+   "kind": "word",
+   "pos": "動",
+   "meaning": "相談する；参照する",
+   "phrases": "",
+   "example": [
+    [
+     "Athletes ",
+     false
+    ],
+    [
+     "consult",
+     true
+    ],
+    [
+     " lawyers about contracts.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "選手は契約について弁護士に",
+     false
+    ],
+    [
+     "相談する",
+     true
+    ],
+    [
+     "。",
+     false
+    ]
+   ],
+   "answers": [
+    "consult"
+   ],
+   "clause": "Athletes consult lawyers about contracts",
+   "choice": "相談する",
+   "wrong": [
+    "侮辱する",
+    "雇う",
+    "呼ぶ"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "insult"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S63-16",
+   "lesson": 63,
+   "scene": "L63",
+   "word": "compromise",
+   "kind": "word",
+   "pos": "名",
+   "meaning": "妥協・歩み寄り",
+   "phrases": "",
+   "example": [
+    [
+     "A ",
+     false
+    ],
+    [
+     "compromise",
+     true
+    ],
+    [
+     " raised women's pay.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "妥協",
+     true
+    ],
+    [
+     "は女性の賃金を上げた。",
+     false
+    ]
+   ],
+   "answers": [
+    "compromise"
+   ],
+   "clause": "A compromise raised women's pay",
+   "choice": "妥協",
+   "wrong": [
+    "約束",
+    "対立",
+    "勝利"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "promise"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S63-17",
+   "lesson": 63,
+   "scene": "L63",
+   "word": "agenda",
+   "kind": "word",
+   "pos": "名",
+   "meaning": "議題；予定表",
+   "phrases": "",
+   "example": [
+    [
+     "Equal pay topped the ",
+     false
+    ],
+    [
+     "agenda",
+     true
+    ],
+    [
+     ".",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "平等な賃金が",
+     false
+    ],
+    [
+     "議題",
+     true
+    ],
+    [
+     "のトップだった。",
+     false
+    ]
+   ],
+   "answers": [
+    "agenda"
+   ],
+   "clause": "Equal pay topped the agenda",
+   "choice": "議題",
+   "wrong": [
+    "代理店",
+    "結果",
+    "質問"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "agency"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S63-18",
+   "lesson": 63,
+   "scene": "L63",
+   "word": "enrich",
+   "kind": "word",
+   "pos": "動",
+   "meaning": "豊かにする・高める",
+   "phrases": "",
+   "example": [
+    [
+     "Diversity ",
+     false
+    ],
+    [
+     "enriches",
+     true
+    ],
+    [
+     " sports culture.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "多様性はスポーツ文化を",
+     false
+    ],
+    [
+     "豊かにする",
+     true
+    ],
+    [
+     "。",
+     false
+    ]
+   ],
+   "answers": [
+    "enriches"
+   ],
+   "clause": "Diversity enriches sports culture",
+   "choice": "豊かにする",
+   "wrong": [
+    "届く",
+    "貧しくする",
+    "壊す"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "reach"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S63-19",
+   "lesson": 63,
+   "scene": "L63",
+   "word": "broadcast",
+   "kind": "word",
+   "pos": "動",
+   "meaning": "放送する",
+   "phrases": "",
+   "example": [
+    [
+     "Networks ",
+     false
+    ],
+    [
+     "broadcast",
+     true
+    ],
+    [
+     " women's matches live.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "放送局は女性の試合を生で",
+     false
+    ],
+    [
+     "放送する",
+     true
+    ],
+    [
+     "。",
+     false
+    ]
+   ],
+   "answers": [
+    "broadcast"
+   ],
+   "clause": "Networks broadcast women's matches live",
+   "choice": "放送する",
+   "wrong": [
+    "投げる",
+    "録画する",
+    "止める"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "cast"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S63-20",
+   "lesson": 63,
+   "scene": "L63",
+   "word": "critical",
+   "kind": "word",
+   "pos": "形",
+   "meaning": "批判的な；重大な",
+   "phrases": "",
+   "example": [
+    [
+     "Critical",
+     true
+    ],
+    [
+     " fans questioned pay gaps.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "批判的な",
+     true
+    ],
+    [
+     "ファンは賃金格差を疑問視した。",
+     false
+    ]
+   ],
+   "answers": [
+    "Critical"
+   ],
+   "clause": "Critical fans questioned pay gaps",
+   "choice": "批判的な",
+   "wrong": [
+    "政治的な",
+    "満足な",
+    "静かな"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "political"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S63-21",
+   "lesson": 63,
+   "scene": "L63",
+   "word": "crisis",
+   "kind": "word",
+   "pos": "名",
+   "meaning": "危機",
+   "phrases": "",
+   "example": [
+    [
+     "A pay ",
+     false
+    ],
+    [
+     "crisis",
+     true
+    ],
+    [
+     " hit the league.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "賃金の",
+     false
+    ],
+    [
+     "危機",
+     true
+    ],
+    [
+     "がリーグを襲った。",
+     false
+    ]
+   ],
+   "answers": [
+    "crisis"
+   ],
+   "clause": "A pay crisis hit the league",
+   "choice": "危機",
+   "wrong": [
+    "批評家",
+    "成功",
+    "試合"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "critic"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S63-22",
+   "lesson": 63,
+   "scene": "L63",
+   "word": "territory",
+   "kind": "word",
+   "pos": "名",
+   "meaning": "領土・領域",
+   "phrases": "",
+   "example": [
+    [
+     "Each league protects its ",
+     false
+    ],
+    [
+     "territory",
+     true
+    ],
+    [
+     ".",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "各リーグは自分たちの",
+     false
+    ],
+    [
+     "領土",
+     true
+    ],
+    [
+     "を守る。",
+     false
+    ]
+   ],
+   "answers": [
+    "territory"
+   ],
+   "clause": "Each league protects its territory",
+   "choice": "領土",
+   "wrong": [
+    "儀式",
+    "国",
+    "市場"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "ceremony"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S63-23",
+   "lesson": 63,
+   "scene": "L63",
+   "word": "empire",
+   "kind": "word",
+   "pos": "名",
+   "meaning": "帝国",
+   "phrases": "",
+   "example": [
+    [
+     "A sports ",
+     false
+    ],
+    [
+     "empire",
+     true
+    ],
+    [
+     " controlled broadcasts.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "スポーツ",
+     false
+    ],
+    [
+     "帝国",
+     true
+    ],
+    [
+     "が放送を支配した。",
+     false
+    ]
+   ],
+   "answers": [
+    "empire"
+   ],
+   "clause": "A sports empire controlled broadcasts",
+   "choice": "帝国",
+   "wrong": [
+    "審判",
+    "会社",
+    "村"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "umpire"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S63-24",
+   "lesson": 63,
+   "scene": "L63",
+   "word": "ruler",
+   "kind": "word",
+   "pos": "名",
+   "meaning": "支配者；定規",
+   "phrases": "",
+   "example": [
+    [
+     "A ",
+     false
+    ],
+    [
+     "ruler",
+     true
+    ],
+    [
+     " set unequal prizes.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "支配者",
+     true
+    ],
+    [
+     "は不平等な賞を設定した。",
+     false
+    ]
+   ],
+   "answers": [
+    "ruler"
+   ],
+   "clause": "A ruler set unequal prizes",
+   "choice": "支配者",
+   "wrong": [
+    "うわさ",
+    "選手",
+    "市民"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "rumor"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S63-25",
+   "lesson": 63,
+   "scene": "L63",
+   "word": "distant",
+   "kind": "word",
+   "pos": "形",
+   "meaning": "遠い・離れた",
+   "phrases": "",
+   "example": [
+    [
+     "Equality seemed ",
+     false
+    ],
+    [
+     "distant",
+     true
+    ],
+    [
+     " years ago.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "平等は数年前",
+     false
+    ],
+    [
+     "遠く",
+     true
+    ],
+    [
+     "見えた。",
+     false
+    ]
+   ],
+   "answers": [
+    "distant"
+   ],
+   "clause": "Equality seemed distant years ago",
+   "choice": "遠い",
+   "wrong": [
+    "即座の",
+    "近い",
+    "明らかな"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "instant"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S63-26",
+   "lesson": 63,
+   "scene": "L63",
+   "word": "remote",
+   "kind": "word",
+   "pos": "形",
+   "meaning": "遠く離れた・人里離れた",
+   "phrases": "",
+   "example": [
+    [
+     "Remote",
+     true
+    ],
+    [
+     " villages watch matches online.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "遠く離れた",
+     true
+    ],
+    [
+     "村々は試合をオンラインで見る。",
+     false
+    ]
+   ],
+   "answers": [
+    "Remote"
+   ],
+   "clause": "Remote villages watch matches online",
+   "choice": "遠く離れた",
+   "wrong": [
+    "献身的な",
+    "有名な",
+    "忙しい"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "devoted"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S63-27",
+   "lesson": 63,
+   "scene": "L63",
+   "word": "bride",
+   "kind": "word",
+   "pos": "名",
+   "meaning": "花嫁",
+   "phrases": "",
+   "example": [
+    [
+     "The ",
+     false
+    ],
+    [
+     "bride",
+     true
+    ],
+    [
+     " was a champion athlete.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "花嫁",
+     true
+    ],
+    [
+     "は優勝選手だった。",
+     false
+    ]
+   ],
+   "answers": [
+    "bride"
+   ],
+   "clause": "The bride was a champion athlete",
+   "choice": "花嫁",
+   "wrong": [
+    "橋",
+    "花婿",
+    "客"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "bridge"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S63-28",
+   "lesson": 63,
+   "scene": "L63",
+   "word": "romantic",
+   "kind": "word",
+   "pos": "形",
+   "meaning": "ロマンチックな・空想的な",
+   "phrases": "",
+   "example": [
+    [
+     "A ",
+     false
+    ],
+    [
+     "romantic",
+     true
+    ],
+    [
+     " story followed the match.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "ロマンチックな",
+     true
+    ],
+    [
+     "話が試合に続いた。",
+     false
+    ]
+   ],
+   "answers": [
+    "romantic"
+   ],
+   "clause": "A romantic story followed the match",
+   "choice": "ロマンチックな",
+   "wrong": [
+    "自動の",
+    "現実的な",
+    "悲しい"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "automatic"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S63-29",
+   "lesson": 63,
+   "scene": "L63",
+   "word": "mate",
+   "kind": "word",
+   "pos": "名",
+   "meaning": "仲間；配偶者",
+   "phrases": "",
+   "example": [
+    [
+     "A ",
+     false
+    ],
+    [
+     "mate",
+     true
+    ],
+    [
+     " on her team supported equal pay.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "チームの",
+     false
+    ],
+    [
+     "仲間",
+     true
+    ],
+    [
+     "は平等な賃金を支持した。",
+     false
+    ]
+   ],
+   "answers": [
+    "mate"
+   ],
+   "clause": "A mate on her team supported equal pay",
+   "choice": "仲間",
+   "wrong": [
+    "運命",
+    "敵",
+    "家族"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "fate"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
    "id": "S64-01",
    "lesson": 64,
    "scene": "L64",
@@ -60165,6 +107791,362 @@ var DECK = {
    ]
   },
   {
+   "id": "S64-09",
+   "lesson": 64,
+   "scene": "L64",
+   "word": "dispute",
+   "kind": "word",
+   "pos": "名",
+   "meaning": "論争・争い",
+   "phrases": "",
+   "example": [
+    [
+     "A pay ",
+     false
+    ],
+    [
+     "dispute",
+     true
+    ],
+    [
+     " lasted months.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "賃金の",
+     false
+    ],
+    [
+     "論争",
+     true
+    ],
+    [
+     "は何か月も続いた。",
+     false
+    ]
+   ],
+   "answers": [
+    "dispute"
+   ],
+   "clause": "A pay dispute lasted months",
+   "choice": "論争",
+   "wrong": [
+    "評判",
+    "合意",
+    "試合"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "repute"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S64-10",
+   "lesson": 64,
+   "scene": "L64",
+   "word": "outlook",
+   "kind": "word",
+   "pos": "名",
+   "meaning": "見通し；考え方",
+   "phrases": "",
+   "example": [
+    [
+     "The ",
+     false
+    ],
+    [
+     "outlook",
+     true
+    ],
+    [
+     " for equality improves.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "平等の",
+     false
+    ],
+    [
+     "見通し",
+     true
+    ],
+    [
+     "は改善する。",
+     false
+    ]
+   ],
+   "answers": [
+    "outlook"
+   ],
+   "clause": "The outlook for equality improves",
+   "choice": "見通し",
+   "wrong": [
+    "外見",
+    "過去",
+    "結果"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "look"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S64-11",
+   "lesson": 64,
+   "scene": "L64",
+   "word": "exit",
+   "kind": "word",
+   "pos": "名",
+   "meaning": "出口・退場",
+   "phrases": "",
+   "example": [
+    [
+     "An ",
+     false
+    ],
+    [
+     "exit",
+     true
+    ],
+    [
+     " sign lit the stadium.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "出口",
+     true
+    ],
+    [
+     "標識がスタジアムを照らした。",
+     false
+    ]
+   ],
+   "answers": [
+    "exit"
+   ],
+   "clause": "An exit sign lit the stadium",
+   "choice": "出口",
+   "wrong": [
+    "試験",
+    "入口",
+    "席"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "exam"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S64-12",
+   "lesson": 64,
+   "scene": "L64",
+   "word": "isolate",
+   "kind": "word",
+   "pos": "動",
+   "meaning": "孤立させる；分離する",
+   "phrases": "",
+   "example": [
+    [
+     "Pay gaps ",
+     false
+    ],
+    [
+     "isolate",
+     true
+    ],
+    [
+     " women athletes.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "賃金格差は女性選手を",
+     false
+    ],
+    [
+     "孤立させる",
+     true
+    ],
+    [
+     "。",
+     false
+    ]
+   ],
+   "answers": [
+    "isolate"
+   ],
+   "clause": "Pay gaps isolate women athletes",
+   "choice": "孤立させる",
+   "wrong": [
+    "違反する",
+    "集める",
+    "支える"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "violate"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S64-13",
+   "lesson": 64,
+   "scene": "L64",
+   "word": "congestion",
+   "kind": "word",
+   "pos": "名",
+   "meaning": "混雑；うっ血",
+   "phrases": "",
+   "example": [
+    [
+     "Congestion",
+     true
+    ],
+    [
+     " slowed fans leaving the stadium.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "混雑",
+     true
+    ],
+    [
+     "はスタジアムを出るファンを遅くした。",
+     false
+    ]
+   ],
+   "answers": [
+    "Congestion"
+   ],
+   "clause": "Congestion slowed fans leaving the stadium",
+   "choice": "混雑",
+   "wrong": [
+    "提案",
+    "静けさ",
+    "速度"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "suggestion"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S64-14",
+   "lesson": 64,
+   "scene": "L64",
+   "word": "dense",
+   "kind": "word",
+   "pos": "形",
+   "meaning": "密集した；濃い",
+   "phrases": "",
+   "example": [
+    [
+     "A ",
+     false
+    ],
+    [
+     "dense",
+     true
+    ],
+    [
+     " crowd watched the final.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "密集した",
+     true
+    ],
+    [
+     "群衆が決勝を見た。",
+     false
+    ]
+   ],
+   "answers": [
+    "dense"
+   ],
+   "clause": "A dense crowd watched the final",
+   "choice": "密集した",
+   "wrong": [
+    "緊張した",
+    "少ない",
+    "静かな"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "tense"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
    "id": "S65-01",
    "lesson": 65,
    "scene": "L65",
@@ -60528,6 +108510,494 @@ var DECK = {
     },
     {
      "type": "範囲",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S65-07",
+   "lesson": 65,
+   "scene": "L65",
+   "word": "underline",
+   "kind": "word",
+   "pos": "動",
+   "meaning": "強調する；下線を引く",
+   "phrases": "",
+   "example": [
+    [
+     "Reports ",
+     false
+    ],
+    [
+     "underline",
+     true
+    ],
+    [
+     " pay inequality.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "報告は賃金不平等を",
+     false
+    ],
+    [
+     "強調する",
+     true
+    ],
+    [
+     "。",
+     false
+    ]
+   ],
+   "answers": [
+    "underline"
+   ],
+   "clause": "Reports underline pay inequality",
+   "choice": "強調する",
+   "wrong": [
+    "理解する",
+    "隠す",
+    "消す"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "understand"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S65-08",
+   "lesson": 65,
+   "scene": "L65",
+   "word": "rub",
+   "kind": "word",
+   "pos": "動",
+   "meaning": "こする・摩擦する",
+   "phrases": "",
+   "example": [
+    [
+     "Athletes ",
+     false
+    ],
+    [
+     "rub",
+     true
+    ],
+    [
+     " sore muscles.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "選手は痛い筋肉を",
+     false
+    ],
+    [
+     "こする",
+     true
+    ],
+    [
+     "。",
+     false
+    ]
+   ],
+   "answers": [
+    "rub"
+   ],
+   "clause": "Athletes rub sore muscles",
+   "choice": "こする",
+   "wrong": [
+    "走る",
+    "洗う",
+    "切る"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "run"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S65-09",
+   "lesson": 65,
+   "scene": "L65",
+   "word": "deprive",
+   "kind": "word",
+   "pos": "動",
+   "meaning": "奪う・取り上げる",
+   "phrases": "",
+   "example": [
+    [
+     "Low pay ",
+     false
+    ],
+    [
+     "deprives",
+     true
+    ],
+    [
+     " athletes of security.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "低い賃金は選手から安全を",
+     false
+    ],
+    [
+     "奪う",
+     true
+    ],
+    [
+     "。",
+     false
+    ]
+   ],
+   "answers": [
+    "deprives"
+   ],
+   "clause": "Low pay deprives athletes of security",
+   "choice": "奪う",
+   "wrong": [
+    "到着する",
+    "与える",
+    "守る"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "arrive"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S65-10",
+   "lesson": 65,
+   "scene": "L65",
+   "word": "strip",
+   "kind": "word",
+   "pos": "動",
+   "meaning": "はぎ取る；脱ぐ",
+   "phrases": "",
+   "example": [
+    [
+     "Rules ",
+     false
+    ],
+    [
+     "strip",
+     true
+    ],
+    [
+     " titles from cheaters.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "規則は不正者から称号を",
+     false
+    ],
+    [
+     "はぎ取る",
+     true
+    ],
+    [
+     "。",
+     false
+    ]
+   ],
+   "answers": [
+    "strip"
+   ],
+   "clause": "Rules strip titles from cheaters",
+   "choice": "はぎ取る",
+   "wrong": [
+    "旅行する",
+    "集める",
+    "残す"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "trip"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S65-11",
+   "lesson": 65,
+   "scene": "L65",
+   "word": "afterward(s)",
+   "kind": "word",
+   "pos": "副",
+   "meaning": "その後・後で",
+   "phrases": "",
+   "example": [
+    [
+     "Afterward",
+     true
+    ],
+    [
+     ", pay talks resumed.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "その後",
+     true
+    ],
+    [
+     "、賃金交渉が再開した。",
+     false
+    ]
+   ],
+   "answers": [
+    "Afterward"
+   ],
+   "clause": "Afterward, pay talks resumed",
+   "choice": "その後",
+   "wrong": [
+    "内側へ",
+    "前に",
+    "すぐに"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "inward"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S65-12",
+   "lesson": 65,
+   "scene": "L65",
+   "word": "beforehand",
+   "kind": "word",
+   "pos": "副",
+   "meaning": "前もって・あらかじめ",
+   "phrases": "",
+   "example": [
+    [
+     "Prepare questions ",
+     false
+    ],
+    [
+     "beforehand",
+     true
+    ],
+    [
+     ".",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "質問を",
+     false
+    ],
+    [
+     "前もって",
+     true
+    ],
+    [
+     "準備しなさい。",
+     false
+    ]
+   ],
+   "answers": [
+    "beforehand"
+   ],
+   "clause": "Prepare questions beforehand",
+   "choice": "前もって",
+   "wrong": [
+    "後ろ手に",
+    "遅れて",
+    "偶然に"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "backhand"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S65-13",
+   "lesson": 65,
+   "scene": "L65",
+   "word": "sometime",
+   "kind": "word",
+   "pos": "副",
+   "meaning": "いつか・ある時",
+   "phrases": "",
+   "example": [
+    [
+     "Equality will come ",
+     false
+    ],
+    [
+     "sometime",
+     true
+    ],
+    [
+     ".",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "平等は",
+     false
+    ],
+    [
+     "いつか",
+     true
+    ],
+    [
+     "来る。",
+     false
+    ]
+   ],
+   "answers": [
+    "sometime"
+   ],
+   "clause": "Equality will come sometime",
+   "choice": "いつか",
+   "wrong": [
+    "時々",
+    "決して",
+    "常に"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "sometimes"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S65-14",
+   "lesson": 65,
+   "scene": "L65",
+   "word": "forth",
+   "kind": "word",
+   "pos": "副",
+   "meaning": "前へ・外へ",
+   "phrases": "",
+   "example": [
+    [
+     "Players stepped ",
+     false
+    ],
+    [
+     "forth",
+     true
+    ],
+    [
+     " for equality.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "選手は平等のために",
+     false
+    ],
+    [
+     "前へ",
+     true
+    ],
+    [
+     "出た。",
+     false
+    ]
+   ],
+   "answers": [
+    "forth"
+   ],
+   "clause": "Players stepped forth for equality",
+   "choice": "前へ",
+   "wrong": [
+    "北へ",
+    "上へ",
+    "中へ"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "north"
+    },
+    {
+     "type": "文脈",
      "note": ""
     },
     {
@@ -61199,7 +109669,7 @@ var DECK = {
    "clause": "He went to the theater to watch a British comedy",
    "choice": "喜劇",
    "wrong": [
-    "悲劇",
+    "演説",
     "商品",
     "名作"
    ],
@@ -61214,6 +109684,308 @@ var DECK = {
     },
     {
      "type": "文脈",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S66-12",
+   "lesson": 66,
+   "scene": "L66",
+   "word": "overnight",
+   "kind": "word",
+   "pos": "副",
+   "meaning": "一晩・夜通し",
+   "phrases": "",
+   "example": [
+    [
+     "He stayed ",
+     false
+    ],
+    [
+     "overnight",
+     true
+    ],
+    [
+     " in London.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "彼はロンドンに",
+     false
+    ],
+    [
+     "一晩",
+     true
+    ],
+    [
+     "滞在した。",
+     false
+    ]
+   ],
+   "answers": [
+    "overnight"
+   ],
+   "clause": "He stayed overnight in London",
+   "choice": "一晩",
+   "wrong": [
+    "過度に",
+    "昼に",
+    "短く"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "overly"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S66-13",
+   "lesson": 66,
+   "scene": "L66",
+   "word": "establish",
+   "kind": "word",
+   "pos": "動",
+   "meaning": "設立する；確立する",
+   "phrases": "",
+   "example": [
+    [
+     "Writers ",
+     false
+    ],
+    [
+     "established",
+     true
+    ],
+    [
+     " a London society.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "作家たちはロンドンの団体を",
+     false
+    ],
+    [
+     "設立した",
+     true
+    ],
+    [
+     "。",
+     false
+    ]
+   ],
+   "answers": [
+    "established"
+   ],
+   "clause": "Writers established a London society",
+   "choice": "設立する",
+   "wrong": [
+    "出版する",
+    "壊す",
+    "忘れる"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "publish"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S66-14",
+   "lesson": 66,
+   "scene": "L66",
+   "word": "transmit",
+   "kind": "word",
+   "pos": "動",
+   "meaning": "伝える・送信する",
+   "phrases": "",
+   "example": [
+    [
+     "Letters ",
+     false
+    ],
+    [
+     "transmit",
+     true
+    ],
+    [
+     " feelings across seas.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "手紙は海を越えて感情を",
+     false
+    ],
+    [
+     "伝える",
+     true
+    ],
+    [
+     "。",
+     false
+    ]
+   ],
+   "answers": [
+    "transmit"
+   ],
+   "clause": "Letters transmit feelings across seas",
+   "choice": "伝える",
+   "wrong": [
+    "移植する",
+    "隠す",
+    "受ける"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "transplant"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S66-15",
+   "lesson": 66,
+   "scene": "L66",
+   "word": "humor",
+   "kind": "word",
+   "pos": "名",
+   "meaning": "ユーモア・滑稽",
+   "phrases": "",
+   "example": [
+    [
+     "Humor",
+     true
+    ],
+    [
+     " softened lonely London days.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "ユーモア",
+     true
+    ],
+    [
+     "は孤独なロンドンの日々を和らげた。",
+     false
+    ]
+   ],
+   "answers": [
+    "Humor"
+   ],
+   "clause": "Humor softened lonely London days",
+   "choice": "ユーモア",
+   "wrong": [
+    "うわさ",
+    "悲しみ",
+    "怒り"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "rumor"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S66-16",
+   "lesson": 66,
+   "scene": "L66",
+   "word": "tragedy",
+   "kind": "word",
+   "pos": "名",
+   "meaning": "悲劇",
+   "phrases": "",
+   "example": [
+    [
+     "Loneliness felt like a ",
+     false
+    ],
+    [
+     "tragedy",
+     true
+    ],
+    [
+     ".",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "孤独は",
+     false
+    ],
+    [
+     "悲劇",
+     true
+    ],
+    [
+     "のように感じた。",
+     false
+    ]
+   ],
+   "answers": [
+    "tragedy"
+   ],
+   "clause": "Loneliness felt like a tragedy",
+   "choice": "悲劇",
+   "wrong": [
+    "戦略",
+    "喜び",
+    "成功"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "strategy"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
      "note": ""
     }
    ]
@@ -61897,6 +110669,238 @@ var DECK = {
    ]
   },
   {
+   "id": "S67-12",
+   "lesson": 67,
+   "scene": "L67",
+   "word": "peer",
+   "kind": "word",
+   "pos": "名",
+   "meaning": "同輩・仲間",
+   "phrases": "",
+   "example": [
+    [
+     "A ",
+     false
+    ],
+    [
+     "peer",
+     true
+    ],
+    [
+     " shared London lodgings.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "同輩",
+     true
+    ],
+    [
+     "はロンドンの下宿を一緒に使った。",
+     false
+    ]
+   ],
+   "answers": [
+    "peer"
+   ],
+   "clause": "A peer shared London lodgings",
+   "choice": "同輩",
+   "wrong": [
+    "ビール",
+    "教師",
+    "客"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "beer"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S67-13",
+   "lesson": 67,
+   "scene": "L67",
+   "word": "accent",
+   "kind": "word",
+   "pos": "名",
+   "meaning": "なまり・アクセント",
+   "phrases": "",
+   "example": [
+    [
+     "His ",
+     false
+    ],
+    [
+     "accent",
+     true
+    ],
+    [
+     " showed he was foreign.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "彼の",
+     false
+    ],
+    [
+     "なまり",
+     true
+    ],
+    [
+     "は彼が外国人だと示した。",
+     false
+    ]
+   ],
+   "answers": [
+    "accent"
+   ],
+   "clause": "His accent showed he was foreign",
+   "choice": "なまり",
+   "wrong": [
+    "同意",
+    "声",
+    "文法"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "assent"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S67-14",
+   "lesson": 67,
+   "scene": "L67",
+   "word": "linguistic",
+   "kind": "word",
+   "pos": "形",
+   "meaning": "言語の・言語学の",
+   "phrases": "",
+   "example": [
+    [
+     "Linguistic",
+     true
+    ],
+    [
+     " study filled his days.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "言語の",
+     true
+    ],
+    [
+     "勉強が彼の日々を満たした。",
+     false
+    ]
+   ],
+   "answers": [
+    "Linguistic"
+   ],
+   "clause": "Linguistic study filled his days",
+   "choice": "言語の",
+   "wrong": [
+    "芸術的な",
+    "歴史の",
+    "科学の"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "artistic"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S67-15",
+   "lesson": 67,
+   "scene": "L67",
+   "word": "bilingual",
+   "kind": "word",
+   "pos": "形",
+   "meaning": "二言語を使う",
+   "phrases": "",
+   "example": [
+    [
+     "A ",
+     false
+    ],
+    [
+     "bilingual",
+     true
+    ],
+    [
+     " writer bridges cultures.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "二言語を使う",
+     true
+    ],
+    [
+     "作家は文化をつなぐ。",
+     false
+    ]
+   ],
+   "answers": [
+    "bilingual"
+   ],
+   "clause": "A bilingual writer bridges cultures",
+   "choice": "二言語を使う",
+   "wrong": [
+    "単一言語の",
+    "もの静かな",
+    "よく知られた"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "monolingual"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
    "id": "S68-01",
    "lesson": 68,
    "scene": "L68",
@@ -62575,6 +111579,226 @@ var DECK = {
    ]
   },
   {
+   "id": "S68-12",
+   "lesson": 68,
+   "scene": "L68",
+   "word": "lord",
+   "kind": "word",
+   "pos": "名",
+   "meaning": "領主・貴族",
+   "phrases": "",
+   "example": [
+    [
+     "A ",
+     false
+    ],
+    [
+     "lord",
+     true
+    ],
+    [
+     " owned the London house.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "領主",
+     true
+    ],
+    [
+     "がロンドンの家を所有した。",
+     false
+    ]
+   ],
+   "answers": [
+    "lord"
+   ],
+   "clause": "A lord owned the London house",
+   "choice": "領主",
+   "wrong": [
+    "言葉",
+    "市民",
+    "客"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "word"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S68-13",
+   "lesson": 68,
+   "scene": "L68",
+   "word": "congratulation",
+   "kind": "word",
+   "pos": "名",
+   "meaning": "祝い・お祝いの言葉",
+   "phrases": "",
+   "example": [
+    [
+     "Congratulations",
+     true
+    ],
+    [
+     " arrived from Japan.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "お祝い",
+     true
+    ],
+    [
+     "が日本から届いた。",
+     false
+    ]
+   ],
+   "answers": [
+    "Congratulations"
+   ],
+   "clause": "Congratulations arrived from Japan",
+   "choice": "祝い",
+   "wrong": [
+    "教育",
+    "批判",
+    "質問"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "education"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S68-14",
+   "lesson": 68,
+   "scene": "L68",
+   "word": "sympathy",
+   "kind": "word",
+   "pos": "名",
+   "meaning": "同情・思いやり",
+   "phrases": "",
+   "example": [
+    [
+     "Sympathy",
+     true
+    ],
+    [
+     " comforted the lonely writer.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "同情",
+     true
+    ],
+    [
+     "は孤独な作家を慰めた。",
+     false
+    ]
+   ],
+   "answers": [
+    "Sympathy"
+   ],
+   "clause": "Sympathy comforted the lonely writer",
+   "choice": "同情",
+   "wrong": [
+    "交響曲",
+    "怒り",
+    "無関心"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "symphony"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S68-15",
+   "lesson": 68,
+   "scene": "L68",
+   "word": "empathy",
+   "kind": "word",
+   "pos": "名",
+   "meaning": "共感・感情移入",
+   "phrases": "",
+   "example": [
+    [
+     "Empathy",
+     true
+    ],
+    [
+     " deepened his novels.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "共感",
+     true
+    ],
+    [
+     "は彼の小説を深めた。",
+     false
+    ]
+   ],
+   "answers": [
+    "Empathy"
+   ],
+   "clause": "Empathy deepened his novels",
+   "choice": "共感",
+   "wrong": [
+    "空虚",
+    "冷淡",
+    "喜び"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "empty"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
    "id": "S69-01",
    "lesson": 69,
    "scene": "L69",
@@ -63066,6 +112290,428 @@ var DECK = {
     },
     {
      "type": "文脈",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S69-09",
+   "lesson": 69,
+   "scene": "L69",
+   "word": "advent",
+   "kind": "word",
+   "pos": "名",
+   "meaning": "出現・到来",
+   "phrases": "",
+   "example": [
+    [
+     "The ",
+     false
+    ],
+    [
+     "advent",
+     true
+    ],
+    [
+     " of AI changed work.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "AIの",
+     false
+    ],
+    [
+     "出現",
+     true
+    ],
+    [
+     "は仕事を変えた。",
+     false
+    ]
+   ],
+   "answers": [
+    "advent"
+   ],
+   "clause": "The advent of AI changed work",
+   "choice": "出現",
+   "wrong": [
+    "冒険",
+    "終わり",
+    "失敗"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "adventure"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S69-10",
+   "lesson": 69,
+   "scene": "L69",
+   "word": "statistics",
+   "kind": "word",
+   "pos": "名",
+   "meaning": "統計；統計学",
+   "phrases": "",
+   "example": [
+    [
+     "Statistics",
+     true
+    ],
+    [
+     " predict AI job effects.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "統計",
+     true
+    ],
+    [
+     "はAIの仕事への影響を予測する。",
+     false
+    ]
+   ],
+   "answers": [
+    "Statistics"
+   ],
+   "clause": "Statistics predict AI job effects",
+   "choice": "統計",
+   "wrong": [
+    "競技場",
+    "意見",
+    "物語"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "stadium"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S69-11",
+   "lesson": 69,
+   "scene": "L69",
+   "word": "compute",
+   "kind": "word",
+   "pos": "動",
+   "meaning": "計算する",
+   "phrases": "",
+   "example": [
+    [
+     "Machines ",
+     false
+    ],
+    [
+     "compute",
+     true
+    ],
+    [
+     " faster than humans.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "機械は人間より速く",
+     false
+    ],
+    [
+     "計算する",
+     true
+    ],
+    [
+     "。",
+     false
+    ]
+   ],
+   "answers": [
+    "compute"
+   ],
+   "clause": "Machines compute faster than humans",
+   "choice": "計算する",
+   "wrong": [
+    "通勤する",
+    "眠る",
+    "忘れる"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "commute"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S69-12",
+   "lesson": 69,
+   "scene": "L69",
+   "word": "unprecedented",
+   "kind": "word",
+   "pos": "形",
+   "meaning": "前例のない",
+   "phrases": "",
+   "example": [
+    [
+     "AI growth is ",
+     false
+    ],
+    [
+     "unprecedented",
+     true
+    ],
+    [
+     ".",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "AIの成長は",
+     false
+    ],
+    [
+     "前例がない",
+     true
+    ],
+    [
+     "。",
+     false
+    ]
+   ],
+   "answers": [
+    "unprecedented"
+   ],
+   "clause": "AI growth is unprecedented",
+   "choice": "前例のない",
+   "wrong": [
+    "大統領の",
+    "普通の",
+    "遅い"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "presidential"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S69-13",
+   "lesson": 69,
+   "scene": "L69",
+   "word": "ideology",
+   "kind": "word",
+   "pos": "名",
+   "meaning": "思想・イデオロギー",
+   "phrases": "",
+   "example": [
+    [
+     "An ",
+     false
+    ],
+    [
+     "ideology",
+     true
+    ],
+    [
+     " shapes AI rules.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "思想",
+     true
+    ],
+    [
+     "はAI規則を形作る。",
+     false
+    ]
+   ],
+   "answers": [
+    "ideology"
+   ],
+   "clause": "An ideology shapes AI rules",
+   "choice": "思想",
+   "wrong": [
+    "生物学",
+    "技術",
+    "法律"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "biology"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S69-14",
+   "lesson": 69,
+   "scene": "L69",
+   "word": "regime",
+   "kind": "word",
+   "pos": "名",
+   "meaning": "政権・体制",
+   "phrases": "",
+   "example": [
+    [
+     "A new ",
+     false
+    ],
+    [
+     "regime",
+     true
+    ],
+    [
+     " regulates AI.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "新しい",
+     false
+    ],
+    [
+     "政権",
+     true
+    ],
+    [
+     "がAIを規制する。",
+     false
+    ]
+   ],
+   "answers": [
+    "regime"
+   ],
+   "clause": "A new regime regulates AI",
+   "choice": "政権",
+   "wrong": [
+    "地域",
+    "会社",
+    "市民"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "region"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S69-15",
+   "lesson": 69,
+   "scene": "L69",
+   "word": "nonetheless",
+   "kind": "word",
+   "pos": "副",
+   "meaning": "それにもかかわらず・それでも",
+   "phrases": "",
+   "example": [
+    [
+     "AI errs; ",
+     false
+    ],
+    [
+     "nonetheless",
+     true
+    ],
+    [
+     ", people use it.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "AIは誤る。",
+     false
+    ],
+    [
+     "それでも",
+     true
+    ],
+    [
+     "人々は使う。",
+     false
+    ]
+   ],
+   "answers": [
+    "nonetheless"
+   ],
+   "clause": "nonetheless, people use it",
+   "choice": "それでも",
+   "wrong": [
+    "したがって",
+    "すぐに",
+    "静かに"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "therefore"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
      "note": ""
     }
    ]
@@ -64107,7 +113753,7 @@ var DECK = {
    "wrong": [
     "瞑想",
     "手術",
-    "栄養"
+    "休養"
    ],
    "wrongTypes": [
     {
@@ -64120,6 +113766,664 @@ var DECK = {
     },
     {
      "type": "文脈",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S70-18",
+   "lesson": 70,
+   "scene": "L70",
+   "word": "stain",
+   "kind": "word",
+   "pos": "名",
+   "meaning": "しみ・汚れ",
+   "phrases": "",
+   "example": [
+    [
+     "A ",
+     false
+    ],
+    [
+     "stain",
+     true
+    ],
+    [
+     " marked the robot hand.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "ロボットの手に",
+     false
+    ],
+    [
+     "しみ",
+     true
+    ],
+    [
+     "があった。",
+     false
+    ]
+   ],
+   "answers": [
+    "stain"
+   ],
+   "clause": "A stain marked the robot hand",
+   "choice": "しみ",
+   "wrong": [
+    "列車",
+    "ほこり",
+    "色"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "train"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S70-19",
+   "lesson": 70,
+   "scene": "L70",
+   "word": "oral",
+   "kind": "word",
+   "pos": "形",
+   "meaning": "口頭の；口の",
+   "phrases": "",
+   "example": [
+    [
+     "Oral",
+     true
+    ],
+    [
+     " commands guide AI assistants.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "口頭の",
+     true
+    ],
+    [
+     "命令はAI助手を導く。",
+     false
+    ]
+   ],
+   "answers": [
+    "Oral"
+   ],
+   "clause": "Oral commands guide AI assistants",
+   "choice": "口頭の",
+   "wrong": [
+    "道徳的な",
+    "書面の",
+    "静かな"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "moral"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S70-20",
+   "lesson": 70,
+   "scene": "L70",
+   "word": "verbal",
+   "kind": "word",
+   "pos": "形",
+   "meaning": "言葉の・言語の",
+   "phrases": "",
+   "example": [
+    [
+     "Verbal",
+     true
+    ],
+    [
+     " data trains AI models.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "言葉の",
+     true
+    ],
+    [
+     "データはAIモデルを訓練する。",
+     false
+    ]
+   ],
+   "answers": [
+    "Verbal"
+   ],
+   "clause": "Verbal data trains AI models",
+   "choice": "言葉の",
+   "wrong": [
+    "草本の",
+    "数字の",
+    "視覚の"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "herbal"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S70-21",
+   "lesson": 70,
+   "scene": "L70",
+   "word": "guideline",
+   "kind": "word",
+   "pos": "名",
+   "meaning": "指針・ガイドライン",
+   "phrases": "",
+   "example": [
+    [
+     "A ",
+     false
+    ],
+    [
+     "guideline",
+     true
+    ],
+    [
+     " limits AI decisions.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "指針",
+     true
+    ],
+    [
+     "はAIの決定を制限する。",
+     false
+    ]
+   ],
+   "answers": [
+    "guideline"
+   ],
+   "clause": "A guideline limits AI decisions",
+   "choice": "指針",
+   "wrong": [
+    "期限",
+    "命令",
+    "質問"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "deadline"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S70-22",
+   "lesson": 70,
+   "scene": "L70",
+   "word": "conceive",
+   "kind": "word",
+   "pos": "動",
+   "meaning": "思いつく；想像する",
+   "phrases": "",
+   "example": [
+    [
+     "Humans ",
+     false
+    ],
+    [
+     "conceive",
+     true
+    ],
+    [
+     " new AI uses.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "人間は新しいAI用途を",
+     false
+    ],
+    [
+     "思いつく",
+     true
+    ],
+    [
+     "。",
+     false
+    ]
+   ],
+   "answers": [
+    "conceive"
+   ],
+   "clause": "Humans conceive new AI uses",
+   "choice": "思いつく",
+   "wrong": [
+    "受ける",
+    "忘れる",
+    "壊す"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "receive"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S70-23",
+   "lesson": 70,
+   "scene": "L70",
+   "word": "fantasy",
+   "kind": "word",
+   "pos": "名",
+   "meaning": "空想・幻想",
+   "phrases": "",
+   "example": [
+    [
+     "AI ",
+     false
+    ],
+    [
+     "fantasy",
+     true
+    ],
+    [
+     " differs from reality.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "AIの",
+     false
+    ],
+    [
+     "空想",
+     true
+    ],
+    [
+     "は現実と異なる。",
+     false
+    ]
+   ],
+   "answers": [
+    "fantasy"
+   ],
+   "clause": "AI fantasy differs from reality",
+   "choice": "空想",
+   "wrong": [
+    "誤り",
+    "事実",
+    "技術"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "fallacy"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S70-24",
+   "lesson": 70,
+   "scene": "L70",
+   "word": "illusion",
+   "kind": "word",
+   "pos": "名",
+   "meaning": "錯覚・幻影",
+   "phrases": "",
+   "example": [
+    [
+     "An ",
+     false
+    ],
+    [
+     "illusion",
+     true
+    ],
+    [
+     " makes AI seem human.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "錯覚",
+     true
+    ],
+    [
+     "はAIを人間のように見せる。",
+     false
+    ]
+   ],
+   "answers": [
+    "illusion"
+   ],
+   "clause": "An illusion makes AI seem human",
+   "choice": "錯覚",
+   "wrong": [
+    "結論",
+    "真実",
+    "機械"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "conclusion"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S70-25",
+   "lesson": 70,
+   "scene": "L70",
+   "word": "except",
+   "kind": "word",
+   "pos": "前",
+   "meaning": "〜を除いて",
+   "phrases": "",
+   "example": [
+    [
+     "All tasks changed ",
+     false
+    ],
+    [
+     "except",
+     true
+    ],
+    [
+     " care work.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "介護を",
+     false
+    ],
+    [
+     "除いて",
+     true
+    ],
+    [
+     "すべての仕事が変わった。",
+     false
+    ]
+   ],
+   "answers": [
+    "except"
+   ],
+   "clause": "All tasks changed except care work",
+   "choice": "〜を除いて",
+   "wrong": [
+    "〜のそばに",
+    "〜と一緒に",
+    "〜のために"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "beside"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S70-26",
+   "lesson": 70,
+   "scene": "L70",
+   "word": "deem",
+   "kind": "word",
+   "pos": "動",
+   "meaning": "みなす・考える",
+   "phrases": "",
+   "example": [
+    [
+     "Society ",
+     false
+    ],
+    [
+     "deems",
+     true
+    ],
+    [
+     " AI useful.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "社会はAIを有用と",
+     false
+    ],
+    [
+     "みなす",
+     true
+    ],
+    [
+     "。",
+     false
+    ]
+   ],
+   "answers": [
+    "deems"
+   ],
+   "clause": "Society deems AI useful",
+   "choice": "みなす",
+   "wrong": [
+    "見える",
+    "選ぶ",
+    "測る"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "seem"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S70-27",
+   "lesson": 70,
+   "scene": "L70",
+   "word": "nutrition",
+   "kind": "word",
+   "pos": "名",
+   "meaning": "栄養；栄養学",
+   "phrases": "",
+   "example": [
+    [
+     "AI plans better ",
+     false
+    ],
+    [
+     "nutrition",
+     true
+    ],
+    [
+     ".",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "AIはよりよい",
+     false
+    ],
+    [
+     "栄養",
+     true
+    ],
+    [
+     "を計画する。",
+     false
+    ]
+   ],
+   "answers": [
+    "nutrition"
+   ],
+   "clause": "AI plans better nutrition",
+   "choice": "栄養",
+   "wrong": [
+    "伝統",
+    "運動",
+    "睡眠"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "tradition"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S70-28",
+   "lesson": 70,
+   "scene": "L70",
+   "word": "nourish",
+   "kind": "word",
+   "pos": "動",
+   "meaning": "栄養を与える・育てる",
+   "phrases": "",
+   "example": [
+    [
+     "Good data ",
+     false
+    ],
+    [
+     "nourishes",
+     true
+    ],
+    [
+     " AI growth.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "よいデータはAI成長に",
+     false
+    ],
+    [
+     "栄養を与える",
+     true
+    ],
+    [
+     "。",
+     false
+    ]
+   ],
+   "answers": [
+    "nourishes"
+   ],
+   "clause": "Good data nourishes AI growth",
+   "choice": "栄養を与える",
+   "wrong": [
+    "消える",
+    "弱める",
+    "止める"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "vanish"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
      "note": ""
     }
    ]
@@ -64988,6 +115292,1156 @@ var DECK = {
     },
     {
      "type": "文脈",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S71-15",
+   "lesson": 71,
+   "scene": "L71",
+   "word": "orbit",
+   "kind": "word",
+   "pos": "名",
+   "meaning": "軌道",
+   "phrases": "",
+   "example": [
+    [
+     "An AI satellite follows an ",
+     false
+    ],
+    [
+     "orbit",
+     true
+    ],
+    [
+     ".",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "AI衛星は",
+     false
+    ],
+    [
+     "軌道",
+     true
+    ],
+    [
+     "を進む。",
+     false
+    ]
+   ],
+   "answers": [
+    "orbit"
+   ],
+   "clause": "An AI satellite follows an orbit",
+   "choice": "軌道",
+   "wrong": [
+    "ウサギ",
+    "星",
+    "空"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "rabbit"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S71-16",
+   "lesson": 71,
+   "scene": "L71",
+   "word": "spin",
+   "kind": "word",
+   "pos": "動",
+   "meaning": "回転する；紡ぐ",
+   "phrases": "",
+   "example": [
+    [
+     "Fans ",
+     false
+    ],
+    [
+     "spin",
+     true
+    ],
+    [
+     " inside AI servers.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "ファンはAIサーバーの中で",
+     false
+    ],
+    [
+     "回転する",
+     true
+    ],
+    [
+     "。",
+     false
+    ]
+   ],
+   "answers": [
+    "spin"
+   ],
+   "clause": "Fans spin inside AI servers",
+   "choice": "回転する",
+   "wrong": [
+    "留める",
+    "止まる",
+    "落ちる"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "pin"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S71-17",
+   "lesson": 71,
+   "scene": "L71",
+   "word": "innovation",
+   "kind": "word",
+   "pos": "名",
+   "meaning": "革新・新機軸",
+   "phrases": "",
+   "example": [
+    [
+     "AI ",
+     false
+    ],
+    [
+     "innovation",
+     true
+    ],
+    [
+     " changes classrooms.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "AIの",
+     false
+    ],
+    [
+     "革新",
+     true
+    ],
+    [
+     "は教室を変える。",
+     false
+    ]
+   ],
+   "answers": [
+    "innovation"
+   ],
+   "clause": "AI innovation changes classrooms",
+   "choice": "革新",
+   "wrong": [
+    "招待",
+    "伝統",
+    "失敗"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "invitation"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S71-18",
+   "lesson": 71,
+   "scene": "L71",
+   "word": "dramatic",
+   "kind": "word",
+   "pos": "形",
+   "meaning": "劇的な・印象的な",
+   "phrases": "",
+   "example": [
+    [
+     "A ",
+     false
+    ],
+    [
+     "dramatic",
+     true
+    ],
+    [
+     " change followed AI adoption.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "劇的な",
+     true
+    ],
+    [
+     "変化がAI導入に続いた。",
+     false
+    ]
+   ],
+   "answers": [
+    "dramatic"
+   ],
+   "clause": "A dramatic change followed AI adoption",
+   "choice": "劇的な",
+   "wrong": [
+    "自動の",
+    "静かな",
+    "普通の"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "automatic"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S71-19",
+   "lesson": 71,
+   "scene": "L71",
+   "word": "shelter",
+   "kind": "word",
+   "pos": "名",
+   "meaning": "避難所・住まい",
+   "phrases": "",
+   "example": [
+    [
+     "AI helps find storm ",
+     false
+    ],
+    [
+     "shelter",
+     true
+    ],
+    [
+     ".",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "AIは嵐の",
+     false
+    ],
+    [
+     "避難所",
+     true
+    ],
+    [
+     "探しを助ける。",
+     false
+    ]
+   ],
+   "answers": [
+    "shelter"
+   ],
+   "clause": "AI helps find storm shelter",
+   "choice": "避難所",
+   "wrong": [
+    "肩",
+    "危険",
+    "駅"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "shoulder"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S71-20",
+   "lesson": 71,
+   "scene": "L71",
+   "word": "dormitory",
+   "kind": "word",
+   "pos": "名",
+   "meaning": "寮・寄宿舎",
+   "phrases": "",
+   "example": [
+    [
+     "A ",
+     false
+    ],
+    [
+     "dormitory",
+     true
+    ],
+    [
+     " uses AI security.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "寮",
+     true
+    ],
+    [
+     "はAI警備を使う。",
+     false
+    ]
+   ],
+   "answers": [
+    "dormitory"
+   ],
+   "clause": "A dormitory uses AI security",
+   "choice": "寮",
+   "wrong": [
+    "領土",
+    "学校",
+    "ホテル"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "territory"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S71-21",
+   "lesson": 71,
+   "scene": "L71",
+   "word": "flat",
+   "kind": "word",
+   "pos": "形",
+   "meaning": "平らな；均一な",
+   "phrases": "",
+   "example": [
+    [
+     "A ",
+     false
+    ],
+    [
+     "flat",
+     true
+    ],
+    [
+     " screen shows AI data.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "平らな",
+     true
+    ],
+    [
+     "画面がAIデータを示す。",
+     false
+    ]
+   ],
+   "answers": [
+    "flat"
+   ],
+   "clause": "A flat screen shows AI data",
+   "choice": "平らな",
+   "wrong": [
+    "太った",
+    "丸い",
+    "厚い"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "fat"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S71-22",
+   "lesson": 71,
+   "scene": "L71",
+   "word": "spoil",
+   "kind": "word",
+   "pos": "動",
+   "meaning": "台無しにする；腐る",
+   "phrases": "",
+   "example": [
+    [
+     "Errors ",
+     false
+    ],
+    [
+     "spoil",
+     true
+    ],
+    [
+     " AI predictions.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "誤りはAI予測を",
+     false
+    ],
+    [
+     "台無しにする",
+     true
+    ],
+    [
+     "。",
+     false
+    ]
+   ],
+   "answers": [
+    "spoil"
+   ],
+   "clause": "Errors spoil AI predictions",
+   "choice": "台無しにする",
+   "wrong": [
+    "沸く",
+    "直す",
+    "守る"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "boil"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S71-23",
+   "lesson": 71,
+   "scene": "L71",
+   "word": "employ",
+   "kind": "word",
+   "pos": "動",
+   "meaning": "雇う；使う",
+   "phrases": "",
+   "example": [
+    [
+     "Firms ",
+     false
+    ],
+    [
+     "employ",
+     true
+    ],
+    [
+     " AI engineers.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "企業はAI技術者を",
+     false
+    ],
+    [
+     "雇う",
+     true
+    ],
+    [
+     "。",
+     false
+    ]
+   ],
+   "answers": [
+    "employ"
+   ],
+   "clause": "Firms employ AI engineers",
+   "choice": "雇う",
+   "wrong": [
+    "楽しむ",
+    "解雇する",
+    "教える"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "enjoy"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S71-24",
+   "lesson": 71,
+   "scene": "L71",
+   "word": "unemployment",
+   "kind": "word",
+   "pos": "名",
+   "meaning": "失業",
+   "phrases": "",
+   "example": [
+    [
+     "AI may raise ",
+     false
+    ],
+    [
+     "unemployment",
+     true
+    ],
+    [
+     ".",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "AIは",
+     false
+    ],
+    [
+     "失業",
+     true
+    ],
+    [
+     "を増やすことがある。",
+     false
+    ]
+   ],
+   "answers": [
+    "unemployment"
+   ],
+   "clause": "AI may raise unemployment",
+   "choice": "失業",
+   "wrong": [
+    "楽しみ",
+    "仕事",
+    "賃金"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "enjoyment"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S71-25",
+   "lesson": 71,
+   "scene": "L71",
+   "word": "recruit",
+   "kind": "word",
+   "pos": "動",
+   "meaning": "採用する・募集する",
+   "phrases": "",
+   "example": [
+    [
+     "Companies ",
+     false
+    ],
+    [
+     "recruit",
+     true
+    ],
+    [
+     " AI specialists.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "会社はAI専門家を",
+     false
+    ],
+    [
+     "採用する",
+     true
+    ],
+    [
+     "。",
+     false
+    ]
+   ],
+   "answers": [
+    "recruit"
+   ],
+   "clause": "Companies recruit AI specialists",
+   "choice": "採用する",
+   "wrong": [
+    "抵抗する",
+    "探す",
+    "払う"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "resist"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S71-26",
+   "lesson": 71,
+   "scene": "L71",
+   "word": "unexpected",
+   "kind": "word",
+   "pos": "形",
+   "meaning": "予期しない・意外な",
+   "phrases": "",
+   "example": [
+    [
+     "An ",
+     false
+    ],
+    [
+     "unexpected",
+     true
+    ],
+    [
+     " result surprised researchers.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "予期しない",
+     true
+    ],
+    [
+     "結果が研究者を驚かせた。",
+     false
+    ]
+   ],
+   "answers": [
+    "unexpected"
+   ],
+   "clause": "An unexpected result surprised researchers",
+   "choice": "予期しない",
+   "wrong": [
+    "期待される",
+    "新しい",
+    "明らかな"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "expected"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S71-27",
+   "lesson": 71,
+   "scene": "L71",
+   "word": "overtime",
+   "kind": "word",
+   "pos": "名",
+   "meaning": "残業・超過勤務",
+   "phrases": "",
+   "example": [
+    [
+     "AI reduces ",
+     false
+    ],
+    [
+     "overtime",
+     true
+    ],
+    [
+     " in offices.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "AIは事務所の",
+     false
+    ],
+    [
+     "残業",
+     true
+    ],
+    [
+     "を減らす。",
+     false
+    ]
+   ],
+   "answers": [
+    "overtime"
+   ],
+   "clause": "AI reduces overtime in offices",
+   "choice": "残業",
+   "wrong": [
+    "一生",
+    "休暇",
+    "税金"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "lifetime"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S71-28",
+   "lesson": 71,
+   "scene": "L71",
+   "word": "infinite",
+   "kind": "word",
+   "pos": "形",
+   "meaning": "無限の・果てしない",
+   "phrases": "",
+   "example": [
+    [
+     "Data seems ",
+     false
+    ],
+    [
+     "infinite",
+     true
+    ],
+    [
+     " online.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "データはオンラインで",
+     false
+    ],
+    [
+     "無限",
+     true
+    ],
+    [
+     "に見える。",
+     false
+    ]
+   ],
+   "answers": [
+    "infinite"
+   ],
+   "clause": "Data seems infinite online",
+   "choice": "無限の",
+   "wrong": [
+    "有限の",
+    "少ない",
+    "小さい"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "finite"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S71-29",
+   "lesson": 71,
+   "scene": "L71",
+   "word": "plague",
+   "kind": "word",
+   "pos": "名",
+   "meaning": "疫病；災難",
+   "phrases": "",
+   "example": [
+    [
+     "AI predicted the ",
+     false
+    ],
+    [
+     "plague",
+     true
+    ],
+    [
+     " spread.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "AIは",
+     false
+    ],
+    [
+     "疫病",
+     true
+    ],
+    [
+     "の広がりを予測した。",
+     false
+    ]
+   ],
+   "answers": [
+    "plague"
+   ],
+   "clause": "AI predicted the plague spread",
+   "choice": "疫病",
+   "wrong": [
+    "場所",
+    "健康",
+    "薬"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "place"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S71-30",
+   "lesson": 71,
+   "scene": "L71",
+   "word": "microbe",
+   "kind": "word",
+   "pos": "名",
+   "meaning": "微生物",
+   "phrases": "",
+   "example": [
+    [
+     "A ",
+     false
+    ],
+    [
+     "microbe",
+     true
+    ],
+    [
+     " can spread quickly.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "微生物",
+     true
+    ],
+    [
+     "は速く広がることがある。",
+     false
+    ]
+   ],
+   "answers": [
+    "microbe"
+   ],
+   "clause": "A microbe can spread quickly",
+   "choice": "微生物",
+   "wrong": [
+    "顕微鏡",
+    "動物",
+    "植物"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "microscope"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S71-31",
+   "lesson": 71,
+   "scene": "L71",
+   "word": "germ",
+   "kind": "word",
+   "pos": "名",
+   "meaning": "細菌・病原菌",
+   "phrases": "",
+   "example": [
+    [
+     "AI tracks ",
+     false
+    ],
+    [
+     "germ",
+     true
+    ],
+    [
+     " spread in hospitals.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "AIは病院で",
+     false
+    ],
+    [
+     "細菌",
+     true
+    ],
+    [
+     "の広がりを追う。",
+     false
+    ]
+   ],
+   "answers": [
+    "germ"
+   ],
+   "clause": "AI tracks germ spread in hospitals",
+   "choice": "細菌",
+   "wrong": [
+    "用語",
+    "血液",
+    "病院"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "term"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S71-32",
+   "lesson": 71,
+   "scene": "L71",
+   "word": "swift",
+   "kind": "word",
+   "pos": "形",
+   "meaning": "速い・迅速な",
+   "phrases": "",
+   "example": [
+    [
+     "Swift",
+     true
+    ],
+    [
+     " AI replies help users.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "速い",
+     true
+    ],
+    [
+     "AI返信は利用者を助ける。",
+     false
+    ]
+   ],
+   "answers": [
+    "Swift"
+   ],
+   "clause": "Swift AI replies help users",
+   "choice": "速い",
+   "wrong": [
+    "固い",
+    "遅い",
+    "弱い"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "stiff"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "S71-33",
+   "lesson": 71,
+   "scene": "L71",
+   "word": "burst",
+   "kind": "word",
+   "pos": "動",
+   "meaning": "破裂する；急に起こる",
+   "phrases": "",
+   "example": [
+    [
+     "The pipe ",
+     false
+    ],
+    [
+     "burst",
+     true
+    ],
+    [
+     " in the AI lab.",
+     false
+    ]
+   ],
+   "exampleJa": [
+    [
+     "AI研究室で管が",
+     false
+    ],
+    [
+     "破裂した",
+     true
+    ],
+    [
+     "。",
+     false
+    ]
+   ],
+   "answers": [
+    "burst"
+   ],
+   "clause": "The pipe burst in the AI lab",
+   "choice": "破裂する",
+   "wrong": [
+    "渇く",
+    "消える",
+    "集まる"
+   ],
+   "wrongTypes": [
+    {
+     "type": "形",
+     "note": "thirst"
+    },
+    {
+     "type": "文脈",
+     "note": ""
+    },
+    {
+     "type": "範囲",
      "note": ""
     }
    ]
